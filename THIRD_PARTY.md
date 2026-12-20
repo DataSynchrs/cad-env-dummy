@@ -1,7 +1,6 @@
 # Third-party material
 
-The code, task text, graders and the synthetic parts in this repository are ours (see `LICENSE`); the
-parts, drawings, scans and standards of `actuator-housing`, `housing-from-scan` and `leg-joint-revision` are synthetic and use no third-party data. The
+The code, task text and graders in this repository are ours (see `LICENSE`). The
 following third-party material is included or installed. Each item is used as data; no third-party code
 from these sources is included or run.
 
@@ -17,7 +16,6 @@ The full licence text is in `LICENSE-ODRI.txt` in each task folder that uses thi
 | Task | Files taken | Changes |
 |---|---|---|
 | `hip-drive-assembly` | `mechanics/biped_6dof_v1/cad_files/STEP/biped_6dof_v1.STEP` (SHA-256 `b5018637f72dce223c2b4dccebe5d01c362c455ec6c7bd1ff14ffcce854643fa`): the pelvis's solids (front, side and back panels, both hip-abduction drives, the left hip-flexion structure and its drive, and the fasteners that join only them), read as data | each kind of part is written once as its own STEP file, turned and moved away from its place, under a neutral file name; two spare parts are ours, made from a roller and a small bearing of the set (a larger running surface, a wider bearing); the source assembly itself is not included |
-| `lower-legs-assembly` | `mechanics/foot_contact_switch_v1/step_files/lower_leg_structure_base.STEP`, `lower_leg_structure_fork.STEP`, `foot_structure.STEP`; from `mechanics/biped_6dof_v1/cad_files/STEP/biped_6dof_v1.STEP` (SHA-256 `b5018637f72dce223c2b4dccebe5d01c362c455ec6c7bd1ff14ffcce854643fa`) the left lower leg with its passive ankle (structure, foot, ankle pin, four silicone tube pieces, the M2.5 x 20 post with washers and locknut, two M3 x 12 knee screws) and three of the robot's stock screws (M2.5 x 6, M2.5 x 10, M3 x 16), each solid copied unchanged in `source/odri/` | the parts the agent receives are these solids turned and moved away from their places, written again by FreeCAD under neutral file names; the 200 mm leg is moved rigidly into the task's frame; the two dowel pin models (1.5 x 12 and a 1.5 x 8 stock pin) are ours |
 
 ## Open Dynamic Robot Initiative / LAAS-CNRS: open-motor-driver-initiative, EtherCAT extension board (BSD 3-Clause)
 

@@ -1,8 +1,0 @@
-#!/bin/bash
-# Run a FreeCAD Python script headless: cad-run script.py [args...]
-# Output appears as the script prints it; an uncaught exception prints its traceback and exits 1.
-set -eu
-[ "$#" -ge 1 ] || { echo "usage: cad-run script.py [args...]" >&2; exit 2; }
-script=$(realpath "$1"); shift
-IFS=$'\x1f'
-CAD_SCRIPT="$script" CAD_ARGS="$*" exec freecadcmd /opt/cad/cad_run.py
