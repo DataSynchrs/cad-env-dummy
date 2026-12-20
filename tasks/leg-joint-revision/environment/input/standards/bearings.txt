@@ -1,0 +1,21 @@
+HOUSE STANDARD - DEEP GROOVE BALL BEARINGS: CATALOGUE EXTRACT AND MOUNTING RULES (all sizes in mm)
+
+Bearing| d    | D    | B    | r_s    | d_a min  | D_a max
+-------+------+------+------+--------+----------+--------
+6001   | 12   | 28   | 8    | 0.3    | 14       | 26
+6201   | 12   | 32   | 10   | 0.6    | 16       | 28
+6002   | 15   | 32   | 9    | 0.3    | 17       | 30
+6301   | 12   | 37   | 12   | 1      | 17       | 32
+
+d bore, D outside diameter, B width, r_s edge chamfer (the library models are one solid ring with a 45-degree
+chamfer r_s on each of their four edges), d_a min smallest abutment diameter on the shaft side, D_a max largest
+abutment diameter on the housing side.
+
+Mounting rules
+1. A shaft shoulder, or an inner spacer, that abuts a bearing's inner ring: its outside diameter is the bearing's
+   d_a min.
+2. A housing shoulder, or an outer spacer, that abuts a bearing's outer ring: its bore is the bearing's D_a max.
+3. A cover that clamps an outer ring: its bore is at most D_a max (so that it reaches the outer ring) and at least
+   d_a min + 4 (so that it clears the inner ring and a circlip). A cover bore inside these limits stays as it is.
+4. Bearing seats, and the parts that fit on or in them, are made to the fit classes of standards/fits.txt; the
+   class stays the same when the size changes.

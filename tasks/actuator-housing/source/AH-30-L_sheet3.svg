@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0mm" height="420.0mm" viewBox="0 0 594.0 420.0">
+<style>.vis{stroke:#000;stroke-width:0.5;fill:none;stroke-linecap:round;stroke-linejoin:round}.thin{stroke:#000;stroke-width:0.22;fill:none}.centre{stroke:#000;stroke-width:0.2;fill:none;stroke-dasharray:6 1.2 1 1.2}.cut{stroke:#000;stroke-width:0.6;fill:none;stroke-dasharray:8 1.5 1.5 1.5}.frame{stroke:#000;stroke-width:0.7;fill:none}.arrow{fill:#000;stroke:none}.hatch{fill:url(#hatch);stroke:none}</style>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="2" height="2" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2" stroke="#000" stroke-width="0.18"/></pattern></defs>
+<rect x="0" y="0" width="594.0" height="420.0" fill="#fff"/>
+<text x="30.000" y="37.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">HOLE TABLE (AH-30-L AS DRAWN; COORDINATES FROM THE ORIGIN, NOTE 2)</text>
+<line x1="30.000" y1="40.000" x2="212.000" y2="40.000" class="frame"/>
+<text x="31.500" y="45.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">TAG</text>
+<text x="49.500" y="45.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">X</text>
+<text x="71.500" y="45.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">Y</text>
+<text x="93.500" y="45.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">HOLE</text>
+<line x1="30.000" y1="47.000" x2="212.000" y2="47.000" class="thin"/>
+<text x="31.500" y="52.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">M1</text>
+<text x="49.500" y="52.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">-30</text>
+<text x="71.500" y="52.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">26</text>
+<text x="93.500" y="52.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø5.5 THRU, C'BORE Ø10 × 5.5 DEEP FROM A</text>
+<line x1="30.000" y1="54.000" x2="212.000" y2="54.000" class="thin"/>
+<text x="31.500" y="59.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">M2</text>
+<text x="49.500" y="59.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">-30</text>
+<text x="71.500" y="59.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">-26</text>
+<text x="93.500" y="59.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø5.5 THRU, C'BORE Ø10 × 5.5 DEEP FROM A</text>
+<line x1="30.000" y1="61.000" x2="212.000" y2="61.000" class="thin"/>
+<text x="31.500" y="66.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">M3</text>
+<text x="49.500" y="66.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">60</text>
+<text x="71.500" y="66.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">26</text>
+<text x="93.500" y="66.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø5.5 THRU, C'BORE Ø10 × 5.5 DEEP FROM A</text>
+<line x1="30.000" y1="68.000" x2="212.000" y2="68.000" class="thin"/>
+<text x="31.500" y="73.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">M4</text>
+<text x="49.500" y="73.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">60</text>
+<text x="71.500" y="73.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">-26</text>
+<text x="93.500" y="73.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø5.5 THRU, C'BORE Ø10 × 5.5 DEEP FROM A</text>
+<line x1="30.000" y1="75.000" x2="212.000" y2="75.000" class="thin"/>
+<text x="31.500" y="80.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">D1</text>
+<text x="49.500" y="80.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">-30</text>
+<text x="71.500" y="80.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">0</text>
+<text x="93.500" y="80.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø4 H7 × 8 DEEP FROM A</text>
+<line x1="30.000" y1="82.000" x2="212.000" y2="82.000" class="thin"/>
+<text x="31.500" y="87.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">D2</text>
+<text x="49.500" y="87.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">64</text>
+<text x="71.500" y="87.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">-12</text>
+<text x="93.500" y="87.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø4 H7 × 8 DEEP FROM A</text>
+<line x1="30.000" y1="89.000" x2="212.000" y2="89.000" class="frame"/>
+<line x1="30.000" y1="40.000" x2="30.000" y2="89.000" class="thin"/>
+<line x1="48.000" y1="40.000" x2="48.000" y2="89.000" class="thin"/>
+<line x1="70.000" y1="40.000" x2="70.000" y2="89.000" class="thin"/>
+<line x1="92.000" y1="40.000" x2="92.000" y2="89.000" class="thin"/>
+<line x1="212.000" y1="40.000" x2="212.000" y2="89.000" class="thin"/>
+<text x="30.000" y="108.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">TABLE 2 - LIMITS OF TOLERANCED SIZES (NOTE 4)</text>
+<line x1="30.000" y1="111.000" x2="194.000" y2="111.000" class="frame"/>
+<text x="31.500" y="116.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">SIZE</text>
+<text x="61.500" y="116.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">FEATURE</text>
+<text x="111.500" y="116.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">UPPER DEVIATION</text>
+<text x="153.500" y="116.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">LOWER DEVIATION</text>
+<line x1="30.000" y1="118.000" x2="194.000" y2="118.000" class="thin"/>
+<text x="31.500" y="123.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø47 H7</text>
+<text x="61.500" y="123.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">BEARING BORE</text>
+<text x="111.500" y="123.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">+0.025</text>
+<text x="153.500" y="123.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">0</text>
+<line x1="30.000" y1="125.000" x2="194.000" y2="125.000" class="thin"/>
+<text x="31.500" y="130.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø42 H8</text>
+<text x="61.500" y="130.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">MOTOR PILOT</text>
+<text x="111.500" y="130.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">+0.039</text>
+<text x="153.500" y="130.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">0</text>
+<line x1="30.000" y1="132.000" x2="194.000" y2="132.000" class="thin"/>
+<text x="31.500" y="137.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">Ø4 H7</text>
+<text x="61.500" y="137.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">DOWEL HOLES</text>
+<text x="111.500" y="137.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">+0.012</text>
+<text x="153.500" y="137.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">0</text>
+<line x1="30.000" y1="139.000" x2="194.000" y2="139.000" class="frame"/>
+<line x1="30.000" y1="111.000" x2="30.000" y2="139.000" class="thin"/>
+<line x1="60.000" y1="111.000" x2="60.000" y2="139.000" class="thin"/>
+<line x1="110.000" y1="111.000" x2="110.000" y2="139.000" class="thin"/>
+<line x1="152.000" y1="111.000" x2="152.000" y2="139.000" class="thin"/>
+<line x1="194.000" y1="111.000" x2="194.000" y2="139.000" class="thin"/>
+<text x="30.000" y="158.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">TABLE 3 - TAP DRILL DIAMETERS (NOTE 5)</text>
+<line x1="30.000" y1="161.000" x2="100.000" y2="161.000" class="frame"/>
+<text x="31.500" y="166.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">THREAD</text>
+<text x="61.500" y="166.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">TAP DRILL Ø</text>
+<line x1="30.000" y1="168.000" x2="100.000" y2="168.000" class="thin"/>
+<text x="31.500" y="173.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">M3</text>
+<text x="61.500" y="173.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">2.5</text>
+<line x1="30.000" y1="175.000" x2="100.000" y2="175.000" class="thin"/>
+<text x="31.500" y="180.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">M4</text>
+<text x="61.500" y="180.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">3.3</text>
+<line x1="30.000" y1="182.000" x2="100.000" y2="182.000" class="thin"/>
+<text x="31.500" y="187.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">M5</text>
+<text x="61.500" y="187.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">4.2</text>
+<line x1="30.000" y1="189.000" x2="100.000" y2="189.000" class="frame"/>
+<line x1="30.000" y1="161.000" x2="30.000" y2="189.000" class="thin"/>
+<line x1="60.000" y1="161.000" x2="60.000" y2="189.000" class="thin"/>
+<line x1="100.000" y1="161.000" x2="100.000" y2="189.000" class="thin"/>
+<text x="300.000" y="37.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">REVISIONS</text>
+<line x1="300.000" y1="40.000" x2="466.000" y2="40.000" class="frame"/>
+<text x="301.500" y="45.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">REV</text>
+<text x="317.500" y="45.000" font-size="3.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">DESCRIPTION</text>
+<line x1="300.000" y1="47.000" x2="466.000" y2="47.000" class="thin"/>
+<text x="301.500" y="52.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">A</text>
+<text x="317.500" y="52.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">FIRST ISSUE</text>
+<line x1="300.000" y1="54.000" x2="466.000" y2="54.000" class="thin"/>
+<text x="301.500" y="59.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">B</text>
+<text x="317.500" y="59.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">MOTOR PILOT DEEPENED</text>
+<line x1="300.000" y1="61.000" x2="466.000" y2="61.000" class="thin"/>
+<text x="301.500" y="66.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">C</text>
+<text x="317.500" y="66.000" font-size="3.5" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">ECN-31: BOSS HOLES, SEE NOTE 7 (FRONT VIEW NOT REDRAWN)</text>
+<line x1="300.000" y1="68.000" x2="466.000" y2="68.000" class="frame"/>
+<line x1="300.000" y1="40.000" x2="300.000" y2="68.000" class="thin"/>
+<line x1="316.000" y1="40.000" x2="316.000" y2="68.000" class="thin"/>
+<line x1="466.000" y1="40.000" x2="466.000" y2="68.000" class="thin"/>
+<polyline points="463.662,250.000 488.000,250.000" class="vis"/>
+<polyline points="307.662,250.000 452.338,250.000" class="vis"/>
+<polyline points="272.000,250.000 296.338,250.000" class="vis"/>
+<polyline points="488.000,270.785 488.000,250.000" class="vis"/>
+<polyline points="290.000,291.569 288.834,291.526 287.673,291.395 286.521,291.177 285.381,290.873 284.258,290.483 283.157,290.008 282.080,289.449 281.034,288.808 280.023,288.084 279.051,287.282 278.123,286.402 277.244,285.449 276.418,284.424 275.650,283.332 274.945,282.178 274.307,280.965 273.740,279.700 273.247,278.387 272.833,277.035 272.500,275.649 272.250,274.236 272.085,272.804 272.000,270.785" class="vis"/>
+<polyline points="290.000,291.569 470.000,291.569" class="vis"/>
+<polyline points="488.000,270.785 487.956,272.231 487.826,273.669 487.609,275.093 487.308,276.493 486.924,277.863 486.460,279.196 485.919,280.485 485.306,281.723 484.622,282.905 483.874,284.026 483.066,285.081 482.201,286.066 481.286,286.977 480.324,287.811 479.321,288.565 478.282,289.238 477.212,289.828 476.114,290.333 474.994,290.753 473.857,291.086 472.706,291.333 471.546,291.492 470.000,291.569" class="vis"/>
+<polyline points="463.662,250.000 464.229,250.682 464.738,251.431 465.182,252.241 465.556,253.103 465.853,254.009 466.070,254.950 466.203,255.915 466.250,256.892 466.210,257.870 466.083,258.838 465.871,259.784 465.577,260.697 465.206,261.566 464.763,262.384 464.254,263.141 463.685,263.831 463.065,264.448 462.399,264.987 461.696,265.445 460.962,265.819 460.205,266.108 459.430,266.310 458.645,266.425 458.323,266.447 458.000,266.454" class="vis"/>
+<polyline points="458.000,266.454 457.212,266.411 456.430,266.280 455.661,266.063 454.910,265.761 454.185,265.375 453.492,264.907 452.838,264.359 452.229,263.736 451.672,263.041 451.175,262.280 450.743,261.460 450.383,260.589 450.100,259.675 449.899,258.729 449.782,257.762 449.751,256.783 449.807,255.806 449.950,254.842 450.178,253.901 450.486,252.996 450.871,252.135 451.326,251.328 451.847,250.582 452.087,250.285 452.338,250.000" class="vis"/>
+<polyline points="307.662,250.000 308.229,250.682 308.738,251.431 309.182,252.241 309.556,253.103 309.853,254.009 310.070,254.950 310.203,255.915 310.250,256.892 310.210,257.870 310.083,258.838 309.871,259.784 309.577,260.697 309.206,261.566 308.763,262.384 308.254,263.141 307.685,263.831 307.065,264.448 306.399,264.987 305.696,265.445 304.962,265.819 304.205,266.108 303.430,266.310 302.645,266.425 302.323,266.447 302.000,266.454" class="vis"/>
+<polyline points="302.000,266.454 301.212,266.411 300.430,266.280 299.661,266.063 298.910,265.761 298.185,265.375 297.492,264.907 296.838,264.359 296.229,263.736 295.672,263.041 295.175,262.280 294.743,261.460 294.383,260.589 294.100,259.675 293.899,258.729 293.782,257.762 293.751,256.783 293.807,255.806 293.950,254.842 294.178,253.901 294.486,252.996 294.871,252.135 295.326,251.328 295.847,250.582 296.087,250.285 296.338,250.000" class="vis"/>
+<polyline points="272.000,270.785 272.000,250.000" class="vis"/>
+<polyline points="428.000,263.050 428.674,263.096 429.335,263.234 429.972,263.460 430.572,263.771 431.124,264.160 431.618,264.621 432.044,265.145 432.395,265.723 432.664,266.342 432.846,266.993 432.938,267.662 432.938,268.338 432.846,269.007 432.664,269.658 432.395,270.277 432.044,270.855 431.618,271.379 431.124,271.840 430.572,272.229 429.972,272.540 429.335,272.766 428.674,272.904 428.000,272.950 427.326,272.904 426.665,272.766 426.028,272.540 425.428,272.229 424.876,271.840 424.382,271.379 423.956,270.855 423.605,270.277 423.336,269.658 423.154,269.007 423.062,268.338 423.062,267.662 423.154,266.993 423.336,266.342 423.605,265.723 423.956,265.145 424.382,264.621 424.876,264.160 425.428,263.771 426.028,263.460 426.665,263.234 427.326,263.096 428.000,263.050" class="vis"/>
+<polyline points="332.000,263.050 332.674,263.096 333.335,263.234 333.972,263.460 334.572,263.771 335.124,264.160 335.618,264.621 336.044,265.145 336.395,265.723 336.664,266.342 336.846,266.993 336.938,267.662 336.938,268.338 336.846,269.007 336.664,269.658 336.395,270.277 336.044,270.855 335.618,271.379 335.124,271.840 334.572,272.229 333.972,272.540 333.335,272.766 332.674,272.904 332.000,272.950 331.326,272.904 330.665,272.766 330.028,272.540 329.428,272.229 328.876,271.840 328.382,271.379 327.956,270.855 327.605,270.277 327.336,269.658 327.154,269.007 327.062,268.338 327.062,267.662 327.154,266.993 327.336,266.342 327.605,265.723 327.956,265.145 328.382,264.621 328.876,264.160 329.428,263.771 330.028,263.460 330.665,263.234 331.326,263.096 332.000,263.050" class="vis"/>
+<text x="380.000" y="318.000" font-size="4.5" text-anchor="middle" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">VIEW E  SCALE 3:1  (TRUE SHAPE OF THE INCLINED FACE ONLY)</text>
+<line x1="264.000" y1="250.000" x2="496.000" y2="250.000" class="centre"/>
+<line x1="380.000" y1="265.000" x2="380.000" y2="208.000" class="centre"/>
+<line x1="421.050" y1="268.000" x2="434.950" y2="268.000" class="centre"/>
+<line x1="428.000" y1="261.050" x2="428.000" y2="274.950" class="centre"/>
+<line x1="325.050" y1="268.000" x2="338.950" y2="268.000" class="centre"/>
+<line x1="332.000" y1="261.050" x2="332.000" y2="274.950" class="centre"/>
+<line x1="332.000" y1="267.000" x2="332.000" y2="234.500" class="thin"/>
+<line x1="428.000" y1="267.000" x2="428.000" y2="234.500" class="thin"/>
+<line x1="332.000" y1="236.000" x2="428.000" y2="236.000" class="thin"/>
+<polygon points="332.000,236.000 335.000,235.500 335.000,236.500" class="arrow"/>
+<polygon points="428.000,236.000 425.000,236.500 425.000,235.500" class="arrow"/>
+<text x="380.000" y="235.000" font-size="3.5" text-anchor="middle" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">32</text>
+<line x1="429.000" y1="250.000" x2="451.500" y2="250.000" class="thin"/>
+<line x1="429.000" y1="268.000" x2="451.500" y2="268.000" class="thin"/>
+<line x1="450.000" y1="250.000" x2="450.000" y2="268.000" class="thin"/>
+<polygon points="450.000,250.000 449.500,247.000 450.500,247.000" class="arrow"/>
+<polygon points="450.000,268.000 450.500,271.000 449.500,271.000" class="arrow"/>
+<line x1="450.000" y1="244.000" x2="450.000" y2="250.000" class="thin"/>
+<line x1="450.000" y1="268.000" x2="450.000" y2="274.000" class="thin"/>
+<text x="449.000" y="259.000" font-size="3.5" text-anchor="middle" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif" transform="rotate(-90.00 449.000 259.000)">6</text>
+<text x="262.000" y="251.200" font-size="3.2" text-anchor="end" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">FOLD LINE (EDGE WITH THE FRONT FACE)</text>
+<text x="470.000" y="268.928" font-size="3.5" text-anchor="middle" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">M3</text>
+<text x="290.000" y="268.928" font-size="3.5" text-anchor="middle" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">M4</text>
+<polygon points="328.535,268.000 325.825,266.619 326.420,265.815" class="arrow"/>
+<line x1="328.535" y1="268.000" x2="282.535" y2="234.000" class="thin"/>
+<line x1="282.535" y1="234.000" x2="278.535" y2="234.000" class="thin"/>
+<text x="277.535" y="235.200" font-size="3.5" text-anchor="end" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">2× M4 × 8 DEEP</text>
+<text x="277.535" y="240.000" font-size="3.5" text-anchor="end" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">AXES NORMAL TO THE INCLINED FACE</text>
+<text x="277.535" y="244.800" font-size="3.5" text-anchor="end" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">SYMMETRIC ABOUT THE X AXIS</text>
+<rect x="10" y="10" width="574.0" height="400.0" class="frame"/>
+<rect x="394.0" y="376.0" width="190" height="34" class="frame"/>
+<text x="397.000" y="384.000" font-size="4.5" text-anchor="start" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">ACTUATOR HOUSING, LEFT-HAND  AH-30-L  REV C</text>
+<text x="397.000" y="391.000" font-size="3.2" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">MATERIAL: AL 6082-T6, MACHINED.</text>
+<text x="397.000" y="396.500" font-size="3.2" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">SHEET 3: HOLE TABLE, LIMITS, TAP DRILLS, REVISIONS, VIEW E</text>
+<text x="397.000" y="402.000" font-size="3.2" text-anchor="start" font-weight="normal" style="font-family:Arial,Helvetica,sans-serif">SYNTHETIC PART DRAWN FOR THIS SAMPLE TASK</text>
+<text x="581.000" y="407.000" font-size="3.5" text-anchor="end" font-weight="bold" style="font-family:Arial,Helvetica,sans-serif">SHEET 3 OF 3</text>
+</svg>

@@ -1,0 +1,21 @@
+HOUSE STANDARD - FITS IN BEARING ARRANGEMENTS (mm)
+
+Fit classes by role
+- Bearing seat in a housing (takes a bearing's outer ring):           H7
+- Shaft journal (takes a bearing's inner ring):                       k5
+- Outer spacer, outside diameter (slides in the bearing seat):        g6
+- Inner spacer, bore (slides on the shaft journal):                   F7
+- Cover spigot, outside diameter (centres the cover in the seat):     g6
+
+ISO 286 limit deviations (upper / lower deviation from the nominal size; size range over the first value, up to
+and including the second)
+
+Fit   | over 10 to 18     | over 18 to 30     | over 30 to 50    
+------+-------------------+-------------------+------------------
+H7    | +0.018 / 0        | +0.021 / 0        | +0.025 / 0       
+g6    | -0.006 / -0.017   | -0.007 / -0.020   | -0.009 / -0.025  
+k5    | +0.009 / +0.001   | +0.011 / +0.002   | +0.013 / +0.002  
+F7    | +0.034 / +0.016   | +0.041 / +0.020   | +0.050 / +0.025  
+
+Modelling rule: every toleranced size is modelled at the middle of its tolerance zone; every other size is a
+multiple of 0.1 mm.

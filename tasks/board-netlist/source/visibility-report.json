@@ -1,0 +1,953 @@
+{
+ "scale_px_per_mm": 50.0,
+ "image_px": [
+  2800,
+  2800
+ ],
+ "board_mm": [
+  50.0,
+  50.0
+ ],
+ "copper_layers": 6,
+ "parts": 166,
+ "pins": 706,
+ "multi_pin_nets": 143,
+ "pins_on_multi_pin_nets": 650,
+ "graded_groups": 68,
+ "blocks": {
+  "5V0 in Main sheet": {
+   "weight": 0.019304,
+   "graded_pins": 2
+  },
+  "5V0 in Sensor Channel #1": {
+   "weight": 0.036115,
+   "graded_pins": 7
+  },
+  "5V0 in Sensor Channel #2": {
+   "weight": 0.036115,
+   "graded_pins": 7
+  },
+  "ECAT_0 - PHY": {
+   "weight": 0.077216,
+   "graded_pins": 32
+  },
+  "ECAT_1 - PHY": {
+   "weight": 0.069602,
+   "graded_pins": 26
+  },
+  "ECAT_Extension": {
+   "weight": 0.062552,
+   "graded_pins": 21
+  },
+  "GND in ECAT_0 - PHY": {
+   "weight": 0.049216,
+   "graded_pins": 13
+  },
+  "GND in ECAT_1 - PHY": {
+   "weight": 0.049216,
+   "graded_pins": 13
+  },
+  "GND in ECAT_Extension": {
+   "weight": 0.04095,
+   "graded_pins": 9
+  },
+  "GND in Main sheet": {
+   "weight": 0.023643,
+   "graded_pins": 3
+  },
+  "GND in Sensor Channel #1": {
+   "weight": 0.049216,
+   "graded_pins": 13
+  },
+  "GND in Sensor Channel #2": {
+   "weight": 0.049216,
+   "graded_pins": 13
+  },
+  "Main sheet": {
+   "weight": 0.0273,
+   "graded_pins": 4
+  },
+  "Sensor Channel #1": {
+   "weight": 0.078414,
+   "graded_pins": 33
+  },
+  "Sensor Channel #2": {
+   "weight": 0.061045,
+   "graded_pins": 20
+  },
+  "VDD_3V3 in ECAT_0 - PHY": {
+   "weight": 0.045272,
+   "graded_pins": 11
+  },
+  "VDD_3V3 in ECAT_1 - PHY": {
+   "weight": 0.04095,
+   "graded_pins": 9
+  },
+  "VDD_3V3 in ECAT_Extension": {
+   "weight": 0.043165,
+   "graded_pins": 10
+  },
+  "VDD_3V3 in Main sheet": {
+   "weight": 0.0273,
+   "graded_pins": 4
+  },
+  "VDD_3V3 in Sensor Channel #1": {
+   "weight": 0.057912,
+   "graded_pins": 18
+  },
+  "VDD_3V3 in Sensor Channel #2": {
+   "weight": 0.056281,
+   "graded_pins": 17
+  }
+ },
+ "graded_pins": 285,
+ "group_sizes": [
+  67,
+  62,
+  16,
+  5,
+  5,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "graded_parts": 129,
+ "identifiable_pins_on_multi_pin_nets": 443,
+ "parts_not_numbered": {
+  "U4": "dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "JP3": "rule row misnumbers ['3->4', '4->3']",
+  "JP7": "rule row misnumbers ['3->4', '4->3']"
+ },
+ "pins_not_identifiable": [
+  "C18.1: designator not drawn",
+  "C18.2: designator not drawn",
+  "C19.1: designator not drawn",
+  "C19.2: designator not drawn",
+  "C31.1: designator not drawn",
+  "C31.2: designator not drawn",
+  "C32.1: designator not drawn",
+  "C32.2: designator not drawn",
+  "D1.1: pad hidden (0% of it shows)",
+  "D1.2: pad hidden (0% of it shows)",
+  "D10.1: pad hidden (0% of it shows)",
+  "D10.2: pad hidden (0% of it shows)",
+  "D11.10: pad hidden (23% of it shows)",
+  "D11.2: pad hidden (23% of it shows)",
+  "D11.3: pad hidden (23% of it shows)",
+  "D11.4: pad hidden (23% of it shows)",
+  "D11.5: pad hidden (23% of it shows)",
+  "D11.6: pad hidden (23% of it shows)",
+  "D11.7: pad hidden (23% of it shows)",
+  "D11.8: pad hidden (23% of it shows)",
+  "D11.9: pad hidden (23% of it shows)",
+  "D12.1: pad hidden (0% of it shows)",
+  "D12.2: pad hidden (0% of it shows)",
+  "D13.1: pad hidden (0% of it shows)",
+  "D13.2: pad hidden (0% of it shows)",
+  "D14.1: pad hidden (0% of it shows)",
+  "D14.2: pad hidden (0% of it shows)",
+  "D15.1: pad hidden (0% of it shows)",
+  "D15.2: pad hidden (0% of it shows)",
+  "D16.1: pad hidden (0% of it shows)",
+  "D16.2: pad hidden (0% of it shows)",
+  "D17.1: pad hidden (0% of it shows)",
+  "D17.2: pad hidden (0% of it shows)",
+  "D4.1: pad hidden (0% of it shows)",
+  "D4.2: pad hidden (0% of it shows)",
+  "D5.1: pad hidden (0% of it shows)",
+  "D5.2: pad hidden (0% of it shows)",
+  "D6.10: pad hidden (24% of it shows)",
+  "D6.2: pad hidden (24% of it shows)",
+  "D6.3: pad hidden (24% of it shows)",
+  "D6.4: pad hidden (24% of it shows)",
+  "D6.5: pad hidden (24% of it shows)",
+  "D6.6: pad hidden (24% of it shows)",
+  "D6.7: pad hidden (24% of it shows)",
+  "D6.8: pad hidden (24% of it shows)",
+  "D6.9: pad hidden (24% of it shows)",
+  "D7.1: pad hidden (0% of it shows)",
+  "D7.2: pad hidden (0% of it shows)",
+  "D8.1: pad hidden (0% of it shows)",
+  "D8.2: pad hidden (0% of it shows)",
+  "D9.1: pad hidden (0% of it shows)",
+  "D9.2: pad hidden (0% of it shows)",
+  "J2.A01: pad hidden (0% of it shows)",
+  "J2.A02: pad hidden (0% of it shows)",
+  "J2.A03: pad hidden (0% of it shows)",
+  "J2.A04: pad hidden (0% of it shows)",
+  "J2.A05: pad hidden (0% of it shows)",
+  "J2.A06: pad hidden (0% of it shows)",
+  "J2.A07: pad hidden (0% of it shows)",
+  "J2.A08: pad hidden (0% of it shows)",
+  "J2.A09: pad hidden (0% of it shows)",
+  "J2.A10: pad hidden (0% of it shows)",
+  "J2.B01: pad hidden (0% of it shows)",
+  "J2.B02: pad hidden (0% of it shows)",
+  "J2.B03: pad hidden (0% of it shows)",
+  "J2.B04: pad hidden (0% of it shows)",
+  "J2.B05: pad hidden (0% of it shows)",
+  "J2.B06: pad hidden (0% of it shows)",
+  "J2.B07: pad hidden (0% of it shows)",
+  "J2.B08: pad hidden (0% of it shows)",
+  "J2.B09: pad hidden (0% of it shows)",
+  "J2.B10: pad hidden (0% of it shows)",
+  "J2.C01: pad hidden (0% of it shows)",
+  "J2.C02: pad hidden (0% of it shows)",
+  "J2.C03: pad hidden (0% of it shows)",
+  "J2.C04: pad hidden (0% of it shows)",
+  "J2.C05: pad hidden (0% of it shows)",
+  "J2.C06: pad hidden (0% of it shows)",
+  "J2.C07: pad hidden (0% of it shows)",
+  "J2.C08: pad hidden (0% of it shows)",
+  "J2.C09: pad hidden (0% of it shows)",
+  "J2.C10: pad hidden (0% of it shows)",
+  "J2.D01: pad hidden (0% of it shows)",
+  "J2.D02: pad hidden (0% of it shows)",
+  "J2.D03: pad hidden (0% of it shows)",
+  "J2.D04: pad hidden (0% of it shows)",
+  "J2.D05: pad hidden (0% of it shows)",
+  "J2.D06: pad hidden (0% of it shows)",
+  "J2.D07: pad hidden (0% of it shows)",
+  "J2.D08: pad hidden (0% of it shows)",
+  "J2.D09: pad hidden (0% of it shows)",
+  "J2.D10: pad hidden (0% of it shows)",
+  "J3.A01: pad hidden (0% of it shows)",
+  "J3.A02: pad hidden (0% of it shows)",
+  "J3.A03: pad hidden (0% of it shows)",
+  "J3.A04: pad hidden (0% of it shows)",
+  "J3.A05: pad hidden (0% of it shows)",
+  "J3.A06: pad hidden (0% of it shows)",
+  "J3.A07: pad hidden (0% of it shows)",
+  "J3.A08: pad hidden (0% of it shows)",
+  "J3.A09: pad hidden (0% of it shows)",
+  "J3.A10: pad hidden (0% of it shows)",
+  "J3.B01: pad hidden (0% of it shows)",
+  "J3.B02: pad hidden (0% of it shows)",
+  "J3.B03: pad hidden (0% of it shows)",
+  "J3.B04: pad hidden (0% of it shows)",
+  "J3.B05: pad hidden (0% of it shows)",
+  "J3.B06: pad hidden (0% of it shows)",
+  "J3.B07: pad hidden (0% of it shows)",
+  "J3.B08: pad hidden (0% of it shows)",
+  "J3.B09: pad hidden (0% of it shows)",
+  "J3.B10: pad hidden (0% of it shows)",
+  "J3.C01: pad hidden (0% of it shows)",
+  "J3.C02: pad hidden (0% of it shows)",
+  "J3.C03: pad hidden (0% of it shows)",
+  "J3.C04: pad hidden (0% of it shows)",
+  "J3.C05: pad hidden (0% of it shows)",
+  "J3.C06: pad hidden (0% of it shows)",
+  "J3.C07: pad hidden (0% of it shows)",
+  "J3.C08: pad hidden (0% of it shows)",
+  "J3.C09: pad hidden (0% of it shows)",
+  "J3.C10: pad hidden (0% of it shows)",
+  "J3.D01: pad hidden (0% of it shows)",
+  "J3.D02: pad hidden (0% of it shows)",
+  "J3.D03: pad hidden (0% of it shows)",
+  "J3.D04: pad hidden (0% of it shows)",
+  "J3.D05: pad hidden (0% of it shows)",
+  "J3.D06: pad hidden (0% of it shows)",
+  "J3.D07: pad hidden (0% of it shows)",
+  "J3.D08: pad hidden (0% of it shows)",
+  "J3.D09: pad hidden (0% of it shows)",
+  "J3.D10: pad hidden (0% of it shows)",
+  "JP1.2: pad hidden (0% of it shows)",
+  "JP2.2: pad hidden (0% of it shows)",
+  "JP3.1: part not numbered from marks: rule row misnumbers ['3->4', '4->3']",
+  "JP3.2: part not numbered from marks: rule row misnumbers ['3->4', '4->3']",
+  "JP3.3: part not numbered from marks: rule row misnumbers ['3->4', '4->3']",
+  "JP3.4: part not numbered from marks: rule row misnumbers ['3->4', '4->3']",
+  "JP4.2: pad hidden (0% of it shows)",
+  "JP5.2: pad hidden (0% of it shows)",
+  "JP6.2: pad hidden (0% of it shows)",
+  "JP7.1: part not numbered from marks: rule row misnumbers ['3->4', '4->3']",
+  "JP7.2: part not numbered from marks: rule row misnumbers ['3->4', '4->3']",
+  "JP7.3: part not numbered from marks: rule row misnumbers ['3->4', '4->3']",
+  "JP7.4: part not numbered from marks: rule row misnumbers ['3->4', '4->3']",
+  "JP8.2: pad hidden (0% of it shows)",
+  "JP9.2: pad hidden (0% of it shows)",
+  "R31.1: pad hidden (0% of it shows)",
+  "R38.1: pad hidden (14% of it shows)",
+  "R46.1: pad hidden (14% of it shows)",
+  "R54.1: pad hidden (14% of it shows)",
+  "R57.1: pad hidden (14% of it shows)",
+  "U10.25: pad under the middle of a chip",
+  "U12.29: pad under the middle of a chip",
+  "U13.9: pad under the middle of a chip",
+  "U14.25: pad under the middle of a chip",
+  "U16.15: pad hidden (22% of it shows)",
+  "U16.16: pad hidden (0% of it shows)",
+  "U16.17: pad hidden (0% of it shows)",
+  "U16.18: pad hidden (20% of it shows)",
+  "U16.29: pad under the middle of a chip",
+  "U17.1: pad hidden (0% of it shows)",
+  "U17.2: pad hidden (0% of it shows)",
+  "U17.3: pad hidden (0% of it shows)",
+  "U17.4: pad hidden (0% of it shows)",
+  "U17.6: pad hidden (0% of it shows)",
+  "U18.1: pad hidden (0% of it shows)",
+  "U18.2: pad hidden (0% of it shows)",
+  "U18.3: pad hidden (0% of it shows)",
+  "U18.4: pad hidden (0% of it shows)",
+  "U18.6: pad hidden (0% of it shows)",
+  "U19.1: pad hidden (0% of it shows)",
+  "U19.2: pad hidden (0% of it shows)",
+  "U19.3: pad hidden (0% of it shows)",
+  "U19.4: pad hidden (0% of it shows)",
+  "U19.6: pad hidden (0% of it shows)",
+  "U2.1: pad hidden (0% of it shows)",
+  "U2.2: pad hidden (0% of it shows)",
+  "U2.3: pad hidden (0% of it shows)",
+  "U2.4: pad hidden (0% of it shows)",
+  "U2.5: pad hidden (0% of it shows)",
+  "U2.6: pad hidden (0% of it shows)",
+  "U20.1: pad hidden (0% of it shows)",
+  "U20.2: pad hidden (0% of it shows)",
+  "U20.3: pad hidden (0% of it shows)",
+  "U20.4: pad hidden (0% of it shows)",
+  "U20.6: pad hidden (0% of it shows)",
+  "U4.1: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U4.2: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U4.3: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U4.4: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U4.5: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U4.6: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U4.7: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U4.8: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U4.9: part not numbered from marks: dot not at pin 1's corner (first anticlockwise 2, nearest 2)",
+  "U5.2: pad hidden (0% of it shows)",
+  "U5.3: pad hidden (0% of it shows)",
+  "U5.4: pad hidden (0% of it shows)",
+  "U5.6: pad hidden (0% of it shows)",
+  "U6.33: pad under the middle of a chip",
+  "U7.2: pad hidden (0% of it shows)",
+  "U7.3: pad hidden (0% of it shows)",
+  "U7.4: pad hidden (0% of it shows)",
+  "U7.6: pad hidden (0% of it shows)",
+  "U8.33: pad under the middle of a chip",
+  "U9.9: pad under the middle of a chip"
+ ],
+ "groups_split_by_pixel_proof": 10,
+ "graded_pins_proved": 285,
+ "mark_reading": {
+  "D1": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D10": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D11": [
+   "nearest",
+   [
+    0.3,
+    0.46
+   ]
+  ],
+  "D12": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D13": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D14": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D15": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D16": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D17": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D2": [
+   "nearest",
+   [
+    0.15,
+    0.62
+   ]
+  ],
+  "D3": [
+   "nearest",
+   [
+    0.15,
+    0.62
+   ]
+  ],
+  "D4": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D5": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D6": [
+   "nearest",
+   [
+    0.3,
+    0.46
+   ]
+  ],
+  "D7": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D8": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "D9": [
+   "nearest",
+   [
+    0.0,
+    0.35
+   ]
+  ],
+  "J1": [
+   "nearest",
+   [
+    0.0,
+    1.27
+   ]
+  ],
+  "J10": [
+   "nearest",
+   [
+    0.0,
+    1.26
+   ]
+  ],
+  "J11": [
+   "nearest",
+   [
+    0.0,
+    1.26
+   ]
+  ],
+  "J2": [
+   "nearest",
+   [
+    0.0,
+    0.61
+   ]
+  ],
+  "J3": [
+   "nearest",
+   [
+    0.0,
+    0.61
+   ]
+  ],
+  "J4": [
+   "nearest",
+   [
+    0.33,
+    2.46
+   ]
+  ],
+  "J5": [
+   "nearest",
+   [
+    0.33,
+    2.46
+   ]
+  ],
+  "J6": [
+   "nearest",
+   [
+    0.0,
+    1.26
+   ]
+  ],
+  "J7": [
+   "nearest",
+   [
+    0.0,
+    1.26
+   ]
+  ],
+  "J8": [
+   "nearest",
+   [
+    0.0,
+    1.26
+   ]
+  ],
+  "J9": [
+   "nearest",
+   [
+    0.0,
+    1.26
+   ]
+  ],
+  "JP1": [
+   "nearest",
+   [
+    0.44,
+    1.08
+   ]
+  ],
+  "JP2": [
+   "nearest",
+   [
+    0.44,
+    1.08
+   ]
+  ],
+  "JP3": [
+   "nearest",
+   [
+    0.0,
+    1.02
+   ]
+  ],
+  "JP4": [
+   "nearest",
+   [
+    0.44,
+    1.08
+   ]
+  ],
+  "JP5": [
+   "nearest",
+   [
+    0.44,
+    1.08
+   ]
+  ],
+  "JP6": [
+   "nearest",
+   [
+    0.44,
+    1.08
+   ]
+  ],
+  "JP7": [
+   "nearest",
+   [
+    0.0,
+    1.02
+   ]
+  ],
+  "JP8": [
+   "nearest",
+   [
+    0.44,
+    1.08
+   ]
+  ],
+  "JP9": [
+   "nearest",
+   [
+    0.44,
+    1.08
+   ]
+  ],
+  "U1": [
+   "nearest",
+   [
+    0.25,
+    0.53
+   ]
+  ],
+  "U10": [
+   "corner",
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "U12": [
+   "corner",
+   [
+    0.61,
+    0.61
+   ]
+  ],
+  "U13": [
+   "nearest",
+   [
+    0.25,
+    0.56
+   ]
+  ],
+  "U14": [
+   "corner",
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "U16": [
+   "corner",
+   [
+    0.61,
+    0.61
+   ]
+  ],
+  "U17": [
+   "nearest",
+   [
+    0.25,
+    0.45
+   ]
+  ],
+  "U18": [
+   "nearest",
+   [
+    0.25,
+    0.45
+   ]
+  ],
+  "U19": [
+   "nearest",
+   [
+    0.25,
+    0.45
+   ]
+  ],
+  "U2": [
+   "nearest",
+   [
+    0.25,
+    0.45
+   ]
+  ],
+  "U20": [
+   "nearest",
+   [
+    0.25,
+    0.45
+   ]
+  ],
+  "U3": [
+   "corner",
+   [
+    0.64,
+    0.77
+   ]
+  ],
+  "U5": [
+   "nearest",
+   [
+    0.25,
+    0.45
+   ]
+  ],
+  "U6": [
+   "nearest",
+   [
+    0.25,
+    0.43
+   ]
+  ],
+  "U7": [
+   "nearest",
+   [
+    0.25,
+    0.45
+   ]
+  ],
+  "U8": [
+   "nearest",
+   [
+    0.25,
+    0.43
+   ]
+  ],
+  "U9": [
+   "nearest",
+   [
+    0.25,
+    0.56
+   ]
+  ]
+ },
+ "vias": 567,
+ "vias_hole_shown_on_top": 433,
+ "vias_hole_shown_on_bottom": 374,
+ "aliases": {},
+ "labels": {
+  "top": 66,
+  "bottom": 96
+ },
+ "labels_over_copper": [
+  "C10",
+  "C11",
+  "C13",
+  "C14",
+  "C15",
+  "C17",
+  "C20",
+  "C22",
+  "C23",
+  "C24",
+  "C26",
+  "C27",
+  "C28",
+  "C29",
+  "C30",
+  "C52",
+  "C6",
+  "D15",
+  "D16",
+  "D7",
+  "D8",
+  "D9",
+  "JP8",
+  "R1",
+  "R10",
+  "R15",
+  "R17",
+  "R21",
+  "R23",
+  "R31",
+  "R33",
+  "R42",
+  "R45",
+  "R50",
+  "R8"
+ ],
+ "labels_not_placed": [
+  "C18",
+  "C19",
+  "C31",
+  "C32"
+ ],
+ "pixel_shorts": 0,
+ "traced_by_eye": [
+  {
+   "pins": "U10.17 - U9.3",
+   "path": "bottom 0.4 mm-pitch pin to a top chip: bottom track to a via, top track to U9 pin 3"
+  },
+  {
+   "pins": "U10.18 - U9.1",
+   "path": "bottom 0.4 mm-pitch pin to a top chip: bottom track round the next via to its own via, top track to U9 pin 1"
+  },
+  {
+   "pins": "U14.17 - U13.3",
+   "path": "bottom 0.4 mm-pitch pin to a top chip through one via"
+  },
+  {
+   "pins": "U14.19 - U13.4",
+   "path": "bottom 0.4 mm-pitch pin to a top chip through one via"
+  },
+  {
+   "pins": "U10.4 - U14.4",
+   "path": "two bottom 0.4 mm-pitch chips: via, inner 2 bus across the board (track order kept through both bends), via"
+  },
+  {
+   "pins": "U10.22 - R41.2",
+   "path": "bottom 0.4 mm-pitch pin, via, inner 3 track up the left side and across, via, top track"
+  },
+  {
+   "pins": "U14.22 - R49.2",
+   "path": "bottom 0.4 mm-pitch pin, via, inner 3 track down and across, via, top track"
+  },
+  {
+   "pins": "U6.13 - R18.2",
+   "path": "bottom 0.5 mm-pitch chip, numbered as seen from below, short bottom track past a via"
+  },
+  {
+   "pins": "C13.1 C14.1 C15.1 C16.1 FB2.2",
+   "path": "a small bottom pour, 0.15 mm from the ground pour around it"
+  },
+  {
+   "pins": "C26.1 C27.1 C28.1 C29.1 FB3.2",
+   "path": "a small bottom pour, 0.15 mm from the ground pour around it"
+  },
+  {
+   "pins": "C21.1 R26.1 J4.13",
+   "path": "a bottom shield pour beside another pour, a thin gap between them, thermal spokes"
+  },
+  {
+   "pins": "C34.1 R36.1 J5.14",
+   "path": "a bottom shield pour beside another pour, a thin gap between them, thermal spokes"
+  },
+  {
+   "pins": "D11.1 - J10.3",
+   "path": "top chip to a bottom connector's plated pin, counted from the bottom connector's dot"
+  },
+  {
+   "pins": "R58.1 - J11.5",
+   "path": "top passive to a bottom connector's plated pin"
+  },
+  {
+   "pins": "R38.2 - J6.4",
+   "path": "top passive to a bottom connector's plated pin"
+  }
+ ],
+ "not_followed_by_eye_removed_from_grading": [
+  "U12.28",
+  "U6.11",
+  "U6.12",
+  "U6.32"
+ ],
+ "pours_by_layer": {
+  "bottom": [
+   "/ECAT_0 - PHY/SHIELD",
+   "/ECAT_1 - PHY/SHIELD",
+   "5V0",
+   "GND",
+   "Net-(C13-Pad1)",
+   "Net-(C26-Pad1)",
+   "VDD_3V3"
+  ],
+  "inner4": [
+   "GND"
+  ],
+  "inner1": [
+   "VDD_3V3"
+  ],
+  "top": [
+   "GND"
+  ],
+  "inner2": [
+   "GND"
+  ],
+  "inner3": [
+   "GND"
+  ]
+ },
+ "narrowest_gap_between_pours_mm": {
+  "bottom": [
+   0.153,
+   "5V0",
+   "GND"
+  ],
+  "inner4": null,
+  "inner1": null,
+  "top": null,
+  "inner2": null,
+  "inner3": null
+ },
+ "narrowest_copper_gap_between_nets_mm": {
+  "top": 0.127,
+  "inner1": 0.149,
+  "inner2": 0.127,
+  "inner3": 0.127,
+  "inner4": 0.149,
+  "bottom": 0.132
+ },
+ "narrowest_copper_gap_between_nets_px": {
+  "top": 6.3,
+  "inner1": 7.4,
+  "inner2": 6.3,
+  "inner3": 6.3,
+  "inner4": 7.4,
+  "bottom": 6.6
+ },
+ "vias_in_pads": 64,
+ "vias_in_pads_of_graded_pins": 0,
+ "net_ties": [],
+ "parts_on_bottom": 100,
+ "bottom_parts_numbered_from_marks_seen_from_below": 20,
+ "graded_pins_on_bottom_parts": 196,
+ "graded_groups_across_both_sides": 12
+}

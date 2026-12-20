@@ -1,0 +1,79 @@
+{
+ "design_overlap_depth_mm": {
+  "base_a+knee_screw_a1": 0.0097,
+  "base_a+knee_screw_a2": 0.0097,
+  "leg_b+ankle_pin": 0.0975,
+  "leg_b+knee_screw_b1": 0.0097,
+  "leg_b+knee_screw_b2": 0.0097,
+  "fork+joint_screw_1": 0.0054,
+  "fork+joint_screw_2": 0.0054,
+  "ankle_foot+ankle_pin": 0.0989
+ },
+ "turns": {
+  "switch_foot": [
+   {
+    "axis": [
+     -4.971e-09,
+     -4.793976e-06,
+     0.999999999989
+    ],
+    "point": [
+     -3.980326977224343e-07,
+     6.183037220896425e-07,
+     -160.0249972029195
+    ],
+    "angle": 180
+   }
+  ]
+ },
+ "play": {
+  "tube_long_1": [
+   -12.0,
+   0.0
+  ],
+  "tube_long_2": [
+   -0.0,
+   12.34
+  ],
+  "tube_short_1": [
+   -2.0,
+   27.0
+  ],
+  "tube_short_2": [
+   -27.0,
+   2.34
+  ]
+ },
+ "ankle_foot_end_for_end": {
+  "distance_mm": 0.0,
+  "fits": true
+ },
+ "post_reversed": {
+  "post_screw": true,
+  "locknut": true,
+  "washer_1": true,
+  "washer_2": true
+ },
+ "post_reversed_fits": true,
+ "files": {
+  "post_screw": "part_01.step",
+  "switch_foot": "part_02.step",
+  "m3x16": "part_03.step",
+  "tube_short": "part_04.step",
+  "knee_screw": "part_05.step",
+  "fork": "part_06.step",
+  "washer": "part_07.step",
+  "pin_1.5x8": "part_08.step",
+  "ankle_pin": "part_09.step",
+  "joint_screw": "part_10.step",
+  "locknut": "part_11.step",
+  "ankle_foot": "part_12.step",
+  "m2.5x10": "part_13.step",
+  "tube_long": "part_14.step",
+  "switch_pin": "part_15.step"
+ },
+ "arm_span": [
+  3.0,
+  97.0
+ ]
+}

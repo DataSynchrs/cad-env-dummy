@@ -1,0 +1,4724 @@
+[
+ {
+  "group": 0,
+  "net": "VDD_3V3",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner1",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C12",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1130,
+     308
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C17",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1562,
+     277
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C20",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1674,
+     277
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C25",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1715,
+     1448
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C3",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1890,
+     373
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C30",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1238,
+     1523
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C33",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1126,
+     1523
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C37",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2015,
+     2059
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C38",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2286,
+     2055
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C39",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2285,
+     1975
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C4",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1526,
+     790
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C40",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     492,
+     2136
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C43",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     2400,
+     2350
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C45",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     626,
+     1890
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C46",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     620,
+     2162
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C47",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     706,
+     2160
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C48",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     2275,
+     1996
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C51",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     917,
+     1725
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C52",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1892,
+     1536
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C8",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2062,
+     316
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "FB1",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1446,
+     790
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "FB2",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1232,
+     722
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "FB3",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1568,
+     1078
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "JP2",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     570,
+     2450
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP4",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     350,
+     2107
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP5",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     350,
+     1599
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP6",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2232,
+     2450
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP9",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2450,
+     1723
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R1",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1583,
+     1280
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R11",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2161,
+     258
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R12",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     744,
+     407
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R15",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1465,
+     874
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R16",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1724,
+     430
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R17",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1826,
+     430
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R18",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1653,
+     388
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R19",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1491,
+     200
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R2",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1134,
+     1362
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R21",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1276,
+     562
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R22",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1123,
+     438
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R23",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1613,
+     693
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R24",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1613,
+     602
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R25",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1613,
+     1198
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R28",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1134,
+     1412
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R29",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1299,
+     1594
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R3",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1309,
+     200
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R32",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1677,
+     1362
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R34",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1188,
+     1198
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R35",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1188,
+     602
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R39",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2015,
+     1879
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R4",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1380,
+     1629
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R40",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2015,
+     1957
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R42",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     412,
+     2103
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R43",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     868,
+     1670
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R47",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     785,
+     1934
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R48",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     726,
+     1890
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R50",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     2400,
+     2241
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R51",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1942,
+     1583
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R9",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1964,
+     258
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U10",
+     "10"
+    ],
+    "side": "bottom",
+    "px": [
+     2062,
+     2035
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U10",
+     "20"
+    ],
+    "side": "bottom",
+    "px": [
+     2238,
+     2055
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U10",
+     "24"
+    ],
+    "side": "bottom",
+    "px": [
+     2238,
+     1975
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U13",
+     "8"
+    ],
+    "side": "top",
+    "px": [
+     2342,
+     2350
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "10"
+    ],
+    "side": "bottom",
+    "px": [
+     640,
+     1937
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     738,
+     2055
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "20"
+    ],
+    "side": "bottom",
+    "px": [
+     620,
+     2113
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "24"
+    ],
+    "side": "bottom",
+    "px": [
+     700,
+     2113
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "3"
+    ],
+    "side": "bottom",
+    "px": [
+     738,
+     2035
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 1,
+  "net": "GND",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C1",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1170,
+     1869
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C10",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1579,
+     824
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C11",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1579,
+     874
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C12",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1162,
+     308
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C13",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1330,
+     632
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C14",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1403,
+     668
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C15",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1302,
+     668
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C16",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1416,
+     709
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C17",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1562,
+     245
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C20",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1674,
+     229
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C21",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2350,
+     316
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C22",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1498,
+     1202
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C23",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1221,
+     976
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C24",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1221,
+     926
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C25",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1715,
+     1416
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C27",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1397,
+     1133
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C29",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1384,
+     1091
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C3",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1890,
+     341
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C30",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1238,
+     1555
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C33",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1126,
+     1571
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C34",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     450,
+     316
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C35",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     736,
+     2310
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C36",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2246,
+     1890
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C37",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2015,
+     2091
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C38",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2318,
+     2055
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C39",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2285,
+     1943
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C4",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1574,
+     790
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C40",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     460,
+     2136
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C41",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     598,
+     1520
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C42",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     707,
+     1520
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C43",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2400,
+     2318
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C44",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     785,
+     2116
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C45",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     594,
+     1890
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C46",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     620,
+     2194
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C47",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     739,
+     2160
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C48",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2275,
+     1964
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C49",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2221,
+     1741
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C5",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1270,
+     1365
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C50",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     2108,
+     1741
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C51",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     917,
+     1757
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C52",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1892,
+     1504
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C7",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     744,
+     450
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C8",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2062,
+     284
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C9",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1302,
+     598
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "J1",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1462,
+     2090
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "J10",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     285,
+     2325
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "J11",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     285,
+     1817
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "J6",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2325,
+     2515
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "J7",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2515,
+     2012
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "J8",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2515,
+     1505
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "J9",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     662,
+     2515
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R20",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1603,
+     489
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R26",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2250,
+     303
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R30",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1193,
+     1312
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R36",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     550,
+     303
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "SW1",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     883,
+     300
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U1",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1285,
+     1947
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U13",
+     "5"
+    ],
+    "side": "top",
+    "px": [
+     2245,
+     2350
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U3",
+     "10"
+    ],
+    "side": "top",
+    "px": [
+     1367,
+     1268
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U3",
+     "4"
+    ],
+    "side": "top",
+    "px": [
+     1400,
+     982
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U3",
+     "7"
+    ],
+    "side": "top",
+    "px": [
+     1302,
+     982
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U9",
+     "5"
+    ],
+    "side": "top",
+    "px": [
+     583,
+     2342
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 2,
+  "net": "5V0",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C1",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1170,
+     1837
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C41",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     630,
+     1520
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C42",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     675,
+     1520
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C49",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     2189,
+     1741
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C50",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2140,
+     1741
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "JP2",
+     "3"
+    ],
+    "side": "top",
+    "px": [
+     506,
+     2450
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP4",
+     "3"
+    ],
+    "side": "top",
+    "px": [
+     350,
+     2043
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP5",
+     "3"
+    ],
+    "side": "top",
+    "px": [
+     350,
+     1535
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP6",
+     "3"
+    ],
+    "side": "top",
+    "px": [
+     2168,
+     2450
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP8",
+     "3"
+    ],
+    "side": "top",
+    "px": [
+     2450,
+     2294
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "JP9",
+     "3"
+    ],
+    "side": "top",
+    "px": [
+     2450,
+     1787
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R44",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     473,
+     1782
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R52",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     2345,
+     1479
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U1",
+     "5"
+    ],
+    "side": "bottom",
+    "px": [
+     1238,
+     1837
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U12",
+     "10"
+    ],
+    "side": "top",
+    "px": [
+     675,
+     1582
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U16",
+     "10"
+    ],
+    "side": "top",
+    "px": [
+     2140,
+     1680
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 3,
+  "net": "Net-(C13-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C13",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1362,
+     632
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C14",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1372,
+     668
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C15",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1334,
+     668
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C16",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1367,
+     709
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "FB2",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1310,
+     722
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 4,
+  "net": "Net-(C26-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C26",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1438,
+     1167
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C27",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1428,
+     1133
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C28",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1466,
+     1133
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C29",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1433,
+     1091
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "FB3",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1489,
+     1078
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 5,
+  "net": "/ECAT_0 - PHY/SHIELD",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C21",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2350,
+     394
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "J4",
+     "13"
+    ],
+    "side": "bottom",
+    "px": [
+     2500,
+     507
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R26",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2250,
+     397
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 6,
+  "net": "/ECAT_1 - PHY/SHIELD",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C34",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     450,
+     394
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "J5",
+     "14"
+    ],
+    "side": "bottom",
+    "px": [
+     300,
+     507
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R36",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     550,
+     397
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 7,
+  "net": "Net-(C5-Pad1)",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C6",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1367,
+     875
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "FB1",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1367,
+     790
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "5"
+    ],
+    "side": "top",
+    "px": [
+     1367,
+     982
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 8,
+  "net": "/Sensor Channel #1/~{RST_n}",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C7",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     712,
+     450
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R12",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     712,
+     407
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "SW1",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     712,
+     300
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 9,
+  "net": "Net-(C10-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C10",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1611,
+     824
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "J4",
+     "5"
+    ],
+    "side": "bottom",
+    "px": [
+     1735,
+     824
+    ],
+    "rule": "row"
+   }
+  ]
+ },
+ {
+  "group": 10,
+  "net": "Net-(C11-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C11",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1611,
+     874
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "J4",
+     "6"
+    ],
+    "side": "bottom",
+    "px": [
+     1735,
+     874
+    ],
+    "rule": "row"
+   }
+  ]
+ },
+ {
+  "group": 11,
+  "net": "/ECAT_Extension/ANALOG_IN",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C2",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1442,
+     1805
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "R7",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1400,
+     1805
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 12,
+  "net": "/ECAT_1 - PHY/CEXT",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C22",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1466,
+     1202
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U8",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1462,
+     1277
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 13,
+  "net": "Net-(C23-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C23",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1189,
+     976
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "J5",
+     "5"
+    ],
+    "side": "bottom",
+    "px": [
+     1065,
+     976
+    ],
+    "rule": "row"
+   }
+  ]
+ },
+ {
+  "group": 14,
+  "net": "Net-(C24-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C24",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1189,
+     926
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "J5",
+     "6"
+    ],
+    "side": "bottom",
+    "px": [
+     1065,
+     926
+    ],
+    "rule": "row"
+   }
+  ]
+ },
+ {
+  "group": 15,
+  "net": "GND",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C26",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1470,
+     1167
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "C28",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1498,
+     1133
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 16,
+  "net": "VDD_3V3",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C35",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     736,
+     2342
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U9",
+     "8"
+    ],
+    "side": "top",
+    "px": [
+     680,
+     2342
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 17,
+  "net": "/Sensor Channel #2/LDO_OUT",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C36",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2214,
+     1890
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U10",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2200,
+     1937
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 18,
+  "net": "/Sensor Channel #1/LDO_OUT",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C44",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     785,
+     2084
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U14",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     738,
+     2075
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 19,
+  "net": "Net-(C5-Pad1)",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C5",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1302,
+     1365
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "8"
+    ],
+    "side": "top",
+    "px": [
+     1302,
+     1268
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 20,
+  "net": "/ECAT_0 - PHY/CEXT",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "C9",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1334,
+     598
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U6",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1338,
+     523
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 21,
+  "net": "/Sensor Channel #1/SPI_~{CS_n}",
+  "views": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "D11",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2444,
+     2156
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "J10",
+     "3"
+    ],
+    "side": "bottom",
+    "px": [
+     285,
+     2200
+    ],
+    "rule": "row"
+   }
+  ]
+ },
+ {
+  "group": 22,
+  "net": "Net-(D2-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "D2",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2012,
+     274
+    ],
+    "rule": "diode"
+   },
+   {
+    "pin": [
+     "R8",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2012,
+     335
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 23,
+  "net": "Net-(D2-Pad2)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "D2",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2012,
+     226
+    ],
+    "rule": "diode"
+   },
+   {
+    "pin": [
+     "R9",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1964,
+     226
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 24,
+  "net": "Net-(D3-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "D3",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2112,
+     274
+    ],
+    "rule": "diode"
+   },
+   {
+    "pin": [
+     "R10",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     2112,
+     335
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 25,
+  "net": "/Sensor Channel #1/SL_P",
+  "views": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "J11",
+     "5"
+    ],
+    "side": "bottom",
+    "px": [
+     285,
+     1567
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R58",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2450,
+     1552
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 26,
+  "net": "Net-(J4-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "J4",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1735,
+     570
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R24",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1613,
+     570
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 27,
+  "net": "Net-(J4-Pad12)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "J4",
+     "12"
+    ],
+    "side": "bottom",
+    "px": [
+     1735,
+     1230
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R25",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1613,
+     1230
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 28,
+  "net": "/ECAT_0 - PHY/LED_TX_RX_STATUS",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner2"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "J4",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1735,
+     661
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R23",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1613,
+     661
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 29,
+  "net": "Net-(J5-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "J5",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1065,
+     1230
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R34",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1188,
+     1230
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 30,
+  "net": "Net-(J5-Pad12)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "J5",
+     "12"
+    ],
+    "side": "bottom",
+    "px": [
+     1065,
+     570
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R35",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1188,
+     570
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 31,
+  "net": "/Sensor Channel #2/RS485_N",
+  "views": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "J6",
+     "4"
+    ],
+    "side": "bottom",
+    "px": [
+     2138,
+     2515
+    ],
+    "rule": "row"
+   },
+   {
+    "pin": [
+     "R38",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     647,
+     2450
+    ],
+    "rule": "either"
+   }
+  ]
+ },
+ {
+  "group": 32,
+  "net": "/ECAT_Extension/OSC_in",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R14",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1505,
+     906
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1498,
+     982
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 33,
+  "net": "/ECAT_Extension/OSC_en",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R15",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1465,
+     906
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1465,
+     982
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 34,
+  "net": "/ECAT_0 - PHY/ECAT_RX_D3",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner2"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R18",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1622,
+     388
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U6",
+     "13"
+    ],
+    "side": "bottom",
+    "px": [
+     1523,
+     388
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 35,
+  "net": "/ECAT_0 - PHY/ECAT_RX_ER",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner3"
+  ],
+  "near_other_pour": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R19",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1459,
+     200
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U6",
+     "20"
+    ],
+    "side": "bottom",
+    "px": [
+     1412,
+     277
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 36,
+  "net": "/ECAT_0 - PHY/RBias",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R20",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1572,
+     489
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U6",
+     "10"
+    ],
+    "side": "bottom",
+    "px": [
+     1523,
+     462
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 37,
+  "net": "/ECAT_0 - PHY/ModeSelect",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R21",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1308,
+     562
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U6",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1312,
+     523
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 38,
+  "net": "/ECAT_0 - PHY/Strap2_LED_TX_RX_STATUS",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R22",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1155,
+     438
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U6",
+     "30"
+    ],
+    "side": "bottom",
+    "px": [
+     1277,
+     438
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 39,
+  "net": "/ECAT_0 - PHY/25MHz_OSC_in",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R27",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1320,
+     906
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "6"
+    ],
+    "side": "top",
+    "px": [
+     1335,
+     982
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 40,
+  "net": "/ECAT_1 - PHY/ECAT_RX_D3",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner2"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R28",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1166,
+     1412
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U8",
+     "13"
+    ],
+    "side": "bottom",
+    "px": [
+     1277,
+     1412
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 41,
+  "net": "/ECAT_Extension/ECAT0_INT",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner3"
+  ],
+  "near_other_pour": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R3",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1341,
+     200
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U6",
+     "21"
+    ],
+    "side": "bottom",
+    "px": [
+     1388,
+     277
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 42,
+  "net": "/ECAT_1 - PHY/RBias",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R30",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1225,
+     1312
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U8",
+     "10"
+    ],
+    "side": "bottom",
+    "px": [
+     1277,
+     1338
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 43,
+  "net": "/ECAT_1 - PHY/ModeSelect",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R31",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1492,
+     1238
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U8",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1488,
+     1277
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 44,
+  "net": "/ECAT_1 - PHY/Strap2_LED_TX_RX_STATUS",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R32",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1645,
+     1362
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U8",
+     "30"
+    ],
+    "side": "bottom",
+    "px": [
+     1523,
+     1362
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 45,
+  "net": "/ECAT_Extension/ECAT1_INT",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner3"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R4",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     1412,
+     1629
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U8",
+     "21"
+    ],
+    "side": "bottom",
+    "px": [
+     1412,
+     1523
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 46,
+  "net": "/Sensor Channel #2/~{IRQ_n}",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R40",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     2015,
+     1989
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U10",
+     "8"
+    ],
+    "side": "bottom",
+    "px": [
+     2062,
+     1995
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 47,
+  "net": "/Sensor Channel #2/25MHz_OSC_in_1",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R41",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1300,
+     1434
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "9"
+    ],
+    "side": "top",
+    "px": [
+     1335,
+     1268
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 48,
+  "net": "/Sensor Channel #2/RS485_OSC_in",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner3",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R41",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1300,
+     1466
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U10",
+     "22"
+    ],
+    "side": "bottom",
+    "px": [
+     2238,
+     2015
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 49,
+  "net": "/Sensor Channel #2/SSI_~{CS_n}",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "inner3",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R43",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     836,
+     1670
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U12",
+     "27"
+    ],
+    "side": "top",
+    "px": [
+     700,
+     1818
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 50,
+  "net": "Net-(R44-Pad1)",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R44",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     473,
+     1750
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U12",
+     "20"
+    ],
+    "side": "top",
+    "px": [
+     532,
+     1750
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 51,
+  "net": "/Sensor Channel #2/25MHz_OSC_in_2",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R45",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1475,
+     1434
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "11"
+    ],
+    "side": "top",
+    "px": [
+     1400,
+     1268
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 52,
+  "net": "/Sensor Channel #1/RS485_~{CS_n}",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R47",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     785,
+     1966
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U14",
+     "6"
+    ],
+    "side": "bottom",
+    "px": [
+     738,
+     1975
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 53,
+  "net": "/Sensor Channel #1/~{IRQ_n}",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R48",
+     "2"
+    ],
+    "side": "bottom",
+    "px": [
+     694,
+     1890
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U14",
+     "8"
+    ],
+    "side": "bottom",
+    "px": [
+     680,
+     1937
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 54,
+  "net": "/Sensor Channel #1/25MHz_OSC_in_1",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R49",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1525,
+     1434
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "13"
+    ],
+    "side": "top",
+    "px": [
+     1465,
+     1268
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 55,
+  "net": "/Sensor Channel #1/RS485_OSC_in",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner3",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R49",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1525,
+     1466
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U14",
+     "22"
+    ],
+    "side": "bottom",
+    "px": [
+     660,
+     2113
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 56,
+  "net": "/Sensor Channel #1/SSI_~{CS_n}",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "inner2",
+   "inner3",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R51",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1974,
+     1583
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U16",
+     "27"
+    ],
+    "side": "top",
+    "px": [
+     2115,
+     1443
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 57,
+  "net": "Net-(R52-Pad1)",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R52",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     2345,
+     1511
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U16",
+     "20"
+    ],
+    "side": "top",
+    "px": [
+     2283,
+     1511
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 58,
+  "net": "/Sensor Channel #1/25MHz_OSC_in_2",
+  "views": [
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "top"
+  ],
+  "near_other_pour": [
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R53",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     1584,
+     1268
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U3",
+     "14"
+    ],
+    "side": "top",
+    "px": [
+     1498,
+     1268
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 59,
+  "net": "/Sensor Channel #1/SSI_OSC_in",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "inner2",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R53",
+     "2"
+    ],
+    "side": "top",
+    "px": [
+     1616,
+     1268
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U16",
+     "22"
+    ],
+    "side": "top",
+    "px": [
+     2240,
+     1443
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 60,
+  "net": "/Analog_lim",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R6",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1400,
+     1947
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U1",
+     "3"
+    ],
+    "side": "bottom",
+    "px": [
+     1333,
+     1947
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 61,
+  "net": "Net-(R7-Pad1)",
+  "views": [
+   "bottom"
+  ],
+  "tracks_or_pours_on": [
+   "bottom"
+  ],
+  "near_other_pour": [
+   "bottom"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "R7",
+     "1"
+    ],
+    "side": "bottom",
+    "px": [
+     1400,
+     1837
+    ],
+    "rule": "either"
+   },
+   {
+    "pin": [
+     "U1",
+     "4"
+    ],
+    "side": "bottom",
+    "px": [
+     1333,
+     1837
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 62,
+  "net": "/Sensor Channel #2/RS485_Tx_En",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "top"
+  ],
+  "near_other_pour": [
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "U10",
+     "17"
+    ],
+    "side": "bottom",
+    "px": [
+     2180,
+     2113
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U9",
+     "3"
+    ],
+    "side": "top",
+    "px": [
+     615,
+     2193
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 63,
+  "net": "/Sensor Channel #2/RS485_Rx",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "U10",
+     "18"
+    ],
+    "side": "bottom",
+    "px": [
+     2200,
+     2113
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U9",
+     "1"
+    ],
+    "side": "top",
+    "px": [
+     680,
+     2193
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 64,
+  "net": "/Sensor Channel #1/MISO",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner2",
+   "inner3",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "U10",
+     "4"
+    ],
+    "side": "bottom",
+    "px": [
+     2140,
+     1937
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "4"
+    ],
+    "side": "bottom",
+    "px": [
+     738,
+     2015
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 65,
+  "net": "/Sensor Channel #1/~{RST_n}",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "inner2",
+   "inner3",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "U10",
+     "9"
+    ],
+    "side": "bottom",
+    "px": [
+     2062,
+     2015
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "9"
+    ],
+    "side": "bottom",
+    "px": [
+     660,
+     1937
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 66,
+  "net": "/Sensor Channel #1/RS485_Tx_En",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "U13",
+     "3"
+    ],
+    "side": "top",
+    "px": [
+     2277,
+     2200
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "17"
+    ],
+    "side": "bottom",
+    "px": [
+     562,
+     2055
+    ],
+    "rule": "chip"
+   }
+  ]
+ },
+ {
+  "group": 67,
+  "net": "/Sensor Channel #1/RS485_Tx",
+  "views": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "tracks_or_pours_on": [
+   "bottom",
+   "top"
+  ],
+  "near_other_pour": [
+   "bottom",
+   "inner1",
+   "inner2",
+   "inner3",
+   "inner4",
+   "top"
+  ],
+  "pins": [
+   {
+    "pin": [
+     "U13",
+     "4"
+    ],
+    "side": "top",
+    "px": [
+     2245,
+     2200
+    ],
+    "rule": "chip"
+   },
+   {
+    "pin": [
+     "U14",
+     "19"
+    ],
+    "side": "bottom",
+    "px": [
+     600,
+     2113
+    ],
+    "rule": "chip"
+   }
+  ]
+ }
+]

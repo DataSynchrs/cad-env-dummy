@@ -1,0 +1,28 @@
+CHANGE NOTE CN-047
+Assembly: Knee joint KJ-100
+Change:   Rev A -> Rev B
+Reason:   Higher joint load: the deep groove ball bearings 6001 are replaced by 6201 at both positions.
+
+Rev A is the twelve STEP files in parts/, one per part instance, under neutral names. Each file has its part at an
+arbitrary position: they are not assembled. There is no drawing and no parts list. The joint is made of:
+a housing; an output shaft with a flange; two bearings 6001; an outer spacer between the bearings' outer rings;
+an inner spacer on the shaft between their inner rings; a cover with a centring spigot; a circlip in a groove of
+the shaft; four cover screws (their shanks are modelled at the thread's minor diameter).
+
+How it goes together (Rev A and Rev B alike)
+- The housing's bearing seat ends at a shoulder. Bearing A sits against that shoulder; bearing B is clamped by
+  the cover's spigot. The cover sits on the housing's front face, its four holes over the housing's four tapped
+  holes, one screw in each, the screw heads on the cover.
+- Outer stack, closed with no gap: housing shoulder, bearing A, outer spacer, bearing B, cover spigot.
+- Inner stack: shaft shoulder (against bearing A's inner ring), bearing A, inner spacer, bearing B, circlip (in
+  the shaft's groove). The stack has an axial play, between the inner spacer and bearing B.
+
+Change
+1. Replace both bearings by the 6201 library model, library/bearing_6201.step, in the same places in the stacks.
+2. Revise every part that, once the bearings are 6201, no longer meets the mounting rules
+   (standards/bearings.txt) or the fits (standards/fits.txt), so that it meets them. On a revised part, change
+   only what the rules require; everything else on it stays exactly as it is.
+3. Keep both stacks as Rev A has them: the outer stack closed, the inner stack with the same axial play as Rev A.
+4. Every part that the rules do not require to change stays exactly as it is.
+5. Nothing may occupy the space of another part, except the designed interference fit of the shaft journals
+   in the bearing bores.

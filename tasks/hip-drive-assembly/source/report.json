@@ -1,0 +1,793 @@
+{
+ "parts": 126,
+ "kinds": 33,
+ "supplied_files": 35,
+ "fasteners_dropped": [
+  "fastener_shcs_m2.5_004",
+  "fastener_shcs_m2.5_005",
+  "fastener_shcs_m2.5_006",
+  "fastener_shcs_m2.5_007",
+  "fastener_shcs_m2.5_008",
+  "fastener_shcs_m2.5_009",
+  "fastener_shcs_m2.5_010",
+  "fastener_shcs_m2.5_011",
+  "fastener_shcs_m2.5_012",
+  "fastener_shcs_m2.5_013",
+  "fastener_shcs_m2.5_014",
+  "fastener_shcs_m2.5_015",
+  "fastener_shcs_m2.5_016",
+  "fastener_shcs_m2.5_017",
+  "fastener_shcs_m2.5_026",
+  "fastener_shcs_m2.5_027",
+  "fastener_shcs_m2.5_028",
+  "fastener_shcs_m2.5_029",
+  "fastener_shcs_m2.5_030",
+  "fastener_shcs_m2.5_031",
+  "fastener_shcs_m2.5_032",
+  "fastener_shcs_m2.5_033",
+  "fastener_shcs_m2.5_10",
+  "fastener_shcs_m2.5_6",
+  "fastener_shcs_m3_001",
+  "fastener_shcs_m3_004",
+  "fastener_shcs_m3_006",
+  "fastener_shcs_m3_007",
+  "fastener_shcs_m3_008",
+  "fastener_shcs_m3_009",
+  "fastener_shcs_m3_014",
+  "fastener_shcs_m3_015",
+  "fastener_shcs_m3_016",
+  "fastener_shcs_m3_017",
+  "fastener_shcs_m3_028",
+  "fastener_shcs_m3_029",
+  "fasteners_m3_washer002",
+  "fasteners_m3_washer003"
+ ],
+ "source_overlap_depths_mm": {
+  "base_front_panel+body_screw_panel_1": 0.0159,
+  "base_front_panel+body_screw_panel_2": 0.0159,
+  "base_front_panel+body_screw_panel_7": 0.0159,
+  "base_front_panel+body_screw_panel_8": 0.0159,
+  "body_side_panel_left+body_screw_panel_3": 0.0159,
+  "body_side_panel_left+body_screw_panel_4": 0.0159,
+  "body_side_panel_right+body_screw_panel_5": 0.0159,
+  "body_side_panel_right+body_screw_panel_6": 0.0159,
+  "flex_pulley_output+flex_bearing_61705_1": 0.0898,
+  "flex_pulley_output+flex_bearing_61705_2": 0.0837,
+  "flex_roller_1+flex_belt_long": 0.0067,
+  "flex_roller_2+flex_belt_long": 0.0067,
+  "flex_stator+flex_screw_stator_1": 0.0957,
+  "flex_stator+flex_screw_stator_2": 0.0957,
+  "flex_stator+flex_screw_stator_3": 0.0957,
+  "flex_stator+flex_screw_stator_4": 0.0957,
+  "hipl_housing_aa_left+hipl_bearing_mr84_1": 0.0196,
+  "hipl_housing_aa_left+hipl_bearing_mr84_2": 0.0197,
+  "hipl_housing_aa_left+hipl_bearing_mr84_3": 0.0197,
+  "hipl_housing_aa_left+hipl_screw_axle_1": 0.2344,
+  "hipl_housing_aa_left+hipl_screw_axle_2": 0.2344,
+  "hipl_housing_aa_left+hipl_screw_panel_1": 0.0159,
+  "hipl_housing_aa_left+hipl_screw_panel_2": 0.0159,
+  "hipl_housing_aa_left+hipl_screw_panel_3": 0.0159,
+  "hipl_housing_aa_left+hipl_screw_plastic_1": 0.2372,
+  "hipl_housing_aa_left+hipl_screw_plastic_2": 0.2372,
+  "hipl_housing_aa_left+hipl_screw_stator_1": 0.0208,
+  "hipl_housing_aa_left+hipl_screw_stator_2": 0.0208,
+  "hipl_housing_aa_left+hipl_screw_stator_3": 0.0208,
+  "hipl_housing_aa_left+hipl_screw_stator_4": 0.0208,
+  "hipl_pulley_output+hipl_bearing_61705_1": 0.0898,
+  "hipl_pulley_output+hipl_bearing_61705_2": 0.0837,
+  "hipl_roller_1+hipl_belt_long": 0.0067,
+  "hipl_roller_2+hipl_belt_long": 0.0067,
+  "hipl_stator+hipl_screw_stator_1": 0.0957,
+  "hipl_stator+hipl_screw_stator_2": 0.0957,
+  "hipl_stator+hipl_screw_stator_3": 0.0957,
+  "hipl_stator+hipl_screw_stator_4": 0.0957,
+  "hipr_housing_aa_right+hipr_bearing_mr84_1": 0.0196,
+  "hipr_housing_aa_right+hipr_bearing_mr84_2": 0.0197,
+  "hipr_housing_aa_right+hipr_bearing_mr84_3": 0.0197,
+  "hipr_housing_aa_right+hipr_screw_axle_1": 0.2344,
+  "hipr_housing_aa_right+hipr_screw_axle_2": 0.2344,
+  "hipr_housing_aa_right+hipr_screw_panel_1": 0.0159,
+  "hipr_housing_aa_right+hipr_screw_panel_2": 0.0159,
+  "hipr_housing_aa_right+hipr_screw_panel_3": 0.0159,
+  "hipr_housing_aa_right+hipr_screw_plastic_1": 0.2372,
+  "hipr_housing_aa_right+hipr_screw_plastic_2": 0.2372,
+  "hipr_housing_aa_right+hipr_screw_stator_1": 0.0207,
+  "hipr_housing_aa_right+hipr_screw_stator_2": 0.0208,
+  "hipr_housing_aa_right+hipr_screw_stator_3": 0.0207,
+  "hipr_housing_aa_right+hipr_screw_stator_4": 0.0208,
+  "hipr_pulley_bore+hipr_belt_short": 0.0101,
+  "hipr_pulley_output+hipr_bearing_61705_1": 0.0898,
+  "hipr_pulley_output+hipr_bearing_61705_2": 0.0837,
+  "hipr_roller_1+hipr_belt_long": 0.0067,
+  "hipr_roller_2+hipr_belt_long": 0.0067,
+  "hipr_stator+hipr_screw_stator_1": 0.0957,
+  "hipr_stator+hipr_screw_stator_2": 0.0957,
+  "hipr_stator+hipr_screw_stator_3": 0.0957,
+  "hipr_stator+hipr_screw_stator_4": 0.0957,
+  "joint_bearing_25x20+joint_flexion_structure": 0.0084,
+  "joint_flexion_structure+flex_bearing_mr84_1": 0.0197,
+  "joint_flexion_structure+flex_bearing_mr84_2": 0.0196,
+  "joint_flexion_structure+flex_bearing_mr84_3": 0.0197,
+  "joint_flexion_structure+flex_screw_axle_1": 0.2344,
+  "joint_flexion_structure+flex_screw_axle_2": 0.2344,
+  "joint_flexion_structure+flex_screw_plastic_1": 0.2372,
+  "joint_flexion_structure+flex_screw_plastic_2": 0.2372,
+  "joint_flexion_structure+flex_screw_stator_1": 0.0207,
+  "joint_flexion_structure+flex_screw_stator_2": 0.0207,
+  "joint_flexion_structure+flex_screw_stator_3": 0.0208,
+  "joint_flexion_structure+flex_screw_stator_4": 0.0208
+ },
+ "pinched_allowances_mm": {
+  "bearing_61705+pulley_output": 0.1734
+ },
+ "play_mm": {
+  "flex_pulley_bore": [
+   -1.3,
+   0.49999999999999994
+  ],
+  "flex_pulley_output": [
+   -0.5,
+   0.6
+  ],
+  "hipr_bearing_694": [
+   -2.6999999999999984,
+   0.0
+  ],
+  "hipr_belt_short": [
+   -0.35,
+   1.4000000000000006
+  ],
+  "hipr_belt_long": [
+   -0.8000000000000002,
+   0.49999999999999994
+  ],
+  "hipl_pulley_output": [
+   -0.0,
+   0.15000000000000002
+  ],
+  "hipr_pulley_bore": [
+   -1.2000000000000002,
+   0.49999999999999994
+  ],
+  "flex_bearing_694": [
+   -2.6999999999999984,
+   0.0
+  ],
+  "flex_belt_short": [
+   -0.35,
+   1.4000000000000006
+  ],
+  "hipl_bearing_694": [
+   -2.6999999999999984,
+   0.0
+  ],
+  "hipl_pulley_bore": [
+   -1.3,
+   0.49999999999999994
+  ],
+  "hipr_pulley_output": [
+   -0.4,
+   0.6
+  ],
+  "flex_belt_long": [
+   -0.9000000000000002,
+   0.39999999999999997
+  ],
+  "hipl_belt_short": [
+   -0.35,
+   1.4000000000000006
+  ],
+  "hipl_belt_long": [
+   -0.9000000000000002,
+   0.39999999999999997
+  ]
+ },
+ "other_right_placements": {
+  "body_back_panel": [
+   [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     60.5,
+     103.2
+    ],
+    180
+   ]
+  ],
+  "flex_bearing_694": [
+   [
+    [
+     0.0,
+     0.707107,
+     -0.707107
+    ],
+    [
+     -58.291135,
+     -0.0,
+     70.39
+    ],
+    180
+   ]
+  ],
+  "flex_belt_long": [
+   [
+    [
+     -0.0,
+     -0.573539,
+     0.819178
+    ],
+    [
+     -70.6,
+     -24.069603,
+     60.868286
+    ],
+    180
+   ]
+  ],
+  "flex_motor_shaft": [
+   [
+    [
+     -0.0,
+     0.698132,
+     0.715969
+    ],
+    [
+     -57.917065,
+     0.0,
+     70.39
+    ],
+    180
+   ]
+  ],
+  "flex_pulley_bore": [
+   [
+    [
+     -0.0,
+     0.843091,
+     -0.537771
+    ],
+    [
+     -62.888741,
+     0.0,
+     26.49
+    ],
+    180
+   ]
+  ],
+  "flex_pulley_output": [
+   [
+    [
+     0.0,
+     1.0,
+     -0.0
+    ],
+    [
+     -70.804239,
+     -40.09,
+     83.75
+    ],
+    180
+   ]
+  ],
+  "flex_pulley_shaft": [
+   [
+    [
+     -0.0,
+     0.707107,
+     -0.707107
+    ],
+    [
+     -67.000014,
+     -0.0,
+     26.49
+    ],
+    180
+   ]
+  ],
+  "flex_stator": [
+   [
+    [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    [
+     -60.463075,
+     -0.0,
+     70.39
+    ],
+    90
+   ],
+   [
+    [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    [
+     -60.463075,
+     -0.0,
+     70.39
+    ],
+    180
+   ],
+   [
+    [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    [
+     -60.463075,
+     -0.0,
+     70.39
+    ],
+    270
+   ]
+  ],
+  "hipl_bearing_694": [
+   [
+    [
+     0.994513,
+     -0.104613,
+     -0.0
+    ],
+    [
+     -25.91,
+     13.36,
+     125.908865
+    ],
+    180
+   ]
+  ],
+  "hipl_belt_long": [
+   [
+    [
+     0.573539,
+     0.819178,
+     -0.0
+    ],
+    [
+     -49.97999,
+     22.881162,
+     113.6
+    ],
+    180
+   ]
+  ],
+  "hipl_motor_shaft": [
+   [
+    [
+     0.698132,
+     0.715969,
+     0.0
+    ],
+    [
+     -25.91,
+     13.36,
+     126.282935
+    ],
+    180
+   ]
+  ],
+  "hipl_pulley_bore": [
+   [
+    [
+     0.92161,
+     -0.388117,
+     -0.0
+    ],
+    [
+     -25.91,
+     57.26,
+     121.311259
+    ],
+    180
+   ]
+  ],
+  "hipl_pulley_output": [
+   [
+    [
+     0.0,
+     -0.0,
+     1.0
+    ],
+    [
+     -66.0,
+     0.0,
+     121.925
+    ],
+    180
+   ]
+  ],
+  "hipl_pulley_shaft": [
+   [
+    [
+     -0.23898,
+     0.971024,
+     0.0
+    ],
+    [
+     -25.91,
+     57.26,
+     117.199986
+    ],
+    180
+   ]
+  ],
+  "hipl_stator": [
+   [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     -25.91,
+     13.36,
+     123.736925
+    ],
+    90
+   ],
+   [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     -25.91,
+     13.36,
+     123.736925
+    ],
+    180
+   ],
+   [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     -25.91,
+     13.36,
+     123.736925
+    ],
+    270
+   ]
+  ],
+  "hipr_bearing_694": [
+   [
+    [
+     0.934397,
+     -0.356234,
+     0.0
+    ],
+    [
+     25.91,
+     13.36,
+     125.908865
+    ],
+    180
+   ]
+  ],
+  "hipr_belt_long": [
+   [
+    [
+     -0.573539,
+     0.819178,
+     -0.0
+    ],
+    [
+     49.97999,
+     22.881162,
+     113.7
+    ],
+    180
+   ]
+  ],
+  "hipr_motor_shaft": [
+   [
+    [
+     0.698132,
+     0.715969,
+     -0.0
+    ],
+    [
+     25.91,
+     13.36,
+     126.282935
+    ],
+    180
+   ]
+  ],
+  "hipr_pulley_bore": [
+   [
+    [
+     0.630858,
+     0.775899,
+     0.0
+    ],
+    [
+     25.91,
+     57.26,
+     121.311259
+    ],
+    180
+   ]
+  ],
+  "hipr_pulley_output": [
+   [
+    [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    [
+     66.0,
+     -0.0,
+     113.395761
+    ],
+    180
+   ]
+  ],
+  "hipr_pulley_shaft": [
+   [
+    [
+     0.942201,
+     0.335048,
+     0.0
+    ],
+    [
+     25.91,
+     57.26,
+     117.199986
+    ],
+    180
+   ]
+  ],
+  "hipr_stator": [
+   [
+    [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    [
+     25.91,
+     13.36,
+     123.736925
+    ],
+    90
+   ],
+   [
+    [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    [
+     25.91,
+     13.36,
+     123.736925
+    ],
+    180
+   ],
+   [
+    [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    [
+     25.91,
+     13.36,
+     123.736925
+    ],
+    270
+   ]
+  ]
+ },
+ "spares": {
+  "roller": {
+   "volume": 228.945,
+   "least_excess_depth_at_each_seat_mm": [
+    0.3288,
+    0.3288,
+    0.3288,
+    0.3288,
+    0.3288,
+    0.3288
+   ]
+  },
+  "bearing_mr84": {
+   "volume": 142.281,
+   "least_excess_depth_at_each_seat_mm": [
+    0.3553,
+    0.3539,
+    0.3539,
+    0.3553,
+    0.3539,
+    0.3539,
+    0.3553,
+    0.3539,
+    0.3539
+   ]
+  }
+ },
+ "pose_point": [
+  -70.75,
+  -40.09,
+  83.75
+ ],
+ "files": {
+  "part_001.step": "P-4131",
+  "part_002.step": "P-4128",
+  "part_003.step": "P-4121",
+  "part_004.step": "P-4118",
+  "part_005.step": "P-4107",
+  "part_006.step": "spare_bearing_mr84",
+  "part_007.step": "P-4117",
+  "part_008.step": "P-4108",
+  "part_009.step": "spare_roller",
+  "part_010.step": "P-4132",
+  "part_011.step": "P-4123",
+  "part_012.step": "P-4115",
+  "part_013.step": "P-4125",
+  "part_014.step": "P-4129",
+  "part_015.step": "P-4120",
+  "part_016.step": "P-4119",
+  "part_017.step": "P-4103",
+  "part_018.step": "P-4122",
+  "part_019.step": "P-4104",
+  "part_020.step": "P-4110",
+  "part_021.step": "P-4101",
+  "part_022.step": "P-4102",
+  "part_023.step": "P-4113",
+  "part_024.step": "P-4130",
+  "part_025.step": "P-4109",
+  "part_026.step": "P-4126",
+  "part_027.step": "P-4112",
+  "part_028.step": "P-4106",
+  "part_029.step": "P-4111",
+  "part_030.step": "P-4114",
+  "part_031.step": "P-4124",
+  "part_032.step": "P-4105",
+  "part_033.step": "P-4116",
+  "part_034.step": "P-4127"
+ },
+ "kinds_by_number": {
+  "P-4101": [
+   "back_panel",
+   1
+  ],
+  "P-4108": [
+   "bearing_25x20",
+   2
+  ],
+  "P-4125": [
+   "bearing_61705",
+   6
+  ],
+  "P-4118": [
+   "bearing_683",
+   6
+  ],
+  "P-4103": [
+   "bearing_694",
+   3
+  ],
+  "P-4124": [
+   "bearing_mr84",
+   9
+  ],
+  "P-4117": [
+   "belt_long",
+   3
+  ],
+  "P-4110": [
+   "belt_short",
+   3
+  ],
+  "P-4130": [
+   "brass_spacer",
+   3
+  ],
+  "P-4126": [
+   "code_wheel",
+   3
+  ],
+  "P-4123": [
+   "code_wheel_hub",
+   3
+  ],
+  "P-4120": [
+   "encoder_module",
+   3
+  ],
+  "P-4111": [
+   "flexion_structure",
+   1
+  ],
+  "P-4128": [
+   "housing_aa_left",
+   1
+  ],
+  "P-4105": [
+   "housing_aa_right",
+   1
+  ],
+  "P-4115": [
+   "motor_shaft",
+   3
+  ],
+  "P-4119": [
+   "pulley_bore",
+   3
+  ],
+  "P-4109": [
+   "pulley_motor",
+   3
+  ],
+  "P-4106": [
+   "pulley_output",
+   3
+  ],
+  "P-4121": [
+   "pulley_shaft",
+   3
+  ],
+  "P-4104": [
+   "roller",
+   6
+  ],
+  "P-4116": [
+   "rotor",
+   3
+  ],
+  "P-4112": [
+   "screw_axle",
+   6
+  ],
+  "P-4107": [
+   "screw_joint",
+   2
+  ],
+  "P-4127": [
+   "screw_panel",
+   14
+  ],
+  "P-4132": [
+   "screw_plastic",
+   6
+  ],
+  "P-4131": [
+   "screw_stator",
+   12
+  ],
+  "P-4102": [
+   "side_panel_left",
+   1
+  ],
+  "P-4114": [
+   "side_panel_right",
+   1
+  ],
+  "P-4113": [
+   "stator",
+   3
+  ],
+  "P-4129": [
+   "washer_axle",
+   6
+  ],
+  "P-4122": [
+   "washer_joint",
+   2
+  ]
+ }
+}
