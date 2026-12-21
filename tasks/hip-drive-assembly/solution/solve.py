@@ -97,10 +97,19 @@ if FAULT == "encoder_turned":            # right abduction drive: encoder module
 if FAULT == "rollers_reversed":          # flexion drive: both tensioner rollers end for end, lips off their bearings
     for n in named("flex", "roller"):
         flip(n)
-if FAULT == "short_belt_off_teeth":      # flexion drive: toothed-bore pulley and short belt each inside its own
-    bore, belt = MOTIONS["flex_pulley_bore"]["play"], MOTIONS["flex_belt_short"]["play"]   # range, apart
-    shapes["flex_pulley_bore"].translate(V(*bore["axis"]) * bore["max"])
-    shapes["flex_belt_short"].translate(V(*belt["axis"]) * belt["max"])
+if FAULT == "short_belt_off_teeth":      # toothed-bore pulley and short belt each inside its own range, moved
+    best = None                          # apart as far as their ranges allow (the drive where that is furthest)
+    for unit in ("hipl", "hipr", "flex"):
+        bore, belt = MOTIONS[f"{unit}_pulley_bore"]["play"], MOTIONS[f"{unit}_belt_short"]["play"]
+        along = V(*bore["axis"]).dot(V(*belt["axis"]))
+        for p in (bore["min"], bore["max"]):
+            for b in (belt["min"], belt["max"]):
+                apart = abs(b - p * along)
+                if best is None or apart > best[0]:
+                    best = (apart, unit, p, b, bore, belt)
+    _, unit, p, b, bore, belt = best
+    shapes[f"{unit}_pulley_bore"].translate(V(*bore["axis"]) * p)
+    shapes[f"{unit}_belt_short"].translate(V(*belt["axis"]) * b)
 if FAULT == "pose_off":                  # the flexion structure and all it carries 15 degrees off the stated pose
     ab = DATA["abduction_axis"]
     for n in named("joint") + named("flex") + ["hipl_pulley_output"]:
@@ -136,6 +145,20 @@ if FAULT == "spare_roller":              # flexion drive: the larger spare rolle
     motion = (App.Placement(App.Matrix(*seat["rows"][0], *seat["rows"][1], *seat["rows"][2], 0, 0, 0, 1))
               .multiply(App.Placement(App.Matrix(*first["rows"][0], *first["rows"][1], *first["rows"][2], 0, 0, 0, 1)).inverse()))
     shapes["flex_roller_1"].Placement = motion.multiply(shapes["flex_roller_1"].Placement)
+
+if FAULT == "ring_wrong_side":           # right abduction drive: the motor shaft's hub ring on the far side of the
+    r = DATA["rings"]["hipr_ring_hub_2"]  # code-wheel hub (between hub and motor pulley), hub and code wheel moved
+    d = V(*r["toward"])                   # back onto the end bearing: its rim and skirt reach into the hub's socket
+    for n in ("hipr_code_wheel_hub", "hipr_code_wheel"):
+        shapes[n].translate(d * -r["thickness"])
+    shapes["hipr_ring_hub_2"].translate(d * (r["pulley_face"] - r["thickness"]))
+if FAULT == "rings_exchanged":           # the two abduction drives' thin motor-shaft rings in each other's places
+    a, b = DATA["rings"]["hipl_ring_hub_1"], DATA["rings"]["hipr_ring_hub_2"]   # (both shafts point the same way)
+    shapes["hipl_ring_hub_1"].translate(V(*b["base"]) - V(*a["base"]))
+    shapes["hipr_ring_hub_2"].translate(V(*a["base"]) - V(*b["base"]))
+if FAULT == "spare_ring":                # flexion drive: the spare ring in place of the motor shaft's thin ring
+    spare = DATA["spares"]["ring_hub_3"]
+    shapes["flex_ring_hub_3"] = place(spare["file"], spare["rows"])
 
 # ---- other right answers (each must score 1)
 if FAULT == "respun":                    # every freely turning part at another angle about its axis; parts on
@@ -190,6 +213,16 @@ if FAULT == "slid":                      # sliding parts moved within their play
     for n, m in MOTIONS.items():         # long belts halfway to the end of their play away from the moved bores
         if m["kind"] == "belt_long":
             slide(n, m["play"]["max"] / 2)
+if FAULT and FAULT.startswith("stack_order"):   # in each drive, another order its shaft stacks may take (the
+    k = int(FAULT.split(":")[1])                 # parts between moved along the shaft), from the answer key
+    for unit, options in DATA["stack_options"].items():
+        if options:
+            for n, v in options[k % len(options)].items():
+                shapes[n].translate(V(*v))
+if FAULT == "rings_flipped":             # every plain spacer ring end for end (the same places; the skirted
+    for n, r in DATA["rings"].items():   # rings fit only one way round)
+        if r["site"] == "pocket":
+            flip(n)
 if FAULT == "perturbed":                 # every part moved and turned by a little, well within the limit
     for n in MOTIONS:
         d = V(rng.gauss(0, 1), rng.gauss(0, 1), rng.gauss(0, 1))

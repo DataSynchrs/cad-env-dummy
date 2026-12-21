@@ -1,11 +1,14 @@
 # Model results
 
-Every model run recorded on the two tasks in this repository. Each row is one run, so a repeat could score
+Every model run recorded on the tasks in this repository (none yet on `hip-drive-fault-finding`). Each row is one run, so a repeat could score
 differently. All runs used Harbor's built-in Claude Code agent at high reasoning effort, with the time limit
 (60 minutes) and cost cap (15 USD) from each task's `task.toml`. A run passes only when every check passes; no
 run has passed.
 
 ## hip-drive-assembly
+
+Both runs below were made before the nine spacer rings were added to the task (125 parts to place then, 134
+now). There is no completed run on the current version yet.
 
 | Date | Model | Score | Parts in place | Sub-systems complete | Time | Cost (USD) | Notes |
 |---|---|---|---|---|---|---|---|

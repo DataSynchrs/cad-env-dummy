@@ -4,7 +4,7 @@ artifacts = ["/workspace/pelvis.FCStd"]
 
 [task]
 name = "datasynchrs/hip-drive-assembly"
-description = "Assemble a biped robot's pelvis (body box, two hip-abduction drives and a hip-flexion drive on its structure, 125 parts of 32 kinds to place, three belt-driven actuators) from scrambled STEP parts under neutral names and a quantities-only parts list, by geometry alone, in a stated pose."
+description = "Assemble a biped robot's pelvis (body box, two hip-abduction drives and a hip-flexion drive on its structure, 134 parts of 41 kinds to place, spacer rings fixed only by closing their stacks, three belt-driven actuators) from scrambled STEP parts under neutral names and a quantities-only parts list, by geometry alone, in a stated pose."
 keywords = ["cad", "freecad", "assembly", "robotics", "long"]
 
 [metadata]

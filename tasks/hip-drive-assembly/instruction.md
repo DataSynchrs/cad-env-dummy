@@ -8,6 +8,7 @@ Rules:
 - Move parts only rigidly (no scaling, mirroring or editing). Use each part number exactly as many times as the list says, each copy as its own solid; include nothing else (the base may be included unchanged).
 - Each part must sit within 0.1 mm of its assembled position. A part that turns in service or that nothing locks about its own axis may be at any angle about it; identical parts may take each other's places; where the geometry lets a part sit in more than one way (turned, end for end, or anywhere along its axis where nothing holds it), any of them is accepted. Each belt must lie fully on the teeth of both pulleys it wraps.
 - Every screw is seated, head on its seat, fully in a threaded hole, and joins parts of this set. Holes whose screw would hold something not in this set stay empty.
+- On every shaft and axle the parts bear against one another from a seated part: no part is left with a gap along its shaft.
 - No two parts may overlap, apart from screw threads, press fits and the small clashes the design itself has.
 
 Scoring: credit goes to complete sub-systems only (each drive's motor, encoder, first belt stage, second belt stage, output and housing; the hip-flexion joint; the body box wall by wall), so a sub-system with even one part out of place, or a belt off its teeth, earns nothing. Parts in place are reported beside the score, but do not raise it.

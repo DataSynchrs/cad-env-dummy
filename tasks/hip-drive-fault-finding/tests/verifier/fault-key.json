@@ -1,0 +1,230 @@
+{
+ "faults": [
+  {
+   "id": "rotor_reversed",
+   "groups": [
+    "hipl_motor"
+   ],
+   "labels": [
+    "P-4111-02"
+   ],
+   "says": "left abduction drive: rotor end for end, its bell running into the stator"
+  },
+  {
+   "id": "encoder_turned",
+   "groups": [
+    "hipr_encoder"
+   ],
+   "labels": [
+    "P-4113-02"
+   ],
+   "says": "right abduction drive: encoder module the other way its two screw holes fit, off the code wheel"
+  },
+  {
+   "id": "rollers_reversed",
+   "groups": [
+    "flex_stage2"
+   ],
+   "labels": [
+    "P-4121-04",
+    "P-4121-02"
+   ],
+   "says": "flexion drive: both tensioner rollers end for end, their lips away from their bearings"
+  },
+  {
+   "id": "bore_clocked",
+   "groups": [
+    "flex_stage1"
+   ],
+   "labels": [
+    "P-4133-03"
+   ],
+   "says": "flexion drive: toothed-bore pulley turned 15 degrees, its bore teeth into its shaft pulley's teeth"
+  }
+ ],
+ "harmless": [
+  {
+   "id": "back_panel_turned_over",
+   "labels": [
+    "P-4104-01"
+   ],
+   "says": "back panel turned over about its mid-plane: every hole lines up, only empty pockets face the other way"
+  },
+  {
+   "id": "pocket_ring_flipped",
+   "labels": [
+    "P-4103-01"
+   ],
+   "says": "flexion drive: the plain ring behind the stator bearing end for end"
+  },
+  {
+   "id": "stack_order",
+   "labels": [
+    "P-4123-02",
+    "P-4117-01"
+   ],
+   "says": "right abduction drive: the plain ring on the other side of the stator bearing"
+  }
+ ],
+ "kept": [
+  "body_back_wall",
+  "body_front_bearing",
+  "body_left_wall",
+  "body_right_wall",
+  "flex_encoder",
+  "flex_motor",
+  "flex_output",
+  "hipl_encoder",
+  "hipl_housing",
+  "hipl_output",
+  "hipl_stage1",
+  "hipl_stage2",
+  "hipr_housing",
+  "hipr_motor",
+  "hipr_output",
+  "hipr_stage1",
+  "hipr_stage2",
+  "joint",
+  "parts_identified"
+ ],
+ "labels": [
+  "BASE",
+  "P-4101-01",
+  "P-4101-02",
+  "P-4101-03",
+  "P-4101-04",
+  "P-4101-05",
+  "P-4101-06",
+  "P-4102-01",
+  "P-4103-01",
+  "P-4104-01",
+  "P-4105-01",
+  "P-4106-01",
+  "P-4106-02",
+  "P-4106-03",
+  "P-4106-04",
+  "P-4106-05",
+  "P-4106-06",
+  "P-4107-01",
+  "P-4107-02",
+  "P-4107-03",
+  "P-4108-01",
+  "P-4108-02",
+  "P-4108-03",
+  "P-4108-04",
+  "P-4108-05",
+  "P-4108-06",
+  "P-4108-07",
+  "P-4108-08",
+  "P-4108-09",
+  "P-4108-10",
+  "P-4108-11",
+  "P-4108-12",
+  "P-4108-13",
+  "P-4108-14",
+  "P-4109-01",
+  "P-4110-01",
+  "P-4110-02",
+  "P-4110-03",
+  "P-4111-01",
+  "P-4111-02",
+  "P-4111-03",
+  "P-4112-01",
+  "P-4113-01",
+  "P-4113-02",
+  "P-4113-03",
+  "P-4114-01",
+  "P-4114-02",
+  "P-4114-03",
+  "P-4115-01",
+  "P-4116-01",
+  "P-4116-02",
+  "P-4116-03",
+  "P-4117-01",
+  "P-4118-01",
+  "P-4118-02",
+  "P-4118-03",
+  "P-4119-01",
+  "P-4120-01",
+  "P-4120-02",
+  "P-4120-03",
+  "P-4120-04",
+  "P-4120-05",
+  "P-4120-06",
+  "P-4121-01",
+  "P-4121-02",
+  "P-4121-03",
+  "P-4121-04",
+  "P-4121-05",
+  "P-4121-06",
+  "P-4122-01",
+  "P-4122-02",
+  "P-4122-03",
+  "P-4123-01",
+  "P-4123-02",
+  "P-4123-03",
+  "P-4124-01",
+  "P-4125-01",
+  "P-4125-02",
+  "P-4126-01",
+  "P-4127-01",
+  "P-4127-02",
+  "P-4127-03",
+  "P-4128-01",
+  "P-4129-01",
+  "P-4129-02",
+  "P-4129-03",
+  "P-4129-04",
+  "P-4129-05",
+  "P-4129-06",
+  "P-4129-07",
+  "P-4129-08",
+  "P-4129-09",
+  "P-4129-10",
+  "P-4129-11",
+  "P-4129-12",
+  "P-4130-01",
+  "P-4130-02",
+  "P-4130-03",
+  "P-4131-01",
+  "P-4131-02",
+  "P-4132-01",
+  "P-4132-02",
+  "P-4132-03",
+  "P-4132-04",
+  "P-4132-05",
+  "P-4132-06",
+  "P-4133-01",
+  "P-4133-02",
+  "P-4133-03",
+  "P-4134-01",
+  "P-4134-02",
+  "P-4134-03",
+  "P-4134-04",
+  "P-4134-05",
+  "P-4134-06",
+  "P-4134-07",
+  "P-4134-08",
+  "P-4134-09",
+  "P-4135-01",
+  "P-4136-01",
+  "P-4136-02",
+  "P-4137-01",
+  "P-4138-01",
+  "P-4138-02",
+  "P-4138-03",
+  "P-4139-01",
+  "P-4139-02",
+  "P-4139-03",
+  "P-4140-01",
+  "P-4140-02",
+  "P-4140-03",
+  "P-4140-04",
+  "P-4140-05",
+  "P-4140-06",
+  "P-4141-01"
+ ],
+ "repair_weight": 4,
+ "report_weight": 1,
+ "max_labels_per_entry": 4
+}

@@ -55,6 +55,10 @@ Optional keys:
 - ``joint_turns``: ``[{"parts": [names of one swap group], "options": [[turn or null per part], ...]}]``, for
   identical parts that may be turned only in certain combinations (a stack whose boards clash when turned one
   by one). The parts are graded against the reference and against each option, and the best combination counts.
+- ``joint_moves``: ``[{"parts": [names], "options": [{name: [x, y, z], ...}, ...]}]``, for parts on one shaft
+  that may stack in more than one order (a spacer on either side of a pulley): each option moves some of the
+  parts by the given vectors from their reference positions, all together. The parts are graded against the
+  reference and against each option, and the option that places the most of them counts.
 - ``groups``: ``{"name": {"parts": [...], "weight": w}}``, one scored check per sub-assembly that passes when
   every listed part is in place; with ``"rides": [ride names]`` the listed ``rides`` checks must pass too. To
   score whole sub-systems rather than parts, give every part and ride weight 0 and the groups the weight: a
@@ -94,7 +98,7 @@ STEP_SUFFIXES = {".step", ".stp"}
 MAX_PERMUTATION = 6  # identical parts per group tried in every order; larger groups are matched greedily
 KEYS = {"version", "output", "parts_dir", "precision_mm", "limit_mm", "volume_rel", "parts", "swap",
         "interference_mm3", "identified_weight", "interference_allow", "interference_depth_mm",
-        "interference_depth_allow", "interference_weight", "joint_turns", "groups", "rides"}
+        "interference_depth_allow", "interference_weight", "joint_turns", "joint_moves", "groups", "rides"}
 PART_KEYS = {"name", "file", "fixed", "placement", "spin", "turns", "play", "weight", "mesh"}
 
 
@@ -296,6 +300,26 @@ def check_spec(spec):
         if not options:
             raise SpecError(f"{where}: options must not be empty")
         out["joint_turns"].append({"parts": list(members), "options": options})
+    out["joint_moves"] = []
+    moved_once = set()
+    for k, joint in enumerate(spec.get("joint_moves", [])):
+        where = f"joint_moves[{k}]"
+        if not isinstance(joint, dict) or set(joint) != {"parts", "options"}:
+            raise SpecError(f"{where} must be {{parts, options}}")
+        members = joint["parts"]
+        if not isinstance(members, list) or not members or any(m not in placed for m in members):
+            raise SpecError(f"{where}: parts must be placed parts")
+        if moved_once & set(members):
+            raise SpecError(f"{where}: a part may be in one joint_moves group only")
+        moved_once |= set(members)
+        options = []
+        for j, option in enumerate(joint.get("options") or []):
+            if not isinstance(option, dict) or not option or set(option) - set(members):
+                raise SpecError(f"{where}: options[{j}] must map some of its parts to a move [x, y, z]")
+            options.append({m: _vector(v, f"{where}: options[{j}] {m}") for m, v in option.items()})
+        if not options:
+            raise SpecError(f"{where}: options must not be empty")
+        out["joint_moves"].append({"parts": list(members), "options": options})
     out["rides"] = []
     taken = set(placed) | set(spec.get("groups", {}))
     for k, ride in enumerate(spec.get("rides", [])):
@@ -440,6 +464,21 @@ def _options(part, reference):
         else:
             out.append((shape, None, None))
     return out
+
+
+def _moved(part, reference, move):
+    """(part spec, reference shape) with the reference and the points of its freedoms moved by ``move``."""
+    import FreeCAD as App
+    v = App.Vector(*move)
+    shape = reference.copy()
+    shape.translate(v)
+    part = dict(part)
+    if part.get("spin") and part["spin"].get("point") is not None:
+        part["spin"] = dict(part["spin"], point=[c + m for c, m in zip(part["spin"]["point"], move)])
+    if part.get("turns"):
+        part["turns"] = [dict(t, point=[c + m for c, m in zip(t["point"], move)]) if t.get("point") is not None else t
+                         for t in part["turns"]]
+    return part, shape
 
 
 def part_error(part, candidate, reference, limit):
@@ -619,6 +658,26 @@ def grade_shapes(ctx, spec, shapes, supplied):
         for part, solid in zip(members, order):
             chosen[part["name"]] = judge(part, solid)
             placed[part["name"]] = solid
+    by_name = {p["name"]: p for p in parts}
+    for joint in spec.get("joint_moves", []):   # stack rearrangements: each option's moves taken together
+        best = None
+        for k in range(len(joint["options"]) + 1):
+            moves = joint["options"][k - 1] if k else {}
+            out = {}
+            for name in joint["parts"]:
+                solid = placed.get(name)
+                if solid is None or name not in moves:
+                    out[name] = chosen[name]
+                    continue
+                key = (name, id(solid), "move", k)
+                if key not in cache:
+                    part, reference = _moved(by_name[name], references[name], moves[name])
+                    cache[key] = dict(part_error(part, solid, reference, limit), joint_move=k)
+                out[name] = cache[key]
+            cost = (sum(not r["ok"] for r in out.values()), sum(min(r["error"], 1e9) for r in out.values()))
+            if best is None or cost < best[0]:
+                best = (cost, out)
+        chosen.update(best[1])
     meshed = _meshes(spec, parts, chosen, placed)
     fixed = [p["name"] for p in parts if p.get("fixed")]
     moved = {n: round(chosen[n]["error"], 4) for n in fixed if not chosen[n]["ok"]}

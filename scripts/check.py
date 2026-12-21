@@ -11,6 +11,7 @@ For each task under tasks/ (or the ones named on the command line) this script:
      nothing         the agent does nothing           must score 0
      fail-*.py       wrong answers in cases/          must not pass (score below 1)
      pass-*.py       other correct answers in cases/  must score 1
+   a case that sets EXPECT_SCORE = x at the start of a line must also score exactly x (partial credit);
 4. prints one line per case and a sha256 checksum of each task's files.
 
 Cases run in parallel, sized from `docker info`: about one container per CPU, fewer if memory is short.
@@ -24,6 +25,7 @@ import concurrent.futures as futures
 import hashlib
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -134,8 +136,17 @@ def run_case(task, config, case, work):
     return reward, record.get("pass"), failed, record.get("infra_error")
 
 
-def expected_ok(case, reward, passed):
+def expected_score(task, case):
+    """The score a case declares with a line ``EXPECT_SCORE = x``, or None."""
+    path = task / "cases" / f"{case}.py"
+    found = re.search(r"^EXPECT_SCORE\s*=\s*([0-9.]+)\s*$", path.read_text(), re.M) if path.is_file() else None
+    return float(found.group(1)) if found else None
+
+
+def expected_ok(case, reward, passed, expect=None):
     if reward is None:
+        return False
+    if expect is not None and abs(reward - expect) > 1e-6:
         return False
     if case == "oracle" or case.startswith("pass-"):
         return passed is True and reward == 1.0
@@ -187,10 +198,11 @@ def main():
                 if t != task:
                     continue
                 reward, passed, failed, infra = results[(task, case)]
-                good = expected_ok(case, reward, passed) and not infra
+                expect = expected_score(task, case)
+                good = expected_ok(case, reward, passed, expect) and not infra
                 ok &= good
                 want = ("score 1" if case == "oracle" or case.startswith("pass-") else
-                        "score 0" if case == "nothing" else "not pass")
+                        "score 0" if case == "nothing" else "not pass") + (f" ={expect:g}" if expect is not None else "")
                 detail = f"reward={reward}" + (f" failed={','.join(failed)}" if failed else "") + (f" infra={infra[:200]}" if infra else "")
                 print(f"{task.name:32} {case:28} {want:10} {detail[:200]:150} {'ok' if good else 'FAIL'}")
             print(f"{task.name:32} {'checksum':28} sha256 {checksum(task)}")

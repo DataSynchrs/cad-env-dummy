@@ -1,4 +1,4 @@
-"""Wrong: the flexion drive's toothed-bore pulley and short belt each within its own free play but apart, so the belt runs off the pulley's teeth. Must not pass (first stage, through the ride check only)."""
+"""Wrong: a drive's toothed-bore pulley and short belt each within its own free play but apart (the drive where they can be furthest apart), so the belt runs off the pulley's teeth. Must not pass (first stage, through the ride check only)."""
 
 import runpy
 

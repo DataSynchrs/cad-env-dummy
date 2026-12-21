@@ -1,0 +1,312 @@
+{
+ "variant": {
+  "faults": [
+   {
+    "id": "rotor_reversed",
+    "op": "flip",
+    "parts": [
+     "hipl_rotor"
+    ],
+    "says": "left abduction drive: rotor end for end, its bell running into the stator"
+   },
+   {
+    "id": "encoder_turned",
+    "op": "half_turn",
+    "parts": [
+     "hipr_encoder_module"
+    ],
+    "axis_of": "hipr_motor_shaft",
+    "between": [
+     "hipr_screw_plastic_1",
+     "hipr_screw_plastic_2"
+    ],
+    "says": "right abduction drive: encoder module the other way its two screw holes fit, off the code wheel"
+   },
+   {
+    "id": "rollers_reversed",
+    "op": "flip",
+    "parts": [
+     "flex_roller_1",
+     "flex_roller_2"
+    ],
+    "says": "flexion drive: both tensioner rollers end for end, their lips away from their bearings"
+   },
+   {
+    "id": "bore_clocked",
+    "op": "spin",
+    "parts": [
+     "flex_pulley_bore"
+    ],
+    "angle": 15,
+    "says": "flexion drive: toothed-bore pulley turned 15 degrees, its bore teeth into its shaft pulley's teeth"
+   }
+  ],
+  "harmless": [
+   {
+    "id": "back_panel_turned_over",
+    "op": "turn",
+    "parts": [
+     "body_back_panel"
+    ],
+    "turn": 0,
+    "says": "back panel turned over about its mid-plane: every hole lines up, only empty pockets face the other way"
+   },
+   {
+    "id": "pocket_ring_flipped",
+    "op": "flip",
+    "parts": [
+     "flex_ring_pocket_3"
+    ],
+    "says": "flexion drive: the plain ring behind the stator bearing end for end"
+   },
+   {
+    "id": "stack_order",
+    "op": "stack",
+    "unit": "hipr",
+    "option": 0,
+    "says": "right abduction drive: the plain ring on the other side of the stator bearing"
+   }
+  ]
+ },
+ "labels": {
+  "base": "BASE",
+  "body_back_panel": "P-4104-01",
+  "body_bearing_25x20": "P-4136-01",
+  "body_screw_panel_1": "P-4108-09",
+  "body_screw_panel_2": "P-4108-06",
+  "body_screw_panel_3": "P-4108-01",
+  "body_screw_panel_4": "P-4108-02",
+  "body_screw_panel_5": "P-4108-03",
+  "body_screw_panel_6": "P-4108-13",
+  "body_screw_panel_7": "P-4108-07",
+  "body_screw_panel_8": "P-4108-08",
+  "body_side_panel_left": "P-4141-01",
+  "body_side_panel_right": "P-4112-01",
+  "flex_bearing_61705_1": "P-4140-02",
+  "flex_bearing_61705_2": "P-4140-05",
+  "flex_bearing_683_1": "P-4132-04",
+  "flex_bearing_683_2": "P-4132-05",
+  "flex_bearing_694": "P-4123-01",
+  "flex_bearing_mr84_1": "P-4134-06",
+  "flex_bearing_mr84_2": "P-4134-07",
+  "flex_bearing_mr84_3": "P-4134-09",
+  "flex_belt_long": "P-4138-03",
+  "flex_belt_short": "P-4139-03",
+  "flex_brass_spacer": "P-4110-03",
+  "flex_code_wheel": "P-4130-01",
+  "flex_code_wheel_hub": "P-4127-03",
+  "flex_encoder_module": "P-4113-03",
+  "flex_motor_shaft": "P-4118-01",
+  "flex_pulley_bore": "P-4133-03",
+  "flex_pulley_motor": "P-4116-02",
+  "flex_pulley_output": "P-4107-03",
+  "flex_pulley_shaft": "P-4122-03",
+  "flex_ring_hub_3": "P-4124-01",
+  "flex_ring_pinion_3": "P-4128-01",
+  "flex_ring_pocket_3": "P-4103-01",
+  "flex_roller_1": "P-4121-04",
+  "flex_roller_2": "P-4121-02",
+  "flex_rotor": "P-4111-03",
+  "flex_screw_axle_1": "P-4106-01",
+  "flex_screw_axle_2": "P-4106-02",
+  "flex_screw_plastic_1": "P-4101-02",
+  "flex_screw_plastic_2": "P-4101-06",
+  "flex_screw_stator_1": "P-4129-12",
+  "flex_screw_stator_2": "P-4129-03",
+  "flex_screw_stator_3": "P-4129-04",
+  "flex_screw_stator_4": "P-4129-05",
+  "flex_stator": "P-4114-02",
+  "flex_washer_axle_1": "P-4120-03",
+  "flex_washer_axle_2": "P-4120-05",
+  "hipl_bearing_61705_1": "P-4140-03",
+  "hipl_bearing_61705_2": "P-4140-06",
+  "hipl_bearing_683_1": "P-4132-03",
+  "hipl_bearing_683_2": "P-4132-02",
+  "hipl_bearing_694": "P-4123-03",
+  "hipl_bearing_mr84_1": "P-4134-04",
+  "hipl_bearing_mr84_2": "P-4134-01",
+  "hipl_bearing_mr84_3": "P-4134-03",
+  "hipl_belt_long": "P-4138-01",
+  "hipl_belt_short": "P-4139-01",
+  "hipl_brass_spacer": "P-4110-01",
+  "hipl_code_wheel": "P-4130-03",
+  "hipl_code_wheel_hub": "P-4127-01",
+  "hipl_encoder_module": "P-4113-01",
+  "hipl_housing_aa_left": "P-4135-01",
+  "hipl_motor_shaft": "P-4118-03",
+  "hipl_pulley_bore": "P-4133-02",
+  "hipl_pulley_motor": "P-4116-03",
+  "hipl_pulley_output": "P-4107-02",
+  "hipl_pulley_shaft": "P-4122-02",
+  "hipl_ring_hub_1": "P-4119-01",
+  "hipl_ring_pinion_1": "P-4137-01",
+  "hipl_ring_pocket_1": "P-4126-01",
+  "hipl_roller_1": "P-4121-06",
+  "hipl_roller_2": "P-4121-01",
+  "hipl_rotor": "P-4111-02",
+  "hipl_screw_axle_1": "P-4106-06",
+  "hipl_screw_axle_2": "P-4106-04",
+  "hipl_screw_panel_1": "P-4108-10",
+  "hipl_screw_panel_2": "P-4108-05",
+  "hipl_screw_panel_3": "P-4108-11",
+  "hipl_screw_plastic_1": "P-4101-03",
+  "hipl_screw_plastic_2": "P-4101-05",
+  "hipl_screw_stator_1": "P-4129-11",
+  "hipl_screw_stator_2": "P-4129-09",
+  "hipl_screw_stator_3": "P-4129-08",
+  "hipl_screw_stator_4": "P-4129-02",
+  "hipl_stator": "P-4114-03",
+  "hipl_washer_axle_1": "P-4120-02",
+  "hipl_washer_axle_2": "P-4120-01",
+  "hipr_bearing_61705_1": "P-4140-01",
+  "hipr_bearing_61705_2": "P-4140-04",
+  "hipr_bearing_683_1": "P-4132-06",
+  "hipr_bearing_683_2": "P-4132-01",
+  "hipr_bearing_694": "P-4123-02",
+  "hipr_bearing_mr84_1": "P-4134-08",
+  "hipr_bearing_mr84_2": "P-4134-05",
+  "hipr_bearing_mr84_3": "P-4134-02",
+  "hipr_belt_long": "P-4138-02",
+  "hipr_belt_short": "P-4139-02",
+  "hipr_brass_spacer": "P-4110-02",
+  "hipr_code_wheel": "P-4130-02",
+  "hipr_code_wheel_hub": "P-4127-02",
+  "hipr_encoder_module": "P-4113-02",
+  "hipr_housing_aa_right": "P-4115-01",
+  "hipr_motor_shaft": "P-4118-02",
+  "hipr_pulley_bore": "P-4133-01",
+  "hipr_pulley_motor": "P-4116-01",
+  "hipr_pulley_output": "P-4107-01",
+  "hipr_pulley_shaft": "P-4122-01",
+  "hipr_ring_hub_2": "P-4109-01",
+  "hipr_ring_pinion_2": "P-4105-01",
+  "hipr_ring_pocket_2": "P-4117-01",
+  "hipr_roller_1": "P-4121-05",
+  "hipr_roller_2": "P-4121-03",
+  "hipr_rotor": "P-4111-01",
+  "hipr_screw_axle_1": "P-4106-03",
+  "hipr_screw_axle_2": "P-4106-05",
+  "hipr_screw_panel_1": "P-4108-14",
+  "hipr_screw_panel_2": "P-4108-04",
+  "hipr_screw_panel_3": "P-4108-12",
+  "hipr_screw_plastic_1": "P-4101-04",
+  "hipr_screw_plastic_2": "P-4101-01",
+  "hipr_screw_stator_1": "P-4129-01",
+  "hipr_screw_stator_2": "P-4129-07",
+  "hipr_screw_stator_3": "P-4129-06",
+  "hipr_screw_stator_4": "P-4129-10",
+  "hipr_stator": "P-4114-01",
+  "hipr_washer_axle_1": "P-4120-04",
+  "hipr_washer_axle_2": "P-4120-06",
+  "joint_bearing_25x20": "P-4136-02",
+  "joint_flexion_structure": "P-4102-01",
+  "joint_screw_joint_1": "P-4131-01",
+  "joint_screw_joint_2": "P-4131-02",
+  "joint_washer_joint_1": "P-4125-01",
+  "joint_washer_joint_2": "P-4125-02"
+ },
+ "input_checks_failing": [
+  "flex_pulley_bore",
+  "flex_roller_1",
+  "flex_roller_2",
+  "flex_stage1",
+  "flex_stage2",
+  "hipl_motor",
+  "hipl_rotor",
+  "hipr_encoder",
+  "hipr_encoder_module",
+  "no_interference",
+  "parts_in_place"
+ ],
+ "input_groups": {
+  "body_back_wall": {
+   "pass": true,
+   "message": "complete: body_back_panel"
+  },
+  "body_front_bearing": {
+   "pass": true,
+   "message": "complete: body_bearing_25x20"
+  },
+  "body_left_wall": {
+   "pass": true,
+   "message": "complete: body_screw_panel_1, body_screw_panel_2, body_screw_panel_3, body_screw_panel_4, body_side_panel_left"
+  },
+  "body_right_wall": {
+   "pass": true,
+   "message": "complete: body_screw_panel_5, body_screw_panel_6, body_screw_panel_7, body_screw_panel_8, body_side_panel_right"
+  },
+  "flex_encoder": {
+   "pass": true,
+   "message": "complete: flex_bearing_mr84_2, flex_code_wheel, flex_code_wheel_hub, flex_encoder_module, flex_ring_hub_3, flex_screw_plastic_1, flex_screw_plastic_2"
+  },
+  "flex_motor": {
+   "pass": true,
+   "message": "complete: flex_bearing_694, flex_brass_spacer, flex_motor_shaft, flex_ring_pocket_3, flex_rotor, flex_screw_stator_1, flex_screw_stator_2, flex_screw_stator_3, flex_screw_stator_4, flex_stator"
+  },
+  "flex_output": {
+   "pass": true,
+   "message": "complete: flex_bearing_61705_1, flex_bearing_61705_2, flex_pulley_output"
+  },
+  "flex_stage1": {
+   "pass": false,
+   "message": "incomplete: not in place: flex_pulley_bore"
+  },
+  "flex_stage2": {
+   "pass": false,
+   "message": "incomplete: not in place: flex_roller_1, flex_roller_2"
+  },
+  "hipl_encoder": {
+   "pass": true,
+   "message": "complete: hipl_bearing_mr84_1, hipl_code_wheel, hipl_code_wheel_hub, hipl_encoder_module, hipl_ring_hub_1, hipl_screw_plastic_1, hipl_screw_plastic_2"
+  },
+  "hipl_housing": {
+   "pass": true,
+   "message": "complete: hipl_housing_aa_left, hipl_screw_panel_1, hipl_screw_panel_2, hipl_screw_panel_3"
+  },
+  "hipl_motor": {
+   "pass": false,
+   "message": "incomplete: not in place: hipl_rotor"
+  },
+  "hipl_output": {
+   "pass": true,
+   "message": "complete: hipl_bearing_61705_1, hipl_bearing_61705_2, hipl_pulley_output"
+  },
+  "hipl_stage1": {
+   "pass": true,
+   "message": "complete: hipl_bearing_mr84_2, hipl_bearing_mr84_3, hipl_belt_short, hipl_pulley_bore, hipl_pulley_motor, hipl_pulley_shaft, hipl_ring_pinion_1, hipl_belt_short_on_teeth"
+  },
+  "hipl_stage2": {
+   "pass": true,
+   "message": "complete: hipl_bearing_683_1, hipl_bearing_683_2, hipl_belt_long, hipl_roller_1, hipl_roller_2, hipl_screw_axle_1, hipl_screw_axle_2, hipl_washer_axle_1, hipl_washer_axle_2, hipl_belt_long_on_teeth"
+  },
+  "hipr_encoder": {
+   "pass": false,
+   "message": "incomplete: not in place: hipr_encoder_module"
+  },
+  "hipr_housing": {
+   "pass": true,
+   "message": "complete: hipr_housing_aa_right, hipr_screw_panel_1, hipr_screw_panel_2, hipr_screw_panel_3"
+  },
+  "hipr_motor": {
+   "pass": true,
+   "message": "complete: hipr_bearing_694, hipr_brass_spacer, hipr_motor_shaft, hipr_ring_pocket_2, hipr_rotor, hipr_screw_stator_1, hipr_screw_stator_2, hipr_screw_stator_3, hipr_screw_stator_4, hipr_stator"
+  },
+  "hipr_output": {
+   "pass": true,
+   "message": "complete: hipr_bearing_61705_1, hipr_bearing_61705_2, hipr_pulley_output"
+  },
+  "hipr_stage1": {
+   "pass": true,
+   "message": "complete: hipr_bearing_mr84_2, hipr_bearing_mr84_3, hipr_belt_short, hipr_pulley_bore, hipr_pulley_motor, hipr_pulley_shaft, hipr_ring_pinion_2, hipr_belt_short_on_teeth"
+  },
+  "hipr_stage2": {
+   "pass": true,
+   "message": "complete: hipr_bearing_683_1, hipr_bearing_683_2, hipr_belt_long, hipr_roller_1, hipr_roller_2, hipr_screw_axle_1, hipr_screw_axle_2, hipr_washer_axle_1, hipr_washer_axle_2, hipr_belt_long_on_teeth"
+  },
+  "joint": {
+   "pass": true,
+   "message": "complete: joint_bearing_25x20, joint_flexion_structure, joint_screw_joint_1, joint_screw_joint_2, joint_washer_joint_1, joint_washer_joint_2"
+  }
+ },
+ "no_interference": "overlaps: {'flex_bearing_683_1+flex_roller_1': {'depth_mm': 0.361, 'allowed_mm': 0.2, 'volume_mm3': 11.0359}, 'flex_bearing_683_2+flex_roller_2': {'depth_mm': 0.361, 'allowed_mm': 0.2, 'volume_mm3': 11.0359}, 'hipl_rotor+hipl_stator': {'depth_mm': 1.3965, 'allowed_mm': 0.2, 'volume_mm3': 853.1139}}"
+}

@@ -1,7 +1,7 @@
 {
- "parts": 126,
- "kinds": 33,
- "supplied_files": 35,
+ "parts": 135,
+ "kinds": 42,
+ "supplied_files": 45,
  "fasteners_dropped": [
   "fastener_shcs_m2.5_004",
   "fastener_shcs_m2.5_005",
@@ -121,65 +121,65 @@
   "bearing_61705+pulley_output": 0.1734
  },
  "play_mm": {
-  "flex_pulley_bore": [
-   -1.3,
-   0.49999999999999994
-  ],
-  "flex_pulley_output": [
-   -0.5,
-   0.6
-  ],
-  "hipr_bearing_694": [
-   -2.6999999999999984,
-   0.0
-  ],
-  "hipr_belt_short": [
+  "flex_belt_long": [
    -0.35,
-   1.4000000000000006
-  ],
-  "hipr_belt_long": [
-   -0.8000000000000002,
-   0.49999999999999994
-  ],
-  "hipl_pulley_output": [
-   -0.0,
-   0.15000000000000002
-  ],
-  "hipr_pulley_bore": [
-   -1.2000000000000002,
-   0.49999999999999994
+   0.39999999999999997
   ],
   "flex_bearing_694": [
-   -2.6999999999999984,
+   -0.0,
    0.0
   ],
-  "flex_belt_short": [
-   -0.35,
-   1.4000000000000006
-  ],
-  "hipl_bearing_694": [
-   -2.6999999999999984,
+  "hipr_pulley_bore": [
+   -1.0,
    0.0
-  ],
-  "hipl_pulley_bore": [
-   -1.3,
-   0.49999999999999994
   ],
   "hipr_pulley_output": [
    -0.4,
    0.6
   ],
-  "flex_belt_long": [
-   -0.9000000000000002,
-   0.39999999999999997
+  "flex_pulley_bore": [
+   -0.35,
+   0.0
+  ],
+  "hipl_pulley_output": [
+   -0.0,
+   0.15000000000000002
+  ],
+  "hipl_pulley_bore": [
+   -1.0,
+   0.0
+  ],
+  "flex_pulley_output": [
+   -0.5,
+   0.6
   ],
   "hipl_belt_short": [
-   -0.35,
-   1.4000000000000006
+   -0.65,
+   1.1000000000000003
+  ],
+  "hipl_bearing_694": [
+   -0.0,
+   0.0
   ],
   "hipl_belt_long": [
-   -0.9000000000000002,
+   -0.6,
    0.39999999999999997
+  ],
+  "hipr_belt_short": [
+   -0.8000000000000002,
+   0.9500000000000003
+  ],
+  "hipr_belt_long": [
+   -0.6,
+   0.49999999999999994
+  ],
+  "hipr_bearing_694": [
+   -0.0,
+   0.0
+  ],
+  "flex_belt_short": [
+   -0.7000000000000001,
+   1.0500000000000003
   ]
  },
  "other_right_placements": {
@@ -194,21 +194,6 @@
      0.0,
      60.5,
      103.2
-    ],
-    180
-   ]
-  ],
-  "flex_bearing_694": [
-   [
-    [
-     0.0,
-     0.707107,
-     -0.707107
-    ],
-    [
-     -58.291135,
-     -0.0,
-     70.39
     ],
     180
    ]
@@ -239,21 +224,6 @@
      -57.917065,
      0.0,
      70.39
-    ],
-    180
-   ]
-  ],
-  "flex_pulley_bore": [
-   [
-    [
-     -0.0,
-     0.843091,
-     -0.537771
-    ],
-    [
-     -62.888741,
-     0.0,
-     26.49
     ],
     180
    ]
@@ -329,21 +299,6 @@
     270
    ]
   ],
-  "hipl_bearing_694": [
-   [
-    [
-     0.994513,
-     -0.104613,
-     -0.0
-    ],
-    [
-     -25.91,
-     13.36,
-     125.908865
-    ],
-    180
-   ]
-  ],
   "hipl_belt_long": [
    [
     [
@@ -378,13 +333,13 @@
    [
     [
      0.92161,
-     -0.388117,
+     -0.388118,
      -0.0
     ],
     [
      -25.91,
      57.26,
-     121.311259
+     121.011259
     ],
     180
    ]
@@ -460,21 +415,6 @@
     270
    ]
   ],
-  "hipr_bearing_694": [
-   [
-    [
-     0.934397,
-     -0.356234,
-     0.0
-    ],
-    [
-     25.91,
-     13.36,
-     125.908865
-    ],
-    180
-   ]
-  ],
   "hipr_belt_long": [
    [
     [
@@ -508,14 +448,14 @@
   "hipr_pulley_bore": [
    [
     [
-     0.630858,
+     0.630857,
      0.775899,
      0.0
     ],
     [
      25.91,
      57.26,
-     121.311259
+     121.111259
     ],
     180
    ]
@@ -593,6 +533,71 @@
   ]
  },
  "spares": {
+  "spare ring (see ring_proof)": {
+   "length_mm": 1.4,
+   "with_every_ring_in_place": {
+    "candidates": 732,
+    "interference": 726,
+    "gap": 6,
+    "closed": 0
+   },
+   "in_place_of_a_ring": {
+    "flex_brass_spacer": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "flex_ring_hub_3": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "flex_ring_pocket_3": [
+     "gap",
+     "gap",
+     "gap",
+     "gap"
+    ],
+    "hipl_brass_spacer": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "hipl_ring_hub_1": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "hipl_ring_pocket_1": [
+     "gap",
+     "gap",
+     "gap",
+     "gap"
+    ],
+    "hipr_brass_spacer": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "hipr_ring_hub_2": [
+     "gap",
+     "interference",
+     "gap",
+     "interference"
+    ],
+    "hipr_ring_pocket_2": [
+     "gap",
+     "gap",
+     "gap",
+     "gap"
+    ]
+   }
+  },
   "roller": {
    "volume": 228.945,
    "least_excess_depth_at_each_seat_mm": [
@@ -624,168 +629,1263 @@
   -40.09,
   83.75
  ],
+ "rings_added": {
+  "flex_ring_hub_3": {
+   "site": "hub",
+   "thickness_mm": 0.35,
+   "bore_mm": 4.1,
+   "outside_mm": 7.8,
+   "sub_system": "encoder"
+  },
+  "flex_ring_pinion_3": {
+   "site": "pinion",
+   "thickness_mm": 1.05,
+   "bore_mm": 9.24,
+   "outside_mm": 14.8,
+   "sub_system": "stage1"
+  },
+  "flex_ring_pocket_3": {
+   "site": "pocket",
+   "thickness_mm": 2.35,
+   "bore_mm": 4.1,
+   "outside_mm": 10.8,
+   "sub_system": "motor"
+  },
+  "hipl_ring_hub_1": {
+   "site": "hub",
+   "thickness_mm": 0.3,
+   "bore_mm": 4.1,
+   "outside_mm": 7.8,
+   "sub_system": "encoder"
+  },
+  "hipl_ring_pinion_1": {
+   "site": "pinion",
+   "thickness_mm": 0.8,
+   "bore_mm": 9.24,
+   "outside_mm": 14.8,
+   "sub_system": "stage1"
+  },
+  "hipl_ring_pocket_1": {
+   "site": "pocket",
+   "thickness_mm": 2.4,
+   "bore_mm": 4.1,
+   "outside_mm": 10.8,
+   "sub_system": "motor"
+  },
+  "hipr_ring_hub_2": {
+   "site": "hub",
+   "thickness_mm": 0.45,
+   "bore_mm": 4.1,
+   "outside_mm": 7.8,
+   "sub_system": "encoder"
+  },
+  "hipr_ring_pinion_2": {
+   "site": "pinion",
+   "thickness_mm": 0.7,
+   "bore_mm": 9.24,
+   "outside_mm": 14.8,
+   "sub_system": "stage1"
+  },
+  "hipr_ring_pocket_2": {
+   "site": "pocket",
+   "thickness_mm": 2.25,
+   "bore_mm": 4.1,
+   "outside_mm": 10.8,
+   "sub_system": "motor"
+  }
+ },
+ "parts_moved_along_their_shaft_mm": {
+  "flex_bearing_694": 0.35,
+  "flex_brass_spacer": 0.35,
+  "flex_code_wheel": 0.35,
+  "flex_code_wheel_hub": 0.35,
+  "flex_pulley_bore": 0.55,
+  "flex_pulley_motor": 0.35,
+  "hipl_bearing_694": 0.3,
+  "hipl_brass_spacer": 0.3,
+  "hipl_code_wheel": 0.3,
+  "hipl_code_wheel_hub": 0.3,
+  "hipl_pulley_bore": 0.3,
+  "hipl_pulley_motor": 0.3,
+  "hipr_bearing_694": 0.45,
+  "hipr_brass_spacer": 0.45,
+  "hipr_code_wheel": 0.45,
+  "hipr_code_wheel_hub": 0.45,
+  "hipr_pulley_bore": 0.2,
+  "hipr_pulley_motor": 0.45
+ },
+ "ring_proof": {
+  "rings": {
+   "flex_brass_spacer": {
+    "bore_mm": 4.0,
+    "outside_mm": 5.5,
+    "length_mm": 0.86,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 322,
+     "interference": 322,
+     "gap": 0,
+     "closed": 0
+    },
+    "vacated_place_left_open": 322,
+    "other_closed_places": []
+   },
+   "flex_ring_hub_3": {
+    "bore_mm": 4.1,
+    "outside_mm": 7.8,
+    "length_mm": 1.35,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 717,
+     "interference": 713,
+     "gap": 4,
+     "closed": 0
+    },
+    "vacated_place_left_open": 717,
+    "other_closed_places": []
+   },
+   "flex_ring_pinion_3": {
+    "bore_mm": 9.24,
+    "outside_mm": 14.8,
+    "length_mm": 2.25,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 271,
+     "interference": 271,
+     "gap": 0,
+     "closed": 0
+    },
+    "vacated_place_left_open": 271,
+    "other_closed_places": []
+   },
+   "flex_ring_pocket_3": {
+    "bore_mm": 4.1,
+    "outside_mm": 10.8,
+    "length_mm": 2.35,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 314,
+     "interference": 313,
+     "gap": 1,
+     "closed": 0
+    },
+    "vacated_place_left_open": 314,
+    "other_closed_places": []
+   },
+   "hipl_brass_spacer": {
+    "bore_mm": 4.0,
+    "outside_mm": 5.5,
+    "length_mm": 0.86,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 322,
+     "interference": 322,
+     "gap": 0,
+     "closed": 0
+    },
+    "vacated_place_left_open": 322,
+    "other_closed_places": []
+   },
+   "hipl_ring_hub_1": {
+    "bore_mm": 4.1,
+    "outside_mm": 7.8,
+    "length_mm": 1.3,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 708,
+     "interference": 704,
+     "gap": 4,
+     "closed": 0
+    },
+    "vacated_place_left_open": 708,
+    "other_closed_places": []
+   },
+   "hipl_ring_pinion_1": {
+    "bore_mm": 9.24,
+    "outside_mm": 14.8,
+    "length_mm": 2.0,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 261,
+     "interference": 261,
+     "gap": 0,
+     "closed": 0
+    },
+    "vacated_place_left_open": 261,
+    "other_closed_places": []
+   },
+   "hipl_ring_pocket_1": {
+    "bore_mm": 4.1,
+    "outside_mm": 10.8,
+    "length_mm": 2.4,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 317,
+     "interference": 316,
+     "gap": 1,
+     "closed": 0
+    },
+    "vacated_place_left_open": 317,
+    "other_closed_places": []
+   },
+   "hipr_brass_spacer": {
+    "bore_mm": 4.0,
+    "outside_mm": 5.5,
+    "length_mm": 0.86,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 322,
+     "interference": 322,
+     "gap": 0,
+     "closed": 0
+    },
+    "vacated_place_left_open": 322,
+    "other_closed_places": []
+   },
+   "hipr_ring_hub_2": {
+    "bore_mm": 4.1,
+    "outside_mm": 7.8,
+    "length_mm": 1.45,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 724,
+     "interference": 718,
+     "gap": 6,
+     "closed": 0
+    },
+    "vacated_place_left_open": 724,
+    "other_closed_places": []
+   },
+   "hipr_ring_pinion_2": {
+    "bore_mm": 9.24,
+    "outside_mm": 14.8,
+    "length_mm": 1.9,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 257,
+     "interference": 257,
+     "gap": 0,
+     "closed": 0
+    },
+    "vacated_place_left_open": 257,
+    "other_closed_places": []
+   },
+   "hipr_ring_pocket_2": {
+    "bore_mm": 4.1,
+    "outside_mm": 10.8,
+    "length_mm": 2.25,
+    "reference_closed": true,
+    "other_places": {
+     "candidates": 297,
+     "interference": 296,
+     "gap": 1,
+     "closed": 0
+    },
+    "vacated_place_left_open": 297,
+    "other_closed_places": []
+   }
+  },
+  "exchanges": {
+   "flex_brass_spacer+flex_ring_hub_3": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_brass_spacer+flex_ring_pocket_3": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "flex_brass_spacer+hipl_ring_hub_1": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_brass_spacer+hipl_ring_pocket_1": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "flex_brass_spacer+hipr_ring_hub_2": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_brass_spacer+hipr_ring_pocket_2": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "flex_ring_hub_3+flex_ring_pocket_3": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "flex_ring_hub_3+hipl_brass_spacer": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_ring_hub_3+hipl_ring_hub_1": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_ring_hub_3+hipl_ring_pocket_1": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "flex_ring_hub_3+hipr_brass_spacer": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_ring_hub_3+hipr_ring_hub_2": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_ring_hub_3+hipr_ring_pocket_2": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "flex_ring_pinion_3+hipl_ring_pinion_1": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_ring_pinion_3+hipr_ring_pinion_2": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "flex_ring_pocket_3+hipl_brass_spacer": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ]
+   ],
+   "flex_ring_pocket_3+hipl_ring_hub_1": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ]
+   ],
+   "flex_ring_pocket_3+hipl_ring_pocket_1": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "flex_ring_pocket_3+hipr_brass_spacer": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ]
+   ],
+   "flex_ring_pocket_3+hipr_ring_hub_2": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ]
+   ],
+   "flex_ring_pocket_3+hipr_ring_pocket_2": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ]
+   ],
+   "hipl_brass_spacer+hipl_ring_hub_1": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "hipl_brass_spacer+hipl_ring_pocket_1": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "hipl_brass_spacer+hipr_ring_hub_2": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "hipl_brass_spacer+hipr_ring_pocket_2": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "hipl_ring_hub_1+hipl_ring_pocket_1": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "hipl_ring_hub_1+hipr_brass_spacer": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "hipl_ring_hub_1+hipr_ring_hub_2": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "hipl_ring_hub_1+hipr_ring_pocket_2": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "hipl_ring_pinion_1+hipr_ring_pinion_2": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "hipl_ring_pocket_1+hipr_brass_spacer": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ]
+   ],
+   "hipl_ring_pocket_1+hipr_ring_hub_2": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ]
+   ],
+   "hipl_ring_pocket_1+hipr_ring_pocket_2": [
+    [
+     "interference",
+     "gap"
+    ],
+    [
+     "interference",
+     "gap"
+    ]
+   ],
+   "hipr_brass_spacer+hipr_ring_hub_2": [
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ],
+    [
+     "interference",
+     "interference"
+    ]
+   ],
+   "hipr_brass_spacer+hipr_ring_pocket_2": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ],
+   "hipr_ring_hub_2+hipr_ring_pocket_2": [
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ],
+    [
+     "gap",
+     "interference"
+    ]
+   ]
+  },
+  "spare": {
+   "length_mm": 1.4,
+   "with_every_ring_in_place": {
+    "candidates": 732,
+    "interference": 726,
+    "gap": 6,
+    "closed": 0
+   },
+   "in_place_of_a_ring": {
+    "flex_brass_spacer": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "flex_ring_hub_3": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "flex_ring_pocket_3": [
+     "gap",
+     "gap",
+     "gap",
+     "gap"
+    ],
+    "hipl_brass_spacer": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "hipl_ring_hub_1": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "hipl_ring_pocket_1": [
+     "gap",
+     "gap",
+     "gap",
+     "gap"
+    ],
+    "hipr_brass_spacer": [
+     "interference",
+     "interference",
+     "interference",
+     "interference"
+    ],
+    "hipr_ring_hub_2": [
+     "gap",
+     "interference",
+     "gap",
+     "interference"
+    ],
+    "hipr_ring_pocket_2": [
+     "gap",
+     "gap",
+     "gap",
+     "gap"
+    ]
+   }
+  }
+ },
+ "stack_proof": {
+  "hipl": {
+   "motor_shaft": {
+    "orders": 239,
+    "interference": 232,
+    "gap": 0,
+    "closed": 7,
+    "closed_orders": [
+     "ring_hub_1|code_wheel_hub|pulley_motor|brass_spacer|ring_pocket_1|bearing_694",
+     "ring_hub_1|code_wheel_hub|pulley_motor|bearing_694|brass_spacer|ring_pocket_1",
+     "ring_hub_1|code_wheel_hub|pulley_motor|bearing_694|ring_pocket_1|brass_spacer",
+     "ring_hub_1|code_wheel_hub|pulley_motor|ring_pocket_1|brass_spacer|bearing_694",
+     "ring_hub_1|code_wheel_hub|pulley_motor|ring_pocket_1|bearing_694|brass_spacer",
+     "ring_hub_1|code_wheel_hub|brass_spacer|pulley_motor|bearing_694|ring_pocket_1",
+     "ring_hub_1|code_wheel_hub|brass_spacer|pulley_motor|ring_pocket_1|bearing_694"
+    ]
+   },
+   "first_stage_shaft": {
+    "orders": 3,
+    "interference": 2,
+    "gap": 1,
+    "closed": 0,
+    "closed_orders": []
+   },
+   "accepted_by_the_answer_key": [
+    "ring_hub_1|code_wheel_hub|pulley_motor|brass_spacer|ring_pocket_1|bearing_694; reference",
+    "ring_hub_1|code_wheel_hub|pulley_motor|bearing_694|brass_spacer|ring_pocket_1; reference",
+    "ring_hub_1|code_wheel_hub|pulley_motor|bearing_694|ring_pocket_1|brass_spacer; reference",
+    "ring_hub_1|code_wheel_hub|pulley_motor|ring_pocket_1|brass_spacer|bearing_694; reference",
+    "ring_hub_1|code_wheel_hub|pulley_motor|ring_pocket_1|bearing_694|brass_spacer; reference",
+    "ring_hub_1|code_wheel_hub|brass_spacer|pulley_motor|bearing_694|ring_pocket_1; reference",
+    "ring_hub_1|code_wheel_hub|brass_spacer|pulley_motor|ring_pocket_1|bearing_694; reference"
+   ]
+  },
+  "hipr": {
+   "motor_shaft": {
+    "orders": 239,
+    "interference": 232,
+    "gap": 0,
+    "closed": 7,
+    "closed_orders": [
+     "ring_hub_2|code_wheel_hub|pulley_motor|brass_spacer|ring_pocket_2|bearing_694",
+     "ring_hub_2|code_wheel_hub|pulley_motor|bearing_694|brass_spacer|ring_pocket_2",
+     "ring_hub_2|code_wheel_hub|pulley_motor|bearing_694|ring_pocket_2|brass_spacer",
+     "ring_hub_2|code_wheel_hub|pulley_motor|ring_pocket_2|brass_spacer|bearing_694",
+     "ring_hub_2|code_wheel_hub|pulley_motor|ring_pocket_2|bearing_694|brass_spacer",
+     "ring_hub_2|code_wheel_hub|brass_spacer|pulley_motor|bearing_694|ring_pocket_2",
+     "ring_hub_2|code_wheel_hub|brass_spacer|pulley_motor|ring_pocket_2|bearing_694"
+    ]
+   },
+   "first_stage_shaft": {
+    "orders": 3,
+    "interference": 2,
+    "gap": 1,
+    "closed": 0,
+    "closed_orders": []
+   },
+   "accepted_by_the_answer_key": [
+    "ring_hub_2|code_wheel_hub|pulley_motor|brass_spacer|ring_pocket_2|bearing_694; reference",
+    "ring_hub_2|code_wheel_hub|pulley_motor|bearing_694|brass_spacer|ring_pocket_2; reference",
+    "ring_hub_2|code_wheel_hub|pulley_motor|bearing_694|ring_pocket_2|brass_spacer; reference",
+    "ring_hub_2|code_wheel_hub|pulley_motor|ring_pocket_2|brass_spacer|bearing_694; reference",
+    "ring_hub_2|code_wheel_hub|pulley_motor|ring_pocket_2|bearing_694|brass_spacer; reference",
+    "ring_hub_2|code_wheel_hub|brass_spacer|pulley_motor|bearing_694|ring_pocket_2; reference",
+    "ring_hub_2|code_wheel_hub|brass_spacer|pulley_motor|ring_pocket_2|bearing_694; reference"
+   ]
+  },
+  "flex": {
+   "motor_shaft": {
+    "orders": 239,
+    "interference": 232,
+    "gap": 0,
+    "closed": 7,
+    "closed_orders": [
+     "ring_hub_3|code_wheel_hub|pulley_motor|brass_spacer|ring_pocket_3|bearing_694",
+     "ring_hub_3|code_wheel_hub|pulley_motor|bearing_694|brass_spacer|ring_pocket_3",
+     "ring_hub_3|code_wheel_hub|pulley_motor|bearing_694|ring_pocket_3|brass_spacer",
+     "ring_hub_3|code_wheel_hub|pulley_motor|ring_pocket_3|brass_spacer|bearing_694",
+     "ring_hub_3|code_wheel_hub|pulley_motor|ring_pocket_3|bearing_694|brass_spacer",
+     "ring_hub_3|code_wheel_hub|brass_spacer|pulley_motor|bearing_694|ring_pocket_3",
+     "ring_hub_3|code_wheel_hub|brass_spacer|pulley_motor|ring_pocket_3|bearing_694"
+    ]
+   },
+   "first_stage_shaft": {
+    "orders": 3,
+    "interference": 2,
+    "gap": 1,
+    "closed": 0,
+    "closed_orders": []
+   },
+   "accepted_by_the_answer_key": [
+    "ring_hub_3|code_wheel_hub|pulley_motor|brass_spacer|ring_pocket_3|bearing_694; reference",
+    "ring_hub_3|code_wheel_hub|pulley_motor|bearing_694|brass_spacer|ring_pocket_3; reference",
+    "ring_hub_3|code_wheel_hub|pulley_motor|bearing_694|ring_pocket_3|brass_spacer; reference",
+    "ring_hub_3|code_wheel_hub|pulley_motor|ring_pocket_3|brass_spacer|bearing_694; reference",
+    "ring_hub_3|code_wheel_hub|pulley_motor|ring_pocket_3|bearing_694|brass_spacer; reference",
+    "ring_hub_3|code_wheel_hub|brass_spacer|pulley_motor|bearing_694|ring_pocket_3; reference",
+    "ring_hub_3|code_wheel_hub|brass_spacer|pulley_motor|ring_pocket_3|bearing_694; reference"
+   ]
+  }
+ },
  "files": {
-  "part_001.step": "P-4131",
-  "part_002.step": "P-4128",
-  "part_003.step": "P-4121",
-  "part_004.step": "P-4118",
-  "part_005.step": "P-4107",
-  "part_006.step": "spare_bearing_mr84",
-  "part_007.step": "P-4117",
+  "part_001.step": "P-4101",
+  "part_002.step": "P-4102",
+  "part_003.step": "P-4126",
+  "part_004.step": "P-4103",
+  "part_005.step": "P-4111",
+  "part_006.step": "P-4138",
+  "part_007.step": "P-4131",
   "part_008.step": "P-4108",
-  "part_009.step": "spare_roller",
-  "part_010.step": "P-4132",
-  "part_011.step": "P-4123",
-  "part_012.step": "P-4115",
-  "part_013.step": "P-4125",
-  "part_014.step": "P-4129",
-  "part_015.step": "P-4120",
-  "part_016.step": "P-4119",
-  "part_017.step": "P-4103",
-  "part_018.step": "P-4122",
-  "part_019.step": "P-4104",
-  "part_020.step": "P-4110",
-  "part_021.step": "P-4101",
-  "part_022.step": "P-4102",
-  "part_023.step": "P-4113",
-  "part_024.step": "P-4130",
-  "part_025.step": "P-4109",
-  "part_026.step": "P-4126",
-  "part_027.step": "P-4112",
-  "part_028.step": "P-4106",
-  "part_029.step": "P-4111",
-  "part_030.step": "P-4114",
-  "part_031.step": "P-4124",
-  "part_032.step": "P-4105",
-  "part_033.step": "P-4116",
-  "part_034.step": "P-4127"
+  "part_009.step": "P-4140",
+  "part_010.step": "P-4139",
+  "part_011.step": "P-4128",
+  "part_012.step": "P-4114",
+  "part_013.step": "P-4117",
+  "part_014.step": "P-4113",
+  "part_015.step": "P-4133",
+  "part_016.step": "P-4130",
+  "part_017.step": "P-4135",
+  "part_018.step": "spare_bearing_mr84",
+  "part_019.step": "P-4132",
+  "part_020.step": "P-4106",
+  "part_021.step": "P-4112",
+  "part_022.step": "P-4122",
+  "part_023.step": "P-4124",
+  "part_024.step": "P-4119",
+  "part_025.step": "P-4110",
+  "part_026.step": "P-4134",
+  "part_027.step": "P-4125",
+  "part_028.step": "P-4137",
+  "part_029.step": "P-4121",
+  "part_030.step": "P-4123",
+  "part_031.step": "spare_roller",
+  "part_032.step": "P-4136",
+  "part_033.step": "P-4118",
+  "part_034.step": "P-4104",
+  "part_035.step": "P-4120",
+  "part_036.step": "P-4116",
+  "part_037.step": "P-4129",
+  "part_038.step": "P-4107",
+  "part_039.step": "P-4141",
+  "part_040.step": "spare_ring_hub_3",
+  "part_041.step": "P-4127",
+  "part_042.step": "P-4115",
+  "part_043.step": "P-4109",
+  "part_044.step": "P-4105"
  },
  "kinds_by_number": {
-  "P-4101": [
+  "P-4104": [
    "back_panel",
    1
   ],
-  "P-4108": [
+  "P-4136": [
    "bearing_25x20",
    2
   ],
-  "P-4125": [
+  "P-4140": [
    "bearing_61705",
    6
   ],
-  "P-4118": [
+  "P-4132": [
    "bearing_683",
    6
   ],
-  "P-4103": [
+  "P-4123": [
    "bearing_694",
    3
   ],
-  "P-4124": [
+  "P-4134": [
    "bearing_mr84",
    9
   ],
-  "P-4117": [
+  "P-4138": [
    "belt_long",
    3
   ],
-  "P-4110": [
+  "P-4139": [
    "belt_short",
    3
   ],
-  "P-4130": [
+  "P-4110": [
    "brass_spacer",
    3
   ],
-  "P-4126": [
+  "P-4130": [
    "code_wheel",
    3
   ],
-  "P-4123": [
+  "P-4127": [
    "code_wheel_hub",
    3
   ],
-  "P-4120": [
+  "P-4113": [
    "encoder_module",
    3
   ],
-  "P-4111": [
+  "P-4102": [
    "flexion_structure",
    1
   ],
-  "P-4128": [
+  "P-4135": [
    "housing_aa_left",
    1
   ],
-  "P-4105": [
+  "P-4115": [
    "housing_aa_right",
    1
   ],
-  "P-4115": [
+  "P-4118": [
    "motor_shaft",
    3
   ],
-  "P-4119": [
+  "P-4133": [
    "pulley_bore",
    3
   ],
-  "P-4109": [
+  "P-4116": [
    "pulley_motor",
    3
   ],
-  "P-4106": [
+  "P-4107": [
    "pulley_output",
    3
   ],
-  "P-4121": [
+  "P-4122": [
    "pulley_shaft",
    3
   ],
-  "P-4104": [
+  "P-4119": [
+   "ring_hub_1",
+   1
+  ],
+  "P-4109": [
+   "ring_hub_2",
+   1
+  ],
+  "P-4124": [
+   "ring_hub_3",
+   1
+  ],
+  "P-4137": [
+   "ring_pinion_1",
+   1
+  ],
+  "P-4105": [
+   "ring_pinion_2",
+   1
+  ],
+  "P-4128": [
+   "ring_pinion_3",
+   1
+  ],
+  "P-4126": [
+   "ring_pocket_1",
+   1
+  ],
+  "P-4117": [
+   "ring_pocket_2",
+   1
+  ],
+  "P-4103": [
+   "ring_pocket_3",
+   1
+  ],
+  "P-4121": [
    "roller",
    6
   ],
-  "P-4116": [
+  "P-4111": [
    "rotor",
    3
   ],
-  "P-4112": [
+  "P-4106": [
    "screw_axle",
    6
   ],
-  "P-4107": [
+  "P-4131": [
    "screw_joint",
    2
   ],
-  "P-4127": [
+  "P-4108": [
    "screw_panel",
    14
   ],
-  "P-4132": [
+  "P-4101": [
    "screw_plastic",
    6
   ],
-  "P-4131": [
+  "P-4129": [
    "screw_stator",
    12
   ],
-  "P-4102": [
+  "P-4141": [
    "side_panel_left",
    1
   ],
-  "P-4114": [
+  "P-4112": [
    "side_panel_right",
    1
   ],
-  "P-4113": [
+  "P-4114": [
    "stator",
    3
   ],
-  "P-4129": [
+  "P-4120": [
    "washer_axle",
    6
   ],
-  "P-4122": [
+  "P-4125": [
    "washer_joint",
    2
   ]
