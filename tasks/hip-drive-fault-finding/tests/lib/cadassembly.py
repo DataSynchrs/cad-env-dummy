@@ -20,7 +20,9 @@ The spec is declarative (all lengths in mm, all positions in the assembly frame)
        {"name": "wheel", ..., "spin": {"axis": [1, 0, 0], "point": [x, y, z]}},
        {"name": "cap", ..., "turns": [{"axis": [0, 0, 1], "point": [x, y, z], "angle": 180}]},
        {"name": "belt", ..., "play": {"axis": [1, 0, 0], "min": -0.4, "max": 0.6}},
-       {"name": "bore_gear", ..., "mesh": "shaft_gear"}],
+       {"name": "bore_gear", ..., "mesh": "shaft_gear"},
+       {"name": "planet", ..., "spin": {...}, "teeth": [{"mate": "ring", "play_deg": 0.25}]},
+       {"name": "ball", ..., "ball": true, "spin": {"axis": [0, 0, 1], "point": [x, y, z]}}],
      "swap": [["pin_a", "pin_b"]]}
 
 A fixed part must stay where its supplied file puts it. A placed part's ``placement`` is the rigid motion that
@@ -36,6 +38,16 @@ A part with ``mesh`` (the name of another placed part) has teeth that engage tha
 its own axis is fixed relative to its mate even though both spin: its check also needs it to reach into the mate,
 as placed, no deeper than the design does plus ``interference_depth_mm``. That is judged only when the mate is in
 place, and the pair is then left out of ``no_interference``, so a clocking error costs this part's check alone.
+
+A part with ``teeth`` (a list of ``{"mate", "play_deg"}``; the mate may be a fixed part) is a gear that turns about
+its ``spin`` axis and whose teeth meet each mate's teeth. It is judged like ``mesh`` (only when the mate is in place,
+and the pair is then left out of ``no_interference``) but strictly: the two solids must not overlap at all (common
+volume at most ``TEETH_OVERLAP_MM3``), and with ``play_deg`` (backlash) they must not overlap either when the gear is
+turned that many degrees each way about its spin axis, the mate held. Without ``play_deg`` this only asks that
+meshing teeth do not overlap.
+
+A part with ``ball`` is a sphere: every orientation of it is the same part, so only its centre is compared (with
+``spin``, the centre's height along and distance from the spin axis, so a ball may sit anywhere round its raceway).
 
 Checks. Required: ``valid_shapes`` (every visible solid closed, with volume) and
 ``fixed_parts_in_place``. Scored: ``parts_identified`` (each part found by its volume, in the right number, and
@@ -99,7 +111,8 @@ MAX_PERMUTATION = 6  # identical parts per group tried in every order; larger gr
 KEYS = {"version", "output", "parts_dir", "precision_mm", "limit_mm", "volume_rel", "parts", "swap",
         "interference_mm3", "identified_weight", "interference_allow", "interference_depth_mm",
         "interference_depth_allow", "interference_weight", "joint_turns", "joint_moves", "groups", "rides"}
-PART_KEYS = {"name", "file", "fixed", "placement", "spin", "turns", "play", "weight", "mesh"}
+PART_KEYS = {"name", "file", "fixed", "placement", "spin", "turns", "play", "weight", "mesh", "teeth", "ball"}
+TEETH_OVERLAP_MM3 = 0.01  # gears whose common volume is above this overlap (exact solids that only touch give 0)
 
 
 class SpecError(ValueError):
@@ -190,7 +203,7 @@ def check_spec(spec):
             raise SpecError(f"{where}: fixed must be true or false")
         item = {"name": name, "file": file}
         if fixed:
-            if set(part) & {"placement", "spin", "turns", "play", "mesh"}:
+            if set(part) & {"placement", "spin", "turns", "play", "mesh", "teeth", "ball"}:
                 raise SpecError(f"{where}: a fixed part has no placement and no freedoms")
             item["fixed"] = True
             out_parts.append(item)
@@ -230,6 +243,23 @@ def check_spec(spec):
             if not isinstance(part["mesh"], str) or part["mesh"] == name:
                 raise SpecError(f"{where}: mesh must name another placed part")
             item["mesh"] = part["mesh"]
+        if "teeth" in part:
+            teeth = part["teeth"]
+            if not isinstance(teeth, list) or not teeth or "spin" not in part:
+                raise SpecError(f"{where}: teeth must be a non-empty list, on a part with spin")
+            item["teeth"] = []
+            for k, entry in enumerate(teeth):
+                if (not isinstance(entry, dict) or not {"mate"} <= set(entry) <= {"mate", "play_deg"}
+                        or not isinstance(entry["mate"], str) or entry["mate"] == name):
+                    raise SpecError(f"{where}: teeth[{k}] must be {{mate: another part, play_deg (optional)}}")
+                play = _number(entry.get("play_deg", 0.0), f"{where}: teeth[{k}] play_deg")
+                if not 0 <= play < 30:
+                    raise SpecError(f"{where}: teeth[{k}] play_deg must be from 0 to under 30")
+                item["teeth"].append({"mate": entry["mate"], "play_deg": play})
+        if "ball" in part:
+            if part["ball"] is not True:
+                raise SpecError(f"{where}: ball must be true when given")
+            item["ball"] = True
         if "weight" in part:
             item["weight"] = _number(part["weight"], f"{where}: weight")
             if item["weight"] < 0:
@@ -241,6 +271,9 @@ def check_spec(spec):
     for p in placed.values():
         if "mesh" in p and p["mesh"] not in placed:
             raise SpecError(f"part {p['name']}: mesh must name another placed part")
+        for entry in p.get("teeth", []):
+            if entry["mate"] not in names:
+                raise SpecError(f"part {p['name']}: teeth mate {entry['mate']} is not a part")
     swap = spec.get("swap", [])
     if not isinstance(swap, list):
         raise SpecError("swap must be a list of groups")
@@ -509,7 +542,9 @@ def part_error(part, candidate, reference, limit):
             centre_error = float(numpy.linalg.norm(centre - ref_centre))
         # The centre of mass must agree too. A turned solid can have all its vertices on one seam line, and a
         # sideways shift of d then moves them only about d^2 / 2r from the axis, far less than d.
-        if centre_error > error:
+        if part.get("ball"):     # a sphere: only its centre counts
+            error, method = centre_error, ("turn-free " if axis is not None else "") + "centre"
+        elif centre_error > error:
             error, method = centre_error, method + "+centre"
         if best is None or error < best["error"]:
             best = {"error": error, "method": method, "orientation": option}
@@ -678,7 +713,7 @@ def grade_shapes(ctx, spec, shapes, supplied):
             if best is None or cost < best[0]:
                 best = (cost, out)
         chosen.update(best[1])
-    meshed = _meshes(spec, parts, chosen, placed)
+    meshed = _meshes(spec, parts, chosen, placed) | _teeth(parts, chosen, placed)
     fixed = [p["name"] for p in parts if p.get("fixed")]
     moved = {n: round(chosen[n]["error"], 4) for n in fixed if not chosen[n]["ok"]}
     ctx.check("fixed_parts_in_place", not moved, required=True,
@@ -700,12 +735,17 @@ def grade_shapes(ctx, spec, shapes, supplied):
             text += (f"; reaches {r['mesh']['depth_mm']:.3f} mm into {part['mesh']} as placed, allowed "
                      f"{r['mesh']['allowed_mm']:.3f} (teeth not meshed)" if not r["mesh"]["ok"] else
                      f"; meshes with {part['mesh']}")
+        for t in r.get("teeth", []):
+            text += (f"; teeth clear of {t['mate']}" + (f" with {t['play_deg']:g} deg play each way" if t["play_deg"]
+                                                        else "") if t["ok"] else
+                     f"; teeth overlap {t['mate']} (mm3 at each turn tried: {t['overlap_mm3']})")
         expected = {"tol": limit}
         if "play" in part:
             expected["play"] = [part["play"]["min"], part["play"]["max"]]
         ctx.check(part["name"], r["ok"], weight=part.get("weight", 1.0),
                   measured={"error": r["error"], "method": r["method"], "axial_shift": r["axial_shift"],
-                            "orientation": r["orientation"], **({"mesh": r["mesh"]} if r.get("mesh") else {})},
+                            "orientation": r["orientation"], **({"mesh": r["mesh"]} if r.get("mesh") else {}),
+                            **({"teeth": r["teeth"]} if r.get("teeth") else {})},
                   expected=expected, message=text)
     movable = [p["name"] for p in parts if not p.get("fixed")]
     in_place = [n for n in movable if chosen[n]["ok"]]
@@ -887,6 +927,47 @@ def _meshes(spec, parts, chosen, placed):
     return judged
 
 
+def _teeth(parts, chosen, placed):
+    """Judge every part with ``teeth`` against each mate as placed (see the module notes): no overlap as placed, nor
+    turned ``play_deg`` each way about its spin axis. Returns the pairs judged, which ``no_interference`` leaves out."""
+    import FreeCAD as App
+    import cadcheck as cc
+    judged = set()
+    for part in parts:
+        name = part["name"]
+        if not part.get("teeth") or placed.get(name) is None or not chosen[name]["ok"]:
+            continue
+        r = dict(chosen[name])
+        r["teeth"] = []
+        gear = placed[name]
+        axis = App.Vector(*part["spin"]["axis"])
+        point = App.Vector(*(part["spin"].get("point") or [0.0, 0.0, 0.0]))
+        if part["spin"].get("point") is None:
+            point = gear.CenterOfMass
+        elif r.get("axial_shift"):
+            point = point + App.Vector(*part["play"]["axis"]) * r["axial_shift"]
+        for entry in part["teeth"]:
+            mate = entry["mate"]
+            if placed.get(mate) is None or not chosen[mate]["ok"]:
+                continue
+            judged.add(frozenset((name, mate)))
+            other = placed[mate]
+            volumes = {}
+            for angle in sorted({0.0, entry["play_deg"], -entry["play_deg"]}):
+                shape = gear
+                if angle:
+                    shape = gear.copy()
+                    shape.rotate(point, axis, angle)
+                volume, error = (cc._kernel(lambda: shape.common(other).Volume)
+                                 if shape.BoundBox.intersect(other.BoundBox) else (0.0, None))
+                volumes[f"{angle:+g}"] = round(volume, 4) if not error else error[:80]
+            ok = all(isinstance(v, float) and v <= TEETH_OVERLAP_MM3 for v in volumes.values())
+            r["teeth"].append({"mate": mate, "play_deg": entry["play_deg"], "overlap_mm3": volumes, "ok": ok})
+            r["ok"] = r["ok"] and ok
+        chosen[name] = r
+    return judged
+
+
 def overlap_depth(a, b):
     """(depth in mm, volume in mm3) of the overlap of two solids; depth 0 when they do not overlap.
 
@@ -895,6 +976,7 @@ def overlap_depth(a, b):
     is how far one part reaches into the other: a slab of thickness t over an area S has volume S t and
     surface 2 S (plus its thin edges), and a thread's shell of thickness t likewise. Unlike the volume, it
     does not grow with the size of the faces in contact, so one rule fits a small screw and a large panel.
+    Two solids that coincide exactly, where the boolean finds no overlap, are caught by their centres (see below).
     """
     import cadcheck as cc
     if not a.BoundBox.intersect(b.BoundBox):
@@ -904,6 +986,12 @@ def overlap_depth(a, b):
         raise RuntimeError(error)
     volume = common.Volume
     if volume <= 1e-6 or common.Area <= 0:
+        # The boolean finds nothing when two solids coincide exactly (two identical balls on one spot). A part whose
+        # centre of mass lies inside its own material and inside the other part overlaps it all the same.
+        for x, y in ((a, b), (b, a)):
+            c = x.CenterOfMass
+            if x.isInside(c, 1e-6, True) and y.isInside(c, 1e-6, True):
+                return float(min(x.BoundBox.DiagonalLength, y.BoundBox.DiagonalLength)), float(min(x.Volume, y.Volume))
         return 0.0, max(volume, 0.0)
     return 2.0 * volume / common.Area, volume
 

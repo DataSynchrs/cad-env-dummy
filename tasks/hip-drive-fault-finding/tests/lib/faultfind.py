@@ -23,6 +23,9 @@ credit ``max(0, named - false)`` earns ``report_weight`` each.
 
 The score is (repair_weight * net repairs + report_weight * net named) / ((repair_weight + report_weight) * number
 of faults), recorded as that many unit checks so that cadcheck's passed-weight-over-total gives it exactly.
+
+With ``report_weight`` 0 there is no report: the score is the share of net repairs alone (a task that asks only for
+the corrected assembly), and no report checks are recorded.
 """
 
 import json
@@ -119,6 +122,13 @@ def record(ctx, key, result, problem=None):
               expected={"pass": "every check that passed on the input"},
               message=("nothing that was right is broken" if not result["broken"]
                        else "right in the input, wrong now: " + ", ".join(result["broken"])))
+    if not key["report_weight"]:
+        for k in range(1, result["faults"] + 1):
+            ctx.check(f"repair_{k}", k <= result["repairs"], weight=key["repair_weight"],
+                      measured={"net_repairs": result["repairs"]}, expected={"at_least": k},
+                      message=f"net repairs {result['repairs']}: {len(result['fixed'])} fixed, "
+                              f"{len(result['broken'])} broken")
+        return
     complete = len(result["named"]) == result["faults"] and not result["false"]
     ctx.check("fault_report", complete, weight=0.0,
               measured={"named": result["named"], "false": result["false"], **({"problem": problem} if problem else {})},

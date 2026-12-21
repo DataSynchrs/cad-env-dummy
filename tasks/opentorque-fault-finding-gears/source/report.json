@@ -1,0 +1,121 @@
+{
+ "task": "opentorque-fault-finding-gears",
+ "parameters": {
+  "family": "faults",
+  "seed": 201,
+  "timeout": 3600,
+  "faults": [
+   {
+    "id": "planet_misphased",
+    "op": "misphase",
+    "parts": [
+     "planet_2"
+    ],
+    "deg": 6.0,
+    "says": "a planet turned 6 degrees on its axis: its teeth run into the sun's and the ring's"
+   },
+   {
+    "id": "sun_reversed",
+    "op": "flip",
+    "parts": [
+     "sun"
+    ],
+    "says": "sun gear end for end: its flange runs into the planets"
+   },
+   {
+    "id": "retainer_reversed",
+    "op": "flip",
+    "parts": [
+     "retainer"
+    ],
+    "says": "bearing retainer end for end: it runs into the crossed-roller bearing's outer ring"
+   },
+   {
+    "id": "ball_off_raceway",
+    "op": "radial",
+    "parts": [
+     "pb1_ball_05"
+    ],
+    "mm": -0.3,
+    "says": "a planet bearing ball 0.3 mm in from its raceway, into the inner ring"
+   }
+  ],
+  "harmless": [
+   {
+    "id": "output_plate_turned",
+    "op": "turn",
+    "parts": [
+     "carrier_a"
+    ],
+    "turn": 0,
+    "says": "carrier output plate a third of a turn round: every hole that joins a part of the set lines up"
+   },
+   {
+    "id": "balls_moved",
+    "op": "spin_set",
+    "bearing": 3,
+    "deg": 11.0,
+    "says": "a planet bearing's balls moved round their raceway (no cage is modelled)"
+   }
+  ]
+ },
+ "input_failing": [
+  "output_bearing",
+  "planet_1_bearing",
+  "planet_2_gear",
+  "sun_gear"
+ ],
+ "fault_groups": {
+  "planet_misphased": [
+   "planet_2_gear"
+  ],
+  "sun_reversed": [
+   "sun_gear"
+  ],
+  "retainer_reversed": [
+   "output_bearing"
+  ],
+  "ball_off_raceway": [
+   "planet_1_bearing"
+  ]
+ },
+ "faults_seen_as_overlaps": {
+  "planet_misphased": {
+   "planet_2": {
+    "sun": 1236.351,
+    "housing": 192.261
+   }
+  },
+  "sun_reversed": {
+   "sun": {
+    "pb1_outer": 2.033,
+    "pb2_outer": 2.033,
+    "pb3_outer": 2.033,
+    "planet_1": 1239.069,
+    "planet_2": 1236.351,
+    "planet_3": 1239.602
+   }
+  },
+  "retainer_reversed": {
+   "retainer": {
+    "xr_outer": 2014.055
+   }
+  },
+  "ball_off_raceway": {
+   "pb1_ball_05": {
+    "pb1_inner": 0.611
+   }
+  }
+ },
+ "input_messages": {
+  "carrier": "complete: carrier_a, carrier_b, carrier_c, pin_1, pin_2, pin_3",
+  "output_bearing": "incomplete: not in place: retainer",
+  "planet_1_bearing": "incomplete: not in place: pb1_ball_12",
+  "planet_1_gear": "complete: planet_1",
+  "planet_2_bearing": "complete: pb2_ball_01, pb2_ball_02, pb2_ball_03, pb2_ball_04, pb2_ball_05, pb2_ball_06, pb2_ball_07, pb2_ball_08, pb2_ball_09, pb2_ball_10, pb2_ball_11, pb2_ball_12, pb2_inner, pb2_outer, pb2_shield_1, pb2_shield_2",
+  "planet_2_gear": "incomplete: not in place: planet_2",
+  "planet_3_bearing": "complete: pb3_ball_01, pb3_ball_02, pb3_ball_03, pb3_ball_04, pb3_ball_05, pb3_ball_06, pb3_ball_07, pb3_ball_08, pb3_ball_09, pb3_ball_10, pb3_ball_11, pb3_ball_12, pb3_inner, pb3_outer, pb3_shield_1, pb3_shield_2",
+  "planet_3_gear": "complete: planet_3",
+  "sun_gear": "incomplete: not in place: sun"
+ }
+}

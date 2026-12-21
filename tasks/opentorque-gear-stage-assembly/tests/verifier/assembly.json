@@ -1,0 +1,585 @@
+{
+ "version": 1,
+ "output": "actuator.FCStd",
+ "parts_dir": "input/parts",
+ "precision_mm": 0.05,
+ "limit_mm": 0.05,
+ "volume_rel": 0.002,
+ "parts": [
+  {
+   "name": "carrier_a",
+   "file": "fixed_00.step",
+   "fixed": true
+  },
+  {
+   "name": "carrier_b",
+   "file": "fixed_01.step",
+   "fixed": true
+  },
+  {
+   "name": "carrier_c",
+   "file": "fixed_02.step",
+   "fixed": true
+  },
+  {
+   "name": "housing",
+   "file": "base.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_01",
+   "file": "fixed_04.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_02",
+   "file": "fixed_05.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_03",
+   "file": "fixed_06.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_04",
+   "file": "fixed_07.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_05",
+   "file": "fixed_08.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_06",
+   "file": "fixed_09.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_07",
+   "file": "fixed_10.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_08",
+   "file": "fixed_11.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_09",
+   "file": "fixed_12.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_10",
+   "file": "fixed_13.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_11",
+   "file": "fixed_14.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_ball_12",
+   "file": "fixed_15.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_inner",
+   "file": "fixed_16.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_outer",
+   "file": "fixed_17.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_shield_1",
+   "file": "fixed_18.step",
+   "fixed": true
+  },
+  {
+   "name": "pb1_shield_2",
+   "file": "fixed_19.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_01",
+   "file": "fixed_20.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_02",
+   "file": "fixed_21.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_03",
+   "file": "fixed_22.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_04",
+   "file": "fixed_23.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_05",
+   "file": "fixed_24.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_06",
+   "file": "fixed_25.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_07",
+   "file": "fixed_26.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_08",
+   "file": "fixed_27.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_09",
+   "file": "fixed_28.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_10",
+   "file": "fixed_29.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_11",
+   "file": "fixed_30.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_ball_12",
+   "file": "fixed_31.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_inner",
+   "file": "fixed_32.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_outer",
+   "file": "fixed_33.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_shield_1",
+   "file": "fixed_34.step",
+   "fixed": true
+  },
+  {
+   "name": "pb2_shield_2",
+   "file": "fixed_35.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_01",
+   "file": "fixed_36.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_02",
+   "file": "fixed_37.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_03",
+   "file": "fixed_38.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_04",
+   "file": "fixed_39.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_05",
+   "file": "fixed_40.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_06",
+   "file": "fixed_41.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_07",
+   "file": "fixed_42.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_08",
+   "file": "fixed_43.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_09",
+   "file": "fixed_44.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_10",
+   "file": "fixed_45.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_11",
+   "file": "fixed_46.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_ball_12",
+   "file": "fixed_47.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_inner",
+   "file": "fixed_48.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_outer",
+   "file": "fixed_49.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_shield_1",
+   "file": "fixed_50.step",
+   "fixed": true
+  },
+  {
+   "name": "pb3_shield_2",
+   "file": "fixed_51.step",
+   "fixed": true
+  },
+  {
+   "name": "pin_1",
+   "file": "fixed_52.step",
+   "fixed": true
+  },
+  {
+   "name": "pin_2",
+   "file": "fixed_53.step",
+   "fixed": true
+  },
+  {
+   "name": "pin_3",
+   "file": "fixed_54.step",
+   "fixed": true
+  },
+  {
+   "name": "retainer",
+   "file": "fixed_55.step",
+   "fixed": true
+  },
+  {
+   "name": "xr_inner",
+   "file": "fixed_56.step",
+   "fixed": true
+  },
+  {
+   "name": "xr_outer",
+   "file": "fixed_57.step",
+   "fixed": true
+  },
+  {
+   "name": "xr_rollers",
+   "file": "fixed_58.step",
+   "fixed": true
+  },
+  {
+   "name": "planet_1",
+   "file": "part_01.step",
+   "spin": {
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "point": [
+     1.6532731788489269e-15,
+     27.0,
+     49.99999335242573
+    ]
+   },
+   "turns": [
+    {
+     "axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "point": [
+      1.6532731788489269e-15,
+      27.0,
+      49.99999335242573
+     ],
+     "angle": 180
+    }
+   ],
+   "play": {
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "min": -0.114,
+    "max": 0.123
+   },
+   "placement": [
+    [
+     0.91821202455,
+     -0.385165154778,
+     0.092382257586,
+     -41.392608169823
+    ],
+    [
+     -0.296717226737,
+     -0.514373341626,
+     0.804598628375,
+     27.347634759092
+    ],
+    [
+     -0.262384384691,
+     -0.766203542781,
+     -0.58658892395,
+     45.89730807269
+    ]
+   ],
+   "weight": 0.0,
+   "teeth": [
+    {
+     "mate": "housing"
+    },
+    {
+     "mate": "sun"
+    }
+   ]
+  },
+  {
+   "name": "planet_2",
+   "file": "part_01.step",
+   "spin": {
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "point": [
+     -23.38268590217984,
+     -13.500000000000004,
+     49.99999335242572
+    ]
+   },
+   "turns": [
+    {
+     "axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "point": [
+      -23.38268590217984,
+      -13.500000000000004,
+      49.99999335242572
+     ],
+     "angle": 180
+    }
+   ],
+   "play": {
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "min": -0.12,
+    "max": 0.123
+   },
+   "placement": [
+    [
+     -0.20214135618,
+     0.638042958266,
+     -0.742993980816,
+     -2.987442349883
+    ],
+    [
+     0.943553552689,
+     -0.076376137878,
+     -0.322293932259,
+     -49.52086758351
+    ],
+    [
+     -0.262384384691,
+     -0.766203542781,
+     -0.58658892395,
+     45.89730807269
+    ]
+   ],
+   "weight": 0.0,
+   "teeth": [
+    {
+     "mate": "housing"
+    },
+    {
+     "mate": "sun"
+    }
+   ]
+  },
+  {
+   "name": "planet_3",
+   "file": "part_01.step",
+   "spin": {
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "point": [
+     23.382685902179837,
+     -13.500000000000012,
+     49.99999335242573
+    ]
+   },
+   "turns": [
+    {
+     "axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "point": [
+      23.382685902179837,
+      -13.500000000000012,
+      49.99999335242573
+     ],
+     "angle": 180
+    }
+   ],
+   "play": {
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "min": -0.114,
+    "max": 0.123
+   },
+   "placement": [
+    [
+     -0.71607066837,
+     -0.252877803488,
+     0.65061172323,
+     44.380050519707
+    ],
+    [
+     -0.646836325952,
+     0.590749479503,
+     -0.482304696116,
+     22.173232824415
+    ],
+    [
+     -0.262384384691,
+     -0.766203542781,
+     -0.58658892395,
+     45.89730807269
+    ]
+   ],
+   "weight": 0.0,
+   "teeth": [
+    {
+     "mate": "housing"
+    },
+    {
+     "mate": "sun"
+    }
+   ]
+  },
+  {
+   "name": "sun",
+   "file": "part_02.step",
+   "spin": {
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "point": [
+     0.0,
+     0.0,
+     41.5006945602639
+    ]
+   },
+   "placement": [
+    [
+     -0.0722278036,
+     -0.94481569881,
+     -0.31954098277,
+     -64.663669423671
+    ],
+    [
+     -0.958557548537,
+     -0.022767645277,
+     0.283987782258,
+     -66.351339004386
+    ],
+    [
+     -0.275591310695,
+     0.326810234863,
+     -0.904015763058,
+     25.101964223102
+    ]
+   ],
+   "weight": 0.0
+  }
+ ],
+ "swap": [
+  [
+   "planet_1",
+   "planet_2",
+   "planet_3"
+  ]
+ ],
+ "groups": {
+  "planet_1_gear": {
+   "parts": [
+    "planet_1"
+   ],
+   "weight": 1.0
+  },
+  "planet_2_gear": {
+   "parts": [
+    "planet_2"
+   ],
+   "weight": 1.0
+  },
+  "planet_3_gear": {
+   "parts": [
+    "planet_3"
+   ],
+   "weight": 1.0
+  },
+  "sun_gear": {
+   "parts": [
+    "sun"
+   ],
+   "weight": 1.0
+  }
+ },
+ "identified_weight": 0.0,
+ "interference_weight": 1.0,
+ "interference_depth_mm": 0.1
+}

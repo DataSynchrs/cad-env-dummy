@@ -1,0 +1,38 @@
+schema_version = "1.3"
+# Declared outputs: the only files copied from the agent's container to the separate verifier container.
+artifacts = ["/workspace/actuator.FCStd", "/workspace/faults.json"]
+
+[task]
+name = "datasynchrs/opentorque-fault-finding-gears"
+description = "Find and correct the assembly faults in an open-source planetary robot actuator given as one FreeCAD document (62 solids, labelled), telling faults from parts placed differently but rightly, and report them."
+keywords = ["cad", "freecad", "assembly", "fault-finding", "gears", "robotics", "long"]
+
+[metadata]
+family = "assembly fault-finding"
+# Scoring (tests/lib/faultfind.py, weights in tests/verifier/fault-key.json): 80 % repairs, 20 % report.
+# Budget for one calibration run with a coding agent (see README, "Run a task with a coding agent").
+max_budget_usd = 15
+max_turns = 500
+
+[agent]
+timeout_sec = 3600.0
+user = "cad"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 2700.0
+user = "root"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

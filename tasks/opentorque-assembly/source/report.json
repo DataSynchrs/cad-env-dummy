@@ -1,0 +1,10 @@
+{
+ "task": "opentorque-assembly",
+ "parameters": {
+  "family": "assembly",
+  "seed": 101,
+  "place": null,
+  "timeout": 3600,
+  "summary": "the whole actuator"
+ }
+}

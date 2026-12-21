@@ -1,0 +1,143 @@
+{
+ "faults": [
+  {
+   "id": "end_plate_reversed",
+   "groups": [
+    "carrier"
+   ],
+   "labels": [
+    "P-5161-01"
+   ],
+   "says": "carrier end plate end for end: it runs into the middle plate, the planets and the pins"
+  },
+  {
+   "id": "retainer_reversed",
+   "groups": [
+    "output_bearing"
+   ],
+   "labels": [
+    "P-5155-01"
+   ],
+   "says": "bearing retainer end for end: it runs into the crossed-roller bearing's outer ring"
+  },
+  {
+   "id": "shield_pushed_in",
+   "groups": [
+    "planet_2_bearing"
+   ],
+   "labels": [
+    "P-5157-06"
+   ],
+   "says": "a planet bearing's shield pushed 0.3 mm into the bearing, into its balls"
+  },
+  {
+   "id": "planet_misphased",
+   "groups": [
+    "planet_1_gear"
+   ],
+   "labels": [
+    "P-5108-01"
+   ],
+   "says": "a planet turned 4 degrees on its axis: its teeth run into the sun's and the ring's"
+  }
+ ],
+ "harmless": [
+  {
+   "id": "shield_out",
+   "labels": [
+    "P-5157-05"
+   ],
+   "says": "a planet bearing's shield slid along its axis within its free play"
+  },
+  {
+   "id": "planet_slid",
+   "labels": [
+    "P-5108-03"
+   ],
+   "says": "a planet gear slid along its axis within its free play"
+  },
+  {
+   "id": "planet_two_teeth",
+   "labels": [
+    "P-5108-02"
+   ],
+   "says": "a planet turned two whole teeth on its axis: still in mesh"
+  }
+ ],
+ "kept": [
+  "planet_1_bearing",
+  "planet_2_gear",
+  "planet_3_bearing",
+  "planet_3_gear",
+  "sun_gear",
+  "parts_identified"
+ ],
+ "labels": [
+  "BASE",
+  "P-5105-01",
+  "P-5108-01",
+  "P-5108-02",
+  "P-5108-03",
+  "P-5126-01",
+  "P-5126-02",
+  "P-5126-03",
+  "P-5142-01",
+  "P-5150-01",
+  "P-5151-01",
+  "P-5151-02",
+  "P-5151-03",
+  "P-5155-01",
+  "P-5157-01",
+  "P-5157-02",
+  "P-5157-03",
+  "P-5157-04",
+  "P-5157-05",
+  "P-5157-06",
+  "P-5158-01",
+  "P-5161-01",
+  "P-5168-01",
+  "P-5183-01",
+  "P-5187-01",
+  "P-5187-02",
+  "P-5187-03",
+  "P-5198-01",
+  "P-5198-02",
+  "P-5198-03",
+  "P-5198-04",
+  "P-5198-05",
+  "P-5198-06",
+  "P-5198-07",
+  "P-5198-08",
+  "P-5198-09",
+  "P-5198-10",
+  "P-5198-11",
+  "P-5198-12",
+  "P-5198-13",
+  "P-5198-14",
+  "P-5198-15",
+  "P-5198-16",
+  "P-5198-17",
+  "P-5198-18",
+  "P-5198-19",
+  "P-5198-20",
+  "P-5198-21",
+  "P-5198-22",
+  "P-5198-23",
+  "P-5198-24",
+  "P-5198-25",
+  "P-5198-26",
+  "P-5198-27",
+  "P-5198-28",
+  "P-5198-29",
+  "P-5198-30",
+  "P-5198-31",
+  "P-5198-32",
+  "P-5198-33",
+  "P-5198-34",
+  "P-5198-35",
+  "P-5198-36"
+ ],
+ "repair_weight": 4,
+ "report_weight": 1,
+ "max_labels_per_entry": 4
+}

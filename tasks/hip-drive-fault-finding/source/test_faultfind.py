@@ -116,5 +116,24 @@ class Record(unittest.TestCase):
             self.assertEqual(all(ctx.checks[n]["pass"] for n in zero), result["score"] == 1.0)
 
 
+class NoReport(unittest.TestCase):
+    """report_weight 0: a task that asks only for the corrected assembly (no report is read or scored)."""
+    KEY = dict(KEY, report_weight=0)
+
+    def test_score_is_the_share_of_net_repairs(self):
+        self.assertEqual(ff.score(self.KEY, FIXED, [])["score"], 1.0)
+        self.assertEqual(ff.score(self.KEY, INPUT, [])["score"], 0.0)
+        self.assertEqual(ff.score(self.KEY, dict(INPUT, g1=True), [])["score"], 0.5)
+        self.assertEqual(ff.score(self.KEY, dict(FIXED, g3=False), [])["score"], 0.5)
+
+    def test_unit_checks_give_the_score_and_no_report_checks(self):
+        for passed in (FIXED, INPUT, dict(INPUT, g2=True), dict(FIXED, g4=False)):
+            result = ff.score(self.KEY, passed, [])
+            ctx = Context()
+            ff.record(ctx, self.KEY, result)
+            self.assertAlmostEqual(ctx.score(), result["score"], places=9)
+            self.assertFalse([n for n in ctx.checks if n.startswith(("report_", "fault_report"))])
+
+
 if __name__ == "__main__":
     unittest.main()

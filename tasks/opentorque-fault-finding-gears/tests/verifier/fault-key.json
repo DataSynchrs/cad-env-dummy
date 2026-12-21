@@ -1,0 +1,147 @@
+{
+ "faults": [
+  {
+   "id": "planet_misphased",
+   "groups": [
+    "planet_2_gear"
+   ],
+   "labels": [
+    "P-5189-01"
+   ],
+   "says": "a planet turned 6 degrees on its axis: its teeth run into the sun's and the ring's"
+  },
+  {
+   "id": "sun_reversed",
+   "groups": [
+    "sun_gear"
+   ],
+   "labels": [
+    "P-5180-01"
+   ],
+   "says": "sun gear end for end: its flange runs into the planets"
+  },
+  {
+   "id": "retainer_reversed",
+   "groups": [
+    "output_bearing"
+   ],
+   "labels": [
+    "P-5188-01"
+   ],
+   "says": "bearing retainer end for end: it runs into the crossed-roller bearing's outer ring"
+  },
+  {
+   "id": "ball_off_raceway",
+   "groups": [
+    "planet_1_bearing"
+   ],
+   "labels": [
+    "P-5109-10"
+   ],
+   "says": "a planet bearing ball 0.3 mm in from its raceway, into the inner ring"
+  }
+ ],
+ "harmless": [
+  {
+   "id": "output_plate_turned",
+   "labels": [
+    "P-5192-01"
+   ],
+   "says": "carrier output plate a third of a turn round: every hole that joins a part of the set lines up"
+  },
+  {
+   "id": "balls_moved",
+   "labels": [
+    "P-5109-06",
+    "P-5109-18",
+    "P-5109-07",
+    "P-5109-09",
+    "P-5109-27",
+    "P-5109-23",
+    "P-5109-35",
+    "P-5109-24",
+    "P-5109-22",
+    "P-5109-21",
+    "P-5109-33",
+    "P-5109-36"
+   ],
+   "says": "a planet bearing's balls moved round their raceway (no cage is modelled)"
+  }
+ ],
+ "kept": [
+  "carrier",
+  "planet_1_gear",
+  "planet_2_bearing",
+  "planet_3_bearing",
+  "planet_3_gear",
+  "parts_identified"
+ ],
+ "labels": [
+  "BASE",
+  "P-5109-01",
+  "P-5109-02",
+  "P-5109-03",
+  "P-5109-04",
+  "P-5109-05",
+  "P-5109-06",
+  "P-5109-07",
+  "P-5109-08",
+  "P-5109-09",
+  "P-5109-10",
+  "P-5109-11",
+  "P-5109-12",
+  "P-5109-13",
+  "P-5109-14",
+  "P-5109-15",
+  "P-5109-16",
+  "P-5109-17",
+  "P-5109-18",
+  "P-5109-19",
+  "P-5109-20",
+  "P-5109-21",
+  "P-5109-22",
+  "P-5109-23",
+  "P-5109-24",
+  "P-5109-25",
+  "P-5109-26",
+  "P-5109-27",
+  "P-5109-28",
+  "P-5109-29",
+  "P-5109-30",
+  "P-5109-31",
+  "P-5109-32",
+  "P-5109-33",
+  "P-5109-34",
+  "P-5109-35",
+  "P-5109-36",
+  "P-5135-01",
+  "P-5137-01",
+  "P-5137-02",
+  "P-5137-03",
+  "P-5142-01",
+  "P-5154-01",
+  "P-5158-01",
+  "P-5161-01",
+  "P-5161-02",
+  "P-5161-03",
+  "P-5161-04",
+  "P-5161-05",
+  "P-5161-06",
+  "P-5162-01",
+  "P-5180-01",
+  "P-5188-01",
+  "P-5189-01",
+  "P-5189-02",
+  "P-5189-03",
+  "P-5190-01",
+  "P-5190-02",
+  "P-5190-03",
+  "P-5192-01",
+  "P-5197-01",
+  "P-5197-02",
+  "P-5197-03"
+ ],
+ "repair_weight": 4,
+ "report_weight": 1,
+ "max_labels_per_entry": 4
+}

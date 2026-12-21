@@ -1,0 +1,144 @@
+{
+ "task": "opentorque-fault-finding-carrier",
+ "parameters": {
+  "family": "faults",
+  "seed": 202,
+  "timeout": 3600,
+  "faults": [
+   {
+    "id": "end_plate_reversed",
+    "op": "flip",
+    "parts": [
+     "carrier_c"
+    ],
+    "says": "carrier end plate end for end: it runs into the middle plate, the planets and the pins"
+   },
+   {
+    "id": "retainer_reversed",
+    "op": "flip",
+    "parts": [
+     "retainer"
+    ],
+    "says": "bearing retainer end for end: it runs into the crossed-roller bearing's outer ring"
+   },
+   {
+    "id": "shield_pushed_in",
+    "op": "shift",
+    "parts": [
+     "pb2_shield_2"
+    ],
+    "mm": -0.3,
+    "says": "a planet bearing's shield pushed 0.3 mm into the bearing, into its balls"
+   },
+   {
+    "id": "planet_misphased",
+    "op": "misphase",
+    "parts": [
+     "planet_1"
+    ],
+    "deg": 4.0,
+    "says": "a planet turned 4 degrees on its axis: its teeth run into the sun's and the ring's"
+   }
+  ],
+  "harmless": [
+   {
+    "id": "shield_out",
+    "op": "slide",
+    "parts": [
+     "pb1_shield_2"
+    ],
+    "frac": 0.6,
+    "says": "a planet bearing's shield slid along its axis within its free play"
+   },
+   {
+    "id": "planet_slid",
+    "op": "slide",
+    "parts": [
+     "planet_2"
+    ],
+    "frac": 0.8,
+    "says": "a planet gear slid along its axis within its free play"
+   },
+   {
+    "id": "planet_two_teeth",
+    "op": "spin",
+    "parts": [
+     "planet_3"
+    ],
+    "deg": 26.666666666666668,
+    "says": "a planet turned two whole teeth on its axis: still in mesh"
+   }
+  ]
+ },
+ "input_failing": [
+  "carrier",
+  "output_bearing",
+  "planet_1_gear",
+  "planet_2_bearing"
+ ],
+ "fault_groups": {
+  "end_plate_reversed": [
+   "carrier"
+  ],
+  "retainer_reversed": [
+   "output_bearing"
+  ],
+  "shield_pushed_in": [
+   "planet_2_bearing"
+  ],
+  "planet_misphased": [
+   "planet_1_gear"
+  ]
+ },
+ "faults_seen_as_overlaps": {
+  "end_plate_reversed": {
+   "carrier_c": {
+    "carrier_b": 1283.0,
+    "pin_1": 78.54,
+    "pin_2": 78.54,
+    "pin_3": 78.54,
+    "planet_1": 26.545,
+    "planet_3": 26.407
+   }
+  },
+  "retainer_reversed": {
+   "retainer": {
+    "xr_outer": 2014.055
+   }
+  },
+  "shield_pushed_in": {
+   "pb2_shield_2": {
+    "pb2_ball_01": 0.265,
+    "pb2_ball_02": 0.265,
+    "pb2_ball_03": 0.265,
+    "pb2_ball_04": 0.265,
+    "pb2_ball_05": 0.265,
+    "pb2_ball_06": 0.265,
+    "pb2_ball_07": 0.265,
+    "pb2_ball_08": 0.265,
+    "pb2_ball_09": 0.265,
+    "pb2_ball_10": 0.265,
+    "pb2_ball_11": 0.265,
+    "pb2_ball_12": 0.265
+   }
+  },
+  "planet_misphased": {
+   "planet_1": {
+    "carrier_c": 26.545,
+    "sun": 42.999,
+    "housing": 119.036
+   }
+  }
+ },
+ "input_messages": {
+  "carrier": "incomplete: not in place: carrier_c",
+  "output_bearing": "incomplete: not in place: retainer",
+  "planet_1_bearing": "complete: pb1_ball_01, pb1_ball_02, pb1_ball_03, pb1_ball_04, pb1_ball_05, pb1_ball_06, pb1_ball_07, pb1_ball_08, pb1_ball_09, pb1_ball_10, pb1_ball_11, pb1_ball_12, pb1_inner, pb1_outer, pb1_shield_1, pb1_shield_2",
+  "planet_1_gear": "incomplete: not in place: planet_1",
+  "planet_2_bearing": "incomplete: not in place: pb2_shield_2",
+  "planet_2_gear": "complete: planet_2",
+  "planet_3_bearing": "complete: pb3_ball_01, pb3_ball_02, pb3_ball_03, pb3_ball_04, pb3_ball_05, pb3_ball_06, pb3_ball_07, pb3_ball_08, pb3_ball_09, pb3_ball_10, pb3_ball_11, pb3_ball_12, pb3_inner, pb3_outer, pb3_shield_1, pb3_shield_2",
+  "planet_3_gear": "complete: planet_3",
+  "sun_gear": "complete: sun"
+ }
+}

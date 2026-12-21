@@ -1,0 +1,15 @@
+{
+ "task": "opentorque-gear-stage-assembly",
+ "parameters": {
+  "family": "assembly",
+  "seed": 102,
+  "place": [
+   "sun",
+   "planet_1",
+   "planet_2",
+   "planet_3"
+  ],
+  "timeout": 1800,
+  "summary": "the gear stage (sun and planets) into the actuator, the rest given in place"
+ }
+}

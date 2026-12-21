@@ -33,6 +33,21 @@ Task `board-netlist` keeps the layout file unchanged, compressed with xz, in `ta
 parts list in plain words, without part numbers or makers), the answer key and the reference answer are made from it
 with KiCad 10.0.6's own Python module.
 
+## OpenTorque Actuator, by G-Levine (CC BY-SA 4.0)
+
+Source: <https://github.com/G-Levine/OpenTorque-Actuator>, commit `412762e9a4ca424564d3ebed882db95ef4b22ed9`, file
+`STEP/opentorque.step` (SHA-256 `715965dc130555453d7d76d7ab51beeb8a5566a35cc37aae25cbb81151c879a3`).
+
+Licensed under the Creative Commons Attribution-ShareAlike 4.0 International licence; the full licence text is in
+`LICENSE-OpenTorque.txt` in each task folder that uses this material (and in `sources/opentorque/`), and each such
+folder's `NOTICE.md` gives the credit, the link and the changes. The adapted model data in those folders (STEP parts,
+FreeCAD documents, placements) and their task text are released under CC BY-SA 4.0 in turn; their grading and
+solution code keeps this repository's licence.
+
+| Task | Files taken | Changes |
+|---|---|---|
+| `opentorque-assembly`, `opentorque-gear-stage-assembly`, `opentorque-bearing-assembly`, `opentorque-fault-finding-gears`, `opentorque-fault-finding-carrier`, `opentorque-fault-finding-mixed`, `opentorque-gear-phasing-planets`, `opentorque-gear-phasing-sun`, `opentorque-gear-phasing-tight` | `STEP/opentorque.step`: 62 of its 66 solids, read as data by `sources/opentorque/make_tasks.py` | re-posed, not reshaped: each planet gear turned 2 degrees about its own axis (as published their teeth overlap the sun's and the housing's by about 0.19 mm); the backplate, encoder cover and encoder magnet holder left out; parts moved, renamed with neutral part numbers and, per task, placed wrongly or turned on purpose as its instruction says; the source file itself is not included |
+
 ## FreeCAD and other tools (installed, not redistributed)
 
 Each task's Dockerfiles install these from the Ubuntu archive when the image is built; none of them is
