@@ -1,3 +1,0 @@
-import cadassembly
-
-cadassembly.main()

@@ -1,10 +1,10 @@
 # cad-env-dummy
 
 A small sample of a larger CAD environment for evaluating AI agents on mechanical and robotics CAD work.
-Each task gives an agent a set of parts, an assembled CAD document or views of a circuit board, a Linux container
-with FreeCAD and the usual command-line tools, and asks for a CAD file or a netlist. A separate grader measures the result feature by feature.
+Each task gives an agent a set of parts or views of a circuit board, a Linux container with FreeCAD and the
+usual command-line tools, and asks for a CAD file or a netlist. A separate grader measures the result feature by feature.
 
-The twelve tasks here are native [Harbor](https://github.com/laude-institute/harbor) tasks (Harbor 0.27). Each
+The three tasks here are native [Harbor](https://github.com/laude-institute/harbor) tasks (Harbor 0.27). Each
 folder under `tasks/` stands on its own: its Dockerfiles build from a public base image with pinned
 packages, with no locally built image needed.
 
@@ -17,11 +17,6 @@ Model results so far are in `RESULTS.md`.
 | `hip-drive-assembly` | assembly (long) | STEP files of a small biped robot's pelvis (body panels, two hip-abduction drives, the hip-flexion structure with its drive: three belt-driven actuators, each with three thin spacer rings of its own on its shafts: 134 parts of 41 kinds to place) under neutral file names, each moved and turned away from its place, plus three spare parts; a parts list with quantities only; the pose of the hip-flexion joint | the assembled pelvis in one FreeCAD file, in that pose | each sub-system complete, credited only when every part in it is in its place (any placement the geometry allows) and, for a belt stage, its belt rides on both pulleys' teeth and its toothed bore meshes: each stage of each drive (motor, encoder, two belt stages, output, housing), the hip joint, and each wall of the body; the share of parts in place reported beside the score, unweighted; only listed parts; no overlaps beyond those the design itself has among the parts present, weighted by the share of parts in place |
 | `hip-drive-fault-finding` | assembly fault-finding (long) | the same pelvis already assembled, as one FreeCAD document (135 solids labelled by part number and copy), with a few assembly mistakes put in, each in a different sub-system, and a few parts placed differently but rightly; a parts list with the labels | the corrected assembly in one FreeCAD file, and a report naming each mistake's parts (JSON) | 80 %: the assembly task's own checks, an equal share for each mistake whose sub-system is complete again, less one share for each sub-system that was right in the given document and is wrong in the answer; 20 %: an equal share for each mistake named, less one share for each entry that names no mistake (a right part, or one placed differently but rightly); neither below zero |
 | `board-netlist` | board netlist (long) | six views of an assembled six-layer, two-sided open-hardware EtherCAT and encoder-interface board (about 170 parts, 100 of them on the bottom, 567 vias on 50 x 50 mm): top and bottom like photographs (solder mask over copper, bodies, silkscreen; the bottom seen from below, mirrored), and the four inner copper layers, at 50 pixels per mm; notes with a parts list (value and package), the schematic sheets, a legend of the views and the pin-numbering rules (bottom parts numbered as seen from below) | the board's pin-level netlist (JSON) | each group of pins joined by copper the views show, between pins identifiable from the marks and notes, checked a few pins at a time (a wrongly joined pin charged once per net); the score is the share of functional blocks (each schematic sheet's signals, each ground or supply net per sheet) completely right, weighted by the square root of their size, with the share of groups and of pins right reported beside it |
-| `opentorque-assembly` | assembly (long) | STEP files of an open-source planetary robot actuator (OpenTorque: a 9-tooth sun, three 27-tooth planets on ball bearings and pins, a three-plate carrier in a crossed-roller output bearing with its retainer; 61 parts of 14 kinds to place, the housing with its ring gear given in place) under neutral file names, each moved and turned away from its place; a parts list with quantities only; the carrier's pose | the assembled actuator in one FreeCAD file | each sub-system complete (output bearing, carrier, each planet bearing, each planet, sun): every part within 0.05 mm of its place (any placement the geometry allows) and every planet's teeth clear of the sun's and the ring's; plus no overlaps, weighted by the share of parts in place |
-| `opentorque-gear-stage-assembly` | assembly | the same actuator with everything but the gears given in place; STEP files of the sun and planet gears (4 parts of 2 kinds) | the actuator with its gears in place | as above: the sun, and each planet in place with its teeth clear of the sun's and the ring's |
-| `opentorque-bearing-assembly` | assembly (long) | the same actuator with the gears, carrier plates and housing given in place; STEP files of the bearings and pins (the crossed-roller bearing's rings and rollers, each planet bearing's rings, shields and twelve balls, the pins: 54 parts of 8 kinds) | the actuator with its bearings and pins in place | as above, by sub-system |
-| `opentorque-fault-finding-gears`, `opentorque-fault-finding-carrier`, `opentorque-fault-finding-mixed` | assembly fault-finding (long) | the whole actuator assembled, as one FreeCAD document (62 solids labelled by part number and copy), with four assembly mistakes, each in a different sub-system (a planet turned so its teeth clash; the sun, a carrier plate or the retainer end for end; a bearing ball off its raceway or a shield pushed into its balls), and two or three parts placed differently but rightly (a bearing's balls moved round their raceway, a shield or a planet slid within its free play, the carrier's output plate a third of a turn round, the retainer turned by its bolt pattern, a planet turned whole teeth) | the corrected assembly and a report (JSON) | as `hip-drive-fault-finding`: 80 % repairs by sub-system, 20 % report |
-| `opentorque-gear-phasing-planets`, `opentorque-gear-phasing-sun`, `opentorque-gear-phasing-tight` | gear phasing | the whole actuator assembled, as one FreeCAD document, with gears turned about their own axes so their teeth clash (the three planets; the sun and one planet; all four) | the actuator with its gears turned to mesh | an equal share for each planet that clashed (or lacked backlash) and is now right: its teeth clear of the sun's and the ring's, and free to turn a stated angle each way before touching (0.2 degrees; 0.4 for `-tight`, which leaves a third of a degree to land in); less a share for each sub-system broken |
 
 ### The families
 
@@ -37,40 +32,12 @@ Model results so far are in `RESULTS.md`.
   geometry equally allows, so an agent that puts everything back to one pose of its own, or reports every
   difference it sees, loses credit. Which mistakes and which harmless differences are put in is a short declarative
   list in the task's `source/make_inputs.py`, so further variants are cheap.
-- **Gear phasing.** Turn gears given clashing, about their own axes only, until no teeth overlap and each
-  planet keeps a stated backlash each way. In a planetary stage every planet meshes with both the sun and the ring,
-  so its clear range is where two windows overlap, and a sun turned off its mesh moves every planet's window at once.
 - **Board netlist.** Read a circuit board's connectivity from images of the assembled board and its inner
   layers: trace copper under solder mask by its tone, follow vias from layer to layer (and not onto a plane they
   only pass through), keep apart copper areas separated by thin gaps, work round part bodies, and name each pin from
   its package and pin-1 mark, numbering parts on the bottom as seen from below.
 
-Each task's time limit is in its `task.toml`.
-
-### The OpenTorque tasks
-
-The nine `opentorque-*` tasks come from one open-source model (see `THIRD_PARTY.md`) through one generator,
-`sources/opentorque/make_tasks.py`, whose `TASKS` table holds each task's parameters: for an assembly task, the
-parts to place (the rest are given in place); for a fault-finding task, the faults and the harmless differences, each
-a short declarative entry (flip a part end for end, turn a gear, slide a part within its play, turn a part to one of
-its equally right turns, move a bearing's balls round their raceway); for a phasing task, the gears' turns and the
-backlash. Further variants are a new entry in that table. The single source of truth is the corrected solved pose
-(`sources/opentorque/opentorque.py`): as published, each planet's teeth overlap the sun's and the ring's by about
-0.19 mm; turned 2 degrees on its axis each clears both. From that pose the generator measures, and keeps in
-`sources/opentorque/analysis.json`, every part's free play along its axis and every planet's clear range of turn
-against the ring and the sun; it then writes each task's inputs, answer key, reference solution and cases, grades
-its own reference answer (score 1) and input with the task's grader, and asserts that each fault fails exactly its
-own sub-system, that every harmless difference passes, and that every fault shows in the given geometry as an
-overlap of the faulty part with another (the overlap volumes are in each task's `source/report.json`).
-
-Left out on purpose: the backplate, encoder cover and encoder magnet holder (nothing in the model sets their turn
-about the axis: the motor that would is not modelled, and the holder touches nothing). Not used as a fault: two
-bearings of different sizes exchanged, because the model has one size of planet bearing and the crossed-roller
-bearing's rings cannot take each other's places. Not graded: anything a screw would decide (no screws are
-modelled), so the instructions state the rules that stand in for them (bolted parts face to face with their holes on
-common axes; a part nothing holds may sit anywhere along its axis where it overlaps nothing). The sun gear's height is
-stated, because its motor shaft is not modelled and its clear range along its axis is not one interval (its teeth and
-the planets' meet again at some heights); the whole-actuator assembly also states the carrier's turn about the axis.
+All are long tasks; each task's time limit is in its `task.toml`.
 
 Everything the grader checks follows from what the agent is given. For `board-netlist` this is proved by
 code: `source/prepare.py` draws the views and decides what is graded from the same geometry, grades only pins
@@ -121,11 +88,6 @@ designed so that no single check carries more than about a fifth of the weight, 
 gets partial credit for the parts it got right. `hip-drive-fault-finding` records the assembly checks with weight 0
 and carries its score in one check per fault for the net repairs and one per fault for the net report
 (`tests/lib/faultfind.py`, unit-tested by `source/test_faultfind.py`); a missing report loses only the report's share.
-The `opentorque-fault-finding-*` tasks score the same way. The `opentorque-gear-phasing-*` tasks use the same
-module with no report (`report_weight` 0): one check per planet, so each carries a third of the score. Gear meshes
-are graded by the assembly grader's `teeth` check (`tests/lib/cadassembly.py`): the gear may not overlap its mate at
-all (and, with `play_deg`, not when turned that far each way about its axis), judged only when the mate is in place,
-so a gear turned off its mesh costs its own sub-system alone; a part marked `ball` is compared by its centre only.
 A missing or unreadable output scores 0; a grader failure is
 reported as an error, never as a score.
 
@@ -205,23 +167,6 @@ tasks/<id>/
   solution/             the reference solution (solve.sh, solve.py)
   cases/                wrong answers (fail-*.py) and other correct answers (pass-*.py) for scripts/check.py
   source/               (some tasks) how the inputs were made, for the task author; not used at run time
-  LICENSE-*.txt, NOTICE.md   (tasks built on third-party data) the data's licence, credit and changes
-```
-
-The shared grading code in `tests/lib/` is the same file in every task that uses it (each task folder must build
-on its own, so it is copied, not linked); a change to it is made once and copied to every task.
-
-`sources/opentorque/` holds the generator of the `opentorque-*` tasks (`make_tasks.py`, its parameter table
-`TASKS`, the solved-pose loader `opentorque.py`, the reference-solution template `solve_template.py`) and its
-measurements (`analysis.json`). To regenerate the tasks (no model, no cost), with the publisher's
-`opentorque.step` in a folder of its own (see `THIRD_PARTY.md`):
-
-```sh
-docker build -t ot-author tasks/hip-drive-assembly/environment
-run() { docker run --rm --network none --user root -v "$PWD":/repo -v /path/to/opentorque-folder:/src:ro \
-          -w /repo ot-author cad-run sources/opentorque/make_tasks.py "$@"; }
-for i in $(seq 0 11); do run analyse $i/12 & done; wait; run merge   # only when analysis.json is to be redone
-run build                                                             # or: run build opentorque-assembly ...
 ```
 
 ## What is not here
@@ -231,7 +176,6 @@ agent harness are private and not part of this repository.
 
 ## Licences
 
-Our code, tasks and graders: all rights reserved (`LICENSE`), except that the `opentorque-*` task folders' model
-data and task text are CC BY-SA 4.0, as their `NOTICE.md` says. Third-party data (open-source robot hardware
+Our code, tasks and graders: all rights reserved (`LICENSE`). Third-party data (open-source robot hardware
 3D models and a board layout) and the installed tools are listed with their licences and
 attributions in `THIRD_PARTY.md`.
